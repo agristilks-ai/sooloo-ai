@@ -1,5 +1,7 @@
 # tilksweb
 
+**Current strategic direction:** independent AI venture studio. See [Master Plan V2.0](docs/MASTER_PLAN.md) for the approved four-channel media strategy, Media OS and proprietary Video Engine roadmap. The implementation notes below describe the original editorial Studio and may retain historical branding.
+
 Independent English-language publication about practical AI for restaurants and commercial kitchens
 ("AI for real kitchens"), written as Rusty, a working chef, plus the private editorial Studio.
 The repository and Cloudflare project keep their original name `sooloo-ai` (rebranded 2026-11-24).
