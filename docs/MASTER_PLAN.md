@@ -1,4 +1,4 @@
-# TILKSWEB — Master Plan V2.1
+# TILKSWEB — Master Plan V2.2
 Updated: 2026-11-28. Approved strategic direction; not a claim of implemented functionality.
 
 ## Business model
@@ -24,6 +24,11 @@ Content pillars: building TILKSWEB in public; starting an AI business after 40 w
 
 Audience path: founder-led YouTube → potential free Skool community → paid Academy after demonstrable results → optional TILKSWEB SaaS adoption. Community launch, pricing and course curriculum are not yet approved. Keep the four faceless channels operationally distinct; protect private research, credentials and commercially sensitive channel data when filming. Obtain permission before showing workplace footage or other people. The personal channel does not require completion of the automated Video Engine to start.
 
+## Founder-led cinematic production standard
+The personal channel must not be a basic talking-head channel. It is a premium cinematic build-in-public format with the founder's authentic face and voice anchoring the story. Use purposeful A-roll, cinematic real or AI-generated B-roll, 3D animated explainers and diagrams, dynamic screen recordings, kinetic typography, polished transitions, color correction, music and sound design. Visuals must illustrate the specific point being narrated rather than serve as random decoration. Clearly distinguish illustrative AI footage from real events and demonstrations. Creative references include documentary storytelling and premium technology explainers; establish an original TILKSWEB visual identity rather than copying creators.
+
+For a ten-minute video, initial illustrative mix: 30% A-roll, 25% B-roll, 20% 3D animation, 15% software demonstrations, 10% typography/data graphics. Adjust to the story rather than enforce quotas. Owner involvement estimate: 85–150 minutes per video after optimization, potentially more during pilots. Batch filming during days off.
+
 ## Roadmap
 1. Public website — code merged to main; production verification required.
 2. Media OS foundation — PR #2, testing; manual channel portfolio, competitor records and idea library.
@@ -43,6 +48,8 @@ Audience path: founder-led YouTube → potential free Skool community → paid A
 16. SaaS commercialization — only after validated internal use.
 17. Academy — teach proven workflows and results, not promises.
 18. Founder-led YouTube channel — parallel workstream starting early, not a dependency on phases 1–17; authentic personal brand and future Skool audience.
+19. Creator Mode — cinematic A-roll/B-roll production, 3D explainers, motion graphics and automated editing.
+20. Personal Brand & Skool Funnel — founder-led content, community and future education products.
 
 ## Video Engine specification
 Build a proprietary orchestration and rendering system, not a clone of Kutly code or proprietary assets. Integrate interchangeable licensed AI providers rather than train foundation models. Input: approved idea, research, channel profile, language, length, budget and style. Output: MP4, captions, thumbnail alternatives, Shorts, metadata and source/rights records.
@@ -56,6 +63,11 @@ Build a proprietary orchestration and rendering system, not a clone of Kutly cod
 - Multiple languages eventually; English first.
 - Persistent jobs, idempotency, retry/resume, cancellation, per-job and daily spend limits, audit logs and asset versioning.
 - Human approval before publishing; avoid repetitive mass-produced or reused content. Verify current YouTube policies before launch.
+
+## Video Engine production modes
+- **Faceless Mode:** four cash-flow channels; AI narration, channel-specific original visuals, automated editing and export, no founder filming.
+- **Creator Mode:** founder-led channel; ingest authentic A-roll, transcribe and align narration, identify visual explanation opportunities, produce a timed B-roll and graphics plan, select licensed footage or generate relevant assets, create 3D explainers (candidate Three.js/Blender), animated screen demonstrations, motion graphics (candidate Remotion), kinetic typography, captions, color correction, audio cleanup, music and sound effects. Assemble an editable scene timeline, allow individual insert replacement and regeneration, provide preview and founder approval before final export. Preserve original footage and genuine spoken meaning. Creator Mode is a future SaaS capability as well as an internal workflow.
+- Validate a founder-led pilot against premium documentary/creator editing standards, B-roll relevance, 3D explanatory value, visual continuity, actual owner time, editing effort and cost. No claim of full automation before practical validation.
 
 ## Candidate architecture
 Existing private Studio on Cloudflare Pages + D1 for metadata; R2 for media assets (not yet confirmed provisioned). Separate asynchronous render worker on local or cloud compute; Pages request handlers must not be used for long-running video rendering. Queue/orchestration choice pending prototype. Candidate providers: Workers AI / other LLM APIs, Supadata, YouTube Data API, Returbe, ComfyUI / fal.ai, ElevenLabs, Remotion, FFmpeg. No provider subscription or integration is assumed approved or operational. Kutly may be evaluated as a benchmark or temporary production tool, not a dependency of the final engine.
