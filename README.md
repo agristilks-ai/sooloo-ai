@@ -1,6 +1,6 @@
 # tilksweb
 
-**Current strategic direction:** independent AI venture studio. See [Master Plan V2.1](docs/MASTER_PLAN.md) for the approved four-channel faceless media strategy, founder-led fifth YouTube channel, Media OS and proprietary Video Engine roadmap. The implementation notes below describe the original editorial Studio and may retain historical branding.
+**Current strategic direction:** independent AI venture studio. See [Master Plan V2.2](docs/MASTER_PLAN.md) for the approved four-channel faceless media strategy, founder-led fifth YouTube channel, Media OS and proprietary Video Engine roadmap. The implementation notes below describe the original editorial Studio and may retain historical branding.
 
 Independent English-language publication about practical AI for restaurants and commercial kitchens
 ("AI for real kitchens"), written as Rusty, a working chef, plus the private editorial Studio.
