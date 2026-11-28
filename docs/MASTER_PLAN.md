@@ -1,8 +1,8 @@
-# TILKSWEB — Master Plan V2.2
+# TILKSWEB — Master Plan V2.3
 Updated: 2026-11-28. Approved strategic direction; not a claim of implemented functionality.
 
 ## Business model
-Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube long-form first, Shorts supplementary. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
+Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
 
 ## Production targets
 Per four-week cycle, target four long-form videos and eight Shorts per channel (16 long-form and 32 Shorts overall), only after pilot validation. Initial duration hypotheses: Science 12–18 min, Survival 15–25, Food and Automotive 8–12. Owner's target on work rotation: 15–30 min/day after stabilization, not measured. Build and test one complete video first, then one per channel; scale only if quality, cost and workload are acceptable. Maintain a two-week content buffer once viable.
@@ -41,7 +41,7 @@ For a ten-minute video, initial illustrative mix: 30% A-roll, 25% B-roll, 20% 3D
 9. AI Visual Engine — consistent characters, diagrams, illustrations, 2D/3D motion and selected generated footage.
 10. AI Voice Engine — licensed voices, pronunciation, timing, per-channel identity.
 11. **Video Engine — internal Kutly alternative** — complete video assembly and orchestration.
-12. Thumbnail & Shorts Engine — three original thumbnail options and two derivative Shorts per long-form video.
+12. Thumbnail & Shorts Engine — three original thumbnail options and two Shorts per long-form package, including standalone original Shorts.
 13. Quality Control — factual, editorial, rights, audio, visual and technical checks; owner sign-off.
 14. Publishing Automation — authorized YouTube OAuth/API, private upload, processing checks, explicit approval and schedule.
 15. Analytics & Finance — retention, CTR, watch time, costs, revenue, provider usage and budgets.
@@ -78,6 +78,60 @@ Existing private Studio on Cloudflare Pages + D1 for metadata; R2 for media asse
 - Compare against a suitable existing tool using equivalent quality and duration.
 - Establish budget caps and reliable retries before increasing throughput.
 - Commercialize only after repeatable internal results, demand validation, license review, secure multi-tenant isolation, billing, privacy and support readiness.
+
+## V2.3 — research and production additions
+These additions consolidate the subsequent discussions. They describe requirements and research hypotheses, not implemented features.
+
+### Research Intelligence
+Returbe is the preferred research candidate for competitor discovery, outliers, views per hour, transcripts, public comments and replies, thumbnails and visual analysis where supported. First test: confirm current plan, MCP eligibility in ChatGPT and Claude, authentication, actual data coverage, pagination, quotas and costs on a known video. No connection is assumed operational. Fallback: YouTube Data API (commentThreads and comments.list for replies), Supadata for transcripts, manual exports. Avoid duplicate paid subscriptions.
+Store video IDs, source URLs, retrieval date, pagination completeness, likes, reply counts, topic clusters, recurring questions, complaints, audience gaps, original angles and evidence. Deduplicate, distinguish author promotions from independent engagement, label automated classifications, protect commenter privacy, comply with platform terms. Do not claim complete discussions when reply texts or pages are missing.
+Prior discussion reported 239 top-level CSV rows (39 + 100 + 100); these counts were not independently re-audited in this update. Reply texts were missing and a duplicate was reported. Recurring needs: low/zero views, niche selection, channel setup, consistent characters, AI voices, standalone Shorts, US/English audience reach, mobile production, monetization readiness and community support. Small nonrepresentative samples, not proven demand.
+Hybrid niche hypotheses: science + mysteries/storytelling; survival + psychology/adventure; food + economics/business; automotive + engineering/economics; founder + AI/business/real life. Keep existing four faceless niches. Independently research and develop original angles; no simple competitor transcript rewrites or copying distinctive creative expression.
+
+### Production Skills Library and agent workflow
+Five original versioned skill packs: science, survival, food, automotive, cinematic creator. Candidate structure skills/<channel>/SKILL.md plus manifests, reference assets, scene examples and tests. Define channel scope, research rules, story structures, visual identity, characters, voice, camera motion, pacing, transitions, captions, sound, thumbnails, rights and quality gates. Use AI agents with structured inputs/outputs and persisted stage state. E'Calm's described ZIP is an uninspected reference, not a dependency; inspect security and license before use. Abacus AI is optional benchmark only.
+Audio-first pipeline: approved original script → narration → natural pauses and word/segment timing → timed storyboard → reference-driven images/3D/optional image-to-video → scene synchronization → captions, audio mix and render → QC. For Creator Mode align authentic A-roll without changing spoken meaning. Detect missing scenes, timing gaps, caption errors and visual mismatch; replace individual inserts. Use sound design, music ducking, meaningful visual metaphors, color consistency and deliberate pacing.
+Character Studio: reusable original fictional characters, IDs, reference sheets, clothing, proportions, expressions, poses and consistency checks; track model/seed/version where supported. Not all channels need mascots.
+Voice Studio: licensed stable voice per channel, pronunciation controls, preview, timing, natural speech and regeneration budgets. Test Gemini TTS versus ElevenLabs. Evaluate Nano Banana, Google Flow and Grok Imagine for visual generation only after checking API availability, commercial terms and costs. Local ComfyUI where hardware permits; fal.ai for capped experiments.
+Retention Psychology Engine: test Hook–Body–Reward (spoken, visual and text hook in first seconds, clear progression, genuine payoff), and Hook–Message–Visual Metaphor–Conclusion for explanatory content, including founder 3D inserts. No misleading hooks or forced loops. Retention is one signal among many.
+Shorts Engine: original standalone 9:16 scripts as well as long-form adaptations; safe-area captions, pacing, audio alignment and mobile preview. Science facts/experiments; survival stories; food industry facts; automotive engineering; founder demonstrations. Long-form stays primary.
+
+### Performance Intelligence and Experiment Lab
+Use authorized first-party YouTube analytics: impressions/CTR where available, traffic sources, retention, average duration, Shorts viewed-versus-swiped, geography and watch time. Diagnostics identify plausible causes and next tests, not invisible algorithm labels or guaranteed views.
+Record hypothesis, baseline, channel/video, changed variable, observation window, sample size, cost, confounders, result and next action. Test hooks, thumbnail variants, duration, 2D/3D, narrative style, voices, pacing and Shorts-to-long-form conversion. Use supported native tests when possible; otherwise matched/sequential comparisons without false causal claims. Treat initial videos as learning, not reason to delete a channel after an arbitrary deadline.
+Future SaaS backlog: Channel Setup Wizard (legitimate security/recovery, branding and audience settings); monetization readiness checker (official requirements, no guarantee); niche research; audience geography/localization; mobile command center for approval and job monitoring; character customization; voice profiles; channel diagnostics; experiment history; multilingual production. Prioritize internal production and research first.
+Reject unsupported claims about aged accounts, account warming, views jail, upload filename ranking, universal posting frequency and guaranteed monetization or earnings. Verify platform policies, disclosure, rights, originality and audience settings before publishing.
+
+### Founder brand and audience-driven content
+Positioning: From employee to AI entrepreneur; building in public after 40, authentic journey rather than claiming unearned expertise. Initial English-speaking audience hypothesis: employed adults 35–60 interested in AI entrepreneurship on limited budgets. Validate with actual audience response; no claim of underserved market.
+Candidate titles: Why Your AI YouTube Channel Gets Zero Views; How to Create Consistent AI Characters; Can You Run a YouTube Business From Your Phone?; One AI System, Four YouTube Channels; I Tested AI Video Generators So You Don't Have To; My Real Costs of Running an AI Media Business; My First 50 AI Videos — What I Learned; Why Your YouTube Shorts Stop at 1,000 Views; How to Find Your First Profitable YouTube Niche; From 0 Subscribers to My First YouTube Income; Building an AI Business With a Full-Time Job; How to Target a US Audience From Europe; I Tested 5 AI Voice Generators; Why Followers Don't Guarantee Income; How I Automate Cinematic Video Editing; Why Most Faceless YouTube Channels Fail; What Nobody Tells You About YouTube Automation; How to Turn Shorts Viewers Into Long-Form Viewers; Stop Overthinking and Start Your AI Business. Use truthful titles reflecting actual completed tests or explicitly ongoing experiments. Skool remains contingent on demonstrated results.
+
+### Deferred Facebook opportunity
+Design export adapters so future Reels/photos and potentially text/Stories do not require rewriting the core engine. No Facebook launch or new niche without explicit approval after YouTube pilot validation. Psychology/self-improvement is research only. Verify Meta eligibility, invitation status, original-content policies, AI disclosure and music rights at that time. Creator earnings claims, fixed thresholds and algorithm theories are not independently verified. No assumption that YouTube keyword metrics transfer directly to Facebook.
+
+### Development team, tools and budget
+Founder owns decisions, credentials, approvals, factual/editorial quality and practical tests. ChatGPT Plus and Claude Code are complementary research, architecture, coding, test and review assistants. Shared GitHub repository; separate branches, documented tasks, reviewed diffs, tests, controlled merges; avoid conflicting concurrent edits. Claude Max 5x preferred for intensive development over Pro; Max 20x not initial recommendation. No full-time programmers initially. Targeted specialists for unresolved issues, complex 3D/render optimization, security/privacy audit and scaling. Independent security review before paid multi-tenant launch.
+
+Indicative monthly planning allowances in EUR:
+| Tool | EUR/month | Purpose |
+| --- | ---: | --- |
+| ChatGPT Plus | 25 | Research, strategy, implementation, review |
+| Claude Max 5x | 110 | Intensive coding and tests |
+| Returbe Pro | 35 | Research/MCP candidate |
+| ElevenLabs Starter | 6 | Voice pilot |
+| Cloudflare | 5 | Pages/D1/R2/Workers within limits |
+| fal.ai | 25 | Capped visual experiments |
+| GitHub, Supadata Free, ComfyUI, Remotion, FFmpeg, Blender, Three.js | 0 | Free/eligible tiers, confirm licenses and limits |
+| Total | 206 | Approximately EUR 200; above original EUR 150 target |
+Earlier budget used Returbe EUR 29, giving EUR 200; conflicting EUR 34.99 quote requires checkout verification. Claude Max 5x quoted USD 100, Max 20x USD 200, ChatGPT Plus USD 20; local taxes/currency vary. Actual invoices not verified. Subscription API usage is separate; voice starter is pilot capacity only. Electricity, taxes, storage/compute overages, additional APIs and full-scale production are not fully covered. No subscriptions purchased or changed by this plan. Establish spending limits and pause before exceeding approved budget.
+Start sequence: verify current Studio/PR and research integration; test comment/reply retrieval and one channel skill; benchmark voice and local visuals on existing RTX 4050 6GB laptop; test one short audio-first render with Remotion/FFmpeg; one full original long-form pilot then one per channel; founder cinematic pilot; scale only against measured time, quality and cost. Broader internal OS estimate 3–5 months is optimistic, not a delivery guarantee. Start documenting founder journey without waiting for full automation.
+
+### Roadmap additions (backlog, not sequential deadlines)
+21. Production Skills Library and Character/Voice Studio.
+22. Audio-first synchronization, retention design and standalone Shorts.
+23. Performance Intelligence and Experiment Lab.
+24. Candidate SaaS diagnostic, mobile, geography and monetization features.
+25. Deferred Facebook export research.
 
 ## Working rules
 Plan → research → design → architecture → build → test → launch → scale. Preserve existing Studio and database; use additive migrations and tested branches. Never claim a feature works merely because code or mockups exist. No autonomous publishing or paid provider calls without configured authorization and limits. Estimates of cost, time and income are hypotheses until measured. The roadmap does not authorize purchasing services or deploying untested changes.
