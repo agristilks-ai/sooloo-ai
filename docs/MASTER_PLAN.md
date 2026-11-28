@@ -1,11 +1,28 @@
-# TILKSWEB — Master Plan V2.0
+# TILKSWEB — Master Plan V2.1
 Updated: 2026-11-28. Approved strategic direction; not a claim of implemented functionality.
 
 ## Business model
-Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube long-form first, Shorts supplementary. No filming, personal voice recording or routine manual editing. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
+Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube long-form first, Shorts supplementary. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
 
 ## Production targets
 Per four-week cycle, target four long-form videos and eight Shorts per channel (16 long-form and 32 Shorts overall), only after pilot validation. Initial duration hypotheses: Science 12–18 min, Survival 15–25, Food and Automotive 8–12. Owner's target on work rotation: 15–30 min/day after stabilization, not measured. Build and test one complete video first, then one per channel; scale only if quality, cost and workload are acceptable. Maintain a two-week content buffer once viable.
+
+## Founder-led YouTube channel and Skool strategy
+A fifth YouTube channel serves a different purpose from the four faceless cash-flow channels: build trust, document the founder's real journey and develop an audience for the future Academy and SaaS. Working positioning: **Building an AI Business After 40**. English-language content; authentic on-camera appearances and personal narration, supported by AI research, scripting and editing. Do not portray unearned success, fabricate income or present untested workflows as proven.
+
+Start documenting the business now rather than waiting for success. Proposed cadence: one video per week, four per four-week cycle, with batch filming during the founder's 14 days off. Initial planning allowance: 1.5–2.5 owner hours per week (not measured and additional to faceless-channel review time). Use existing camera, microphone and tripod before buying equipment.
+
+Content pillars: building TILKSWEB in public; starting an AI business after 40 while employed; developing four faceless channels; building and testing the proprietary Video Engine; transparent experiments, failures, actual costs and verified results. Initial working titles:
+- I'm 45 and Starting an AI Business From Scratch
+- How I'm Building a Business While Working Full-Time
+- My Plan to Build 4 Faceless YouTube Channels
+- Building My Own AI Video Generator
+- ChatGPT vs Claude: Building a Real Business
+- How Much Does It Cost to Start an AI Business?
+- My First 30 Days Building TILKSWEB
+- Can AI Help Me Escape My 9-to-5?
+
+Audience path: founder-led YouTube → potential free Skool community → paid Academy after demonstrable results → optional TILKSWEB SaaS adoption. Community launch, pricing and course curriculum are not yet approved. Keep the four faceless channels operationally distinct; protect private research, credentials and commercially sensitive channel data when filming. Obtain permission before showing workplace footage or other people. The personal channel does not require completion of the automated Video Engine to start.
 
 ## Roadmap
 1. Public website — code merged to main; production verification required.
@@ -25,6 +42,7 @@ Per four-week cycle, target four long-form videos and eight Shorts per channel (
 15. Analytics & Finance — retention, CTR, watch time, costs, revenue, provider usage and budgets.
 16. SaaS commercialization — only after validated internal use.
 17. Academy — teach proven workflows and results, not promises.
+18. Founder-led YouTube channel — parallel workstream starting early, not a dependency on phases 1–17; authentic personal brand and future Skool audience.
 
 ## Video Engine specification
 Build a proprietary orchestration and rendering system, not a clone of Kutly code or proprietary assets. Integrate interchangeable licensed AI providers rather than train foundation models. Input: approved idea, research, channel profile, language, length, budget and style. Output: MP4, captions, thumbnail alternatives, Shorts, metadata and source/rights records.
