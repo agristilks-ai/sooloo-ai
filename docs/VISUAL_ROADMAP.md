@@ -69,3 +69,6 @@ flowchart TD
 - AI learning library; optional Facebook and multilingual expansion deferred.
 
 **Current next task:** inspect PR #2, run tests and verify live deployment; then first short pilot. Founder content may begin in parallel. Existing target: four faceless long videos + eight Shorts per channel per four weeks and four founder videos only after capacity validation. No deadlines or earnings guarantees.
+
+## 5. Detailed execution instructions
+Use [Video Production Guide / SOP V1.0](VIDEO_PRODUCTION_GUIDE.md) for every video. The roadmap shows dependencies; the SOP defines each manual action, expected evidence, failure recovery protocol and approval gate. Do not skip steps or treat planning as execution.
