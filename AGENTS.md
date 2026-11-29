@@ -13,3 +13,6 @@ Independent AI venture studio, own products, four English faceless YouTube chann
 
 ## Incoming resource rule (owner instruction, 2026-11-29)
 Automatically document every new TILKSWEB-related material the owner shares in the relevant GitHub docs, without requiring a separate request. Inspect sources first, deduplicate, record findings, limitations and status, and keep originals/private data outside this public repo. This does not authorize running untrusted code or paying for tools.
+
+## Visual roadmap
+Read docs/VISUAL_ROADMAP.md for the high-level execution map. Keep the roadmap aligned with the Master Plan and actual PROJECT_STATUS.md; show visual dependencies, gates, and verified vs planned status instead of long prose. Do not treat optional future modules as prerequisites for the first video.
