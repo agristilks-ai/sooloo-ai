@@ -1,5 +1,5 @@
-# TILKSWEB — Master Plan V2.3
-Updated: 2026-11-28. Approved strategic direction; not a claim of implemented functionality.
+# TILKSWEB — Master Plan V2.4
+Updated: 2026-11-29. Approved strategic direction; not a claim of implemented functionality.
 
 ## Business model
 Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
@@ -20,7 +20,7 @@ Content pillars: building TILKSWEB in public; starting an AI business after 40 w
 - ChatGPT vs Claude: Building a Real Business
 - How Much Does It Cost to Start an AI Business?
 - My First 30 Days Building TILKSWEB
-- Can AI Help Me Escape My 9-to-5?
+- What I Learned Building an AI Business Alongside My Job
 
 Audience path: founder-led YouTube → potential free Skool community → paid Academy after demonstrable results → optional TILKSWEB SaaS adoption. Community launch, pricing and course curriculum are not yet approved. Keep the four faceless channels operationally distinct; protect private research, credentials and commercially sensitive channel data when filming. Obtain permission before showing workplace footage or other people. The personal channel does not require completion of the automated Video Engine to start.
 
@@ -130,7 +130,7 @@ Future SaaS backlog: Channel Setup Wizard (legitimate security/recovery, brandin
 Reject unsupported claims about aged accounts, account warming, views jail, upload filename ranking, universal posting frequency and guaranteed monetization or earnings. Verify platform policies, disclosure, rights, originality and audience settings before publishing.
 
 ### Founder brand and audience-driven content
-Positioning: From employee to AI entrepreneur; building in public after 40, authentic journey rather than claiming unearned expertise. Initial English-speaking audience hypothesis: employed adults 35–60 interested in AI entrepreneurship on limited budgets. Validate with actual audience response; no claim of underserved market.
+Positioning: Building an AI business alongside employment; building in public after 40, authentic journey rather than claiming unearned expertise. Initial English-speaking audience hypothesis: employed adults 35–60 interested in AI entrepreneurship on limited budgets. Validate with actual audience response; no claim of underserved market.
 Candidate titles: Why Your AI YouTube Channel Gets Zero Views; How to Create Consistent AI Characters; Can You Run a YouTube Business From Your Phone?; One AI System, Four YouTube Channels; I Tested AI Video Generators So You Don't Have To; My Real Costs of Running an AI Media Business; My First 50 AI Videos — What I Learned; Why Your YouTube Shorts Stop at 1,000 Views; How to Find Your First Profitable YouTube Niche; From 0 Subscribers to My First YouTube Income; Building an AI Business With a Full-Time Job; How to Target a US Audience From Europe; I Tested 5 AI Voice Generators; Why Followers Don't Guarantee Income; How I Automate Cinematic Video Editing; Why Most Faceless YouTube Channels Fail; What Nobody Tells You About YouTube Automation; How to Turn Shorts Viewers Into Long-Form Viewers; Stop Overthinking and Start Your AI Business. Use truthful titles reflecting actual completed tests or explicitly ongoing experiments. Skool remains contingent on demonstrated results.
 
 ### Deferred Facebook opportunity
@@ -159,6 +159,29 @@ Start sequence: verify current Studio/PR and research integration; test comment/
 23. Performance Intelligence and Experiment Lab.
 24. Candidate SaaS diagnostic, mobile, geography and monetization features.
 25. Deferred Facebook export research.
+
+## V2.4 — consolidated operating decisions (2026-11-29)
+This is the single strategic source of truth. Read [PROJECT_STATUS.md](PROJECT_STATUS.md) for implementation status and next tasks, and root CLAUDE.md / AGENTS.md for agent instructions. Earlier V2.3 sections remain applicable except where explicitly superseded here.
+- Stay focused on TILKSWEB, an independent venture studio, not a client agency. Planned Latvian SIA, bootstrapped, founder continues employment alongside business; do not frame the founder channel around quitting employment. Prioritize actual publishing and profitable repeatable operations over building every planned feature first. No guarantees of revenue. Keep personal financial information and private source archives out of this public repository.
+- Cost reduction is a product requirement: no new subscription solely to try another tool. Compare total effective cost at required quality and volume, including API, compute, storage, electricity, maintenance and owner time. Existing EUR 206 budget is an indicative envelope, not spending authorization. Abacus AI stays deferred; no verified net savings at target throughput. Replace paid tools only when equivalent output, commercial rights, exportability and net savings are established. Use existing hardware and free/open-source tools first where practical.
+- Revenue model: YouTube advertising plus relevant disclosed affiliates and sponsorships; future original digital products, software and Academy after demonstrated results. Founder channel can build an opted-in newsletter audience; no client services pivot. The supplied creator transcript reports USD 5,944 in mixed receipts, only USD 844 from prior-month AdSense, USD 300 coaching/ebook, USD 2,300 affiliate/sponsorship and USD 2,500 client services; nearly three years building the channel. Self-reported, not verified, not our forecast; do not copy client services or departure-from-job positioning.
+- Visual-first communication: explain decisions with simple diagrams, examples, screenshots or working previews rather than long technical prose. Every handoff must identify what is already working, what is proposed, the next actionable task, and any blocker. Prefer English code/docs and Latvian owner explanations.
+
+### Multi-Agent Production Team
+Use a coordinator and bounded specialist roles: research, script, creative direction, animation, audio, editing, independent QC, analytics. Roles are not separate subscriptions or mandatory model calls for every stage. Define input/output schemas, source requirements, separate task artifacts and ownership; avoid concurrent edits to shared files. Parallel research only when independent chunks justify cost; deduplicate and rank evidence with exact citations. Checker sees relevant evidence with fresh context where practical. Human approves final editorial/publication decisions. Deterministic scripts handle routine work; monitor total usage and cap retries.
+### Builder & Critic Engine
+For complex original scenes, a builder produces a preview, independent critic reviews representative frames and motion against a brief, and builder fixes the highest-impact issue. Use bounded iterations, explicit acceptance criteria and spend/time caps; no infinite loops or mandatory expensive critique for every scene. Reuse validated assets. Include SVG diagrams, maps, charts and animated labels; Three.js interactive simulations and exploded technical views; Blender for complex geometry; render to the existing video pipeline. Validate scientific and engineering accuracy separately from visual quality.
+### Subscription Cost Optimizer
+Maintain a registry of planned versus paid tools, actual invoices, quota and unit cost, dependency, essential features, replacement candidates and migration/export costs. Rank possible replacements by verified net monthly savings and development/maintenance effort. Do not cancel, purchase or switch without owner approval. Do not assume a free replacement has equivalent output or rights.
+### Remote operations and local workstation
+Candidate Claude Code Remote Control on existing laptop for phone-based task supervision; verify plan, setup and security, host availability, sleep/network behavior and actual limits before relying on it. No new device needed. Read-only workstation performance and thermal audit first; monitor CPU/GPU, VRAM, RAM, storage and render errors. Approve each configuration change, backup and rollback; no automatic BIOS or firmware changes. Browser automation only for authorized repetitive tasks when APIs are unavailable; stop on changed UI and require approval for external writes. Verify availability and terms; no blanket permission bypass.
+### Research and communication extensions
+Survival LLM is an optional offline research candidate only, not a trusted medical authority; verify license, dataset provenance, storage and source accuracy, prefer original authoritative safety guidance. Use plain short sentences and active voice inspired by simplified technical English for technical documentation, not a formal ASD-STE100 compliance claim or rigid narrative style. Convert supplied transcripts and podcasts into deduplicated internal playbooks with episode/timestamp, evidence, practical steps, costs and uncertainty. Do not republish transcripts or private uploads. Interactive science tools may inspire original parameterized simulations; factual validation mandatory.
+### Execution order
+1. Verify repository and current Media OS PR, tests and live deployment; preserve existing data.
+2. Produce one original short end-to-end with a minimal workflow, then one long-form video; do not wait for complete OS. Use existing tools and a reusable scene template, record costs/quality/owner time.
+3. Implement essential research/source/knowledge, script and rendering steps incrementally, integrate reusable skills and approvals. Publish only with explicit approval.
+4. Expand to all four faceless channels and parallel founder content according to validated capacity. Add analytics, daily brief and cost optimization. Defer optional modules, commercialization and Academy until warranted.
 
 ## Working rules
 Plan → research → design → architecture → build → test → launch → scale. Preserve existing Studio and database; use additive migrations and tested branches. Never claim a feature works merely because code or mockups exist. No autonomous publishing or paid provider calls without configured authorization and limits. Estimates of cost, time and income are hypotheses until measured. The roadmap does not authorize purchasing services or deploying untested changes.
