@@ -16,3 +16,6 @@ Automatically document every new TILKSWEB-related material the owner shares in t
 
 ## Visual roadmap
 Read docs/VISUAL_ROADMAP.md for the high-level execution map. Keep the roadmap aligned with the Master Plan and actual PROJECT_STATUS.md; show visual dependencies, gates, and verified vs planned status instead of long prose. Do not treat optional future modules as prerequisites for the first video.
+
+## Mandatory video production SOP
+Read docs/VIDEO_PRODUCTION_GUIDE.md before any video-production work. Follow step IDs in order; never silently skip setup, dependencies, actual file creation, testing, rights checks or approval gates. Explain each manual step in Latvian with exact action, expected result, verification and recovery. Record actual evidence for PASS; optional steps require explicit N/A reason. Keep job state and private assets outside the public repository. Do not claim implementation from documentation.
