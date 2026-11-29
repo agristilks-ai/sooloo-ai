@@ -1,0 +1,34 @@
+# TILKSWEB — shared project status
+Updated 2026-11-29. This is a documentation checkpoint, not a fresh code/deployment audit.
+## Visual project map
+```mermaid
+flowchart TD
+ A[Owner approval] --> B[Research and topic selection]
+ B --> C[Books and verified sources]
+ C --> D[Original script and voice timing]
+ D --> E[Storyboard]
+ E --> F[Reusable SVG / Three.js / Blender scenes]
+ F --> G[Remotion / FFmpeg assembly]
+ G --> H[Fact, rights and quality checks]
+ H --> I[Owner approval and YouTube publish]
+ I --> J[Analytics and cost report]
+ J --> B
+```
+Four faceless channels share the pipeline; founder channel uses authentic A-roll plus relevant B-roll and graphics. Local rendering and reusable components reduce marginal costs. All publishing remains approval-gated.
+## Status
+| Area | Status | Evidence / caveat |
+|---|---|---|
+| Website | Previously merged | PR #1 reported merged; live current deployment not rechecked |
+| Legacy Studio | Historical verification | README records v0.10 checks on 2026-11-24; not proof of new media pipeline |
+| Media OS phase one | Needs verification | PR #2 / media-os-phase-one last known draft; inspect current head, tests, migration and preview before merging |
+| Research, source engine and book library | Planned | Master Plan requirements, no confirmed implementation |
+| Skills, agent team, SVG/3D library, video pipeline | Planned | No confirmed end-to-end render |
+| Remote control, browser automation, survival library | Optional candidates | Availability, setup, costs unverified |
+| YouTube publishing, analytics, revenue | Planned / unverified | No verified new channel output or revenue in this checkpoint |
+| SIA | Planned | Registration not confirmed |
+## Next actionable task
+Check PR #2, actual repository state, tests and deployment; report blockers. Then implement/run the smallest original short-video pipeline using verified sources, audio timing, one reusable procedural scene and local MP4 export. Do not wait for every module. Record actual costs, owner minutes and quality. No paid calls or public uploads without authorization.
+## Budget
+Indicative EUR 206/month historical planning envelope, not an approved bill. No new subscriptions to test tools. Abacus deferred. Measure total cost and prioritize existing/free components. No private financial details here.
+## Handoff log
+- 2026-11-29: Master Plan V2.4 consolidates approved strategy, sources/library, cost-first automation, procedural animation, agent roles, critique gates, subscription optimizer, remote/local operations and visual-first communication. Documentation only; no code or deploy validation performed.
