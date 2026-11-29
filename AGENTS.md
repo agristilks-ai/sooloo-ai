@@ -10,3 +10,6 @@ Independent AI venture studio, own products, four English faceless YouTube chann
 - Source-backed original scripts, asset rights and human approval before publishing.
 - This repository is public: no personal financial data, private documents, raw uploaded archives, secrets, private customer or viewer data.
 - At completion update docs/PROJECT_STATUS.md with actual status, branch/commit, verification evidence, unresolved issues and next task. Update Master Plan only for approved strategy changes; preserve history via Git. Do not duplicate or invent requirements. If instructions conflict, latest explicit owner direction controls; document the change.
+
+## Incoming resource rule (owner instruction, 2026-11-29)
+Automatically document every new TILKSWEB-related material the owner shares in the relevant GitHub docs, without requiring a separate request. Inspect sources first, deduplicate, record findings, limitations and status, and keep originals/private data outside this public repo. This does not authorize running untrusted code or paying for tools.
