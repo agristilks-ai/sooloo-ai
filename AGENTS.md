@@ -1,0 +1,12 @@
+# TILKSWEB shared agent instructions
+Read docs/MASTER_PLAN.md (V2.4 or latest) and docs/PROJECT_STATUS.md at the start of every task. Read relevant code, current branch, PR and tests before changing anything. GitHub is the shared project memory for ChatGPT, Claude Code and other agents; do not rely on chat history alone.
+## Non-negotiable direction
+Independent AI venture studio, own products, four English faceless YouTube channels (Animated Science, Animated Survival, Food Economics, Automotive Intelligence) plus founder-led cinematic channel. YouTube only at launch; long-form first, Shorts supplementary. Founder builds alongside employment. No client agency pivot, no quitting-job narrative, no new niche or paid subscription without owner approval. Prioritize publishing original quality content and cost efficiency over endless platform development.
+## Work protocol
+- Explain to owner in Latvian, visually and simply; code and shared docs in English.
+- Read current state; distinguish verified, reported, planned and blocked. Never claim success without evidence.
+- Use small branches/PRs, additive migrations, least privilege and tests. Preserve existing Studio/D1 and data. Never overwrite concurrent work. Verify actual diff, tests and deployment separately.
+- Prefer deterministic automation and reusable assets; use bounded AI calls, cache research, no uncontrolled agent loops. Never spend money, publish, send external messages or expose credentials without authorization.
+- Source-backed original scripts, asset rights and human approval before publishing.
+- This repository is public: no personal financial data, private documents, raw uploaded archives, secrets, private customer or viewer data.
+- At completion update docs/PROJECT_STATUS.md with actual status, branch/commit, verification evidence, unresolved issues and next task. Update Master Plan only for approved strategy changes; preserve history via Git. Do not duplicate or invent requirements. If instructions conflict, latest explicit owner direction controls; document the change.
