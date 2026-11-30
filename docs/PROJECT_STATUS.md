@@ -1,5 +1,5 @@
 # TILKSWEB — shared project status
-Updated 2026-11-29. This is a documentation checkpoint, not a fresh code/deployment audit.
+Updated 2026-11-30. This is a documentation checkpoint, not a fresh code/deployment audit.
 ## Visual project map
 ```mermaid
 flowchart TD
@@ -22,12 +22,40 @@ Four faceless channels share the pipeline; founder channel uses authentic A-roll
 | Legacy Studio | Historical verification | README records v0.10 checks on 2026-11-24; not proof of new media pipeline |
 | Media OS phase one | Needs verification | PR #2 / media-os-phase-one last known draft; inspect current head, tests, migration and preview before merging |
 | Research, source engine and book library | Planned | Master Plan requirements, no confirmed implementation |
-| Skills, agent team, SVG/3D library, video pipeline | Planned | No confirmed end-to-end render |
+| Skills, agent team, SVG/3D library, video pipeline | Planned; local component smoke tests passed | SDXL image and Blender still render verified; animation/export and full pipeline not verified |
 | Remote control, browser automation, survival library | Optional candidates | Availability, setup, costs unverified |
 | YouTube publishing, analytics, revenue | Planned / unverified | No verified new channel output or revenue in this checkpoint |
 | SIA | Planned | Registration not confirmed |
 ## Next actionable task
-Check PR #2, actual repository state, tests and deployment; report blockers. Then implement/run the smallest original short-video pipeline using verified sources, audio timing, one reusable procedural scene and local MP4 export. Do not wait for every module. Record actual costs, owner minutes and quality. No paid calls or public uploads without authorization.
+Resume the local workstation checkpoint below. Verify the existing animation or supersede it with a documented scripted render; export and play a short local MP4. Check PR #2 and deployment separately when working on Media OS. Do not wait for every module. No paid calls or public uploads without authorization.
+
+## Workstation checkpoint — 2026-11-30
+Evidence: owner-provided Windows screenshots, command outputs and first generated PNG in the November 29 setup session. These are local workstation results, not a fresh remote execution or deployment audit. Do not repeat passed installation checks unless a specific dependency or environment change requires it.
+
+| Component | Verified state | Remaining work |
+|---|---|---|
+| Node.js | PASS — v26.13.1 responds to `node --version` | Check chosen project's supported Node versions when needed |
+| npm | PASS — 11.20.0 via `npm.cmd --version` | Use npm.cmd in PowerShell; npm.ps1 was blocked by execution policy, which was not changed |
+| Git | PASS — 2.56.1 installed and responds to `git --version` | Local repo clone, authentication and branch verification pending |
+| Python | PASS — 3.14.2 responds to `python --version` | Dependency compatibility not tested; ComfyUI has its own Python environment |
+| FFmpeg | PASS — 9.1 responds after reopening PowerShell | Actual video encode/export smoke test pending |
+| FFprobe | PASS — 9.1 responds to `ffprobe -version` | Inspect first exported MP4 |
+| Claude Code | CLI PASS — 2.1.332 installed and version verified | Account authorization and actual coding session pending; owner defers use until Dec 1 subscription renewal; no extra paid usage authorized |
+| ComfyUI | Local server and browser UI PASS — 0.46.3, port 8188 | Programmatic queue/API integration and repeatable batch execution not implemented |
+| SDXL 1.0 Base | PASS — checkpoint installed under configured shared models/checkpoints folder, detected and used | No need to download again; model commercial-use terms/asset workflow still require production review |
+| First SDXL image | PASS — actual 768×768 astronaut-on-Mars PNG produced locally, seven nodes and nine links, 20 steps, CFG 8, Euler/simple, batch 1 | Runtime and peak GPU memory not measured; local workflow JSON backup supplied to owner, successful re-import not independently confirmed |
+| NVIDIA RTX 4050 Laptop GPU | PASS — nvidia-smi detects device, 6 GB VRAM; observed idle/low-load snapshot ~51°C, ~3.97 GB VRAM in use; driver 591.74, driver CUDA support 13.1 | Not a sustained load benchmark; test rendering performance and memory under real workload |
+| Blender | PASS — application opens (version reported 5.3.0); OptiX RTX 4050 selected, preferences saved; Cycles GPU Compute, render max samples 64 and denoise configured | Simple cube still render completed; precise render duration and GPU telemetry not measured |
+| Blender animation | IN_PROGRESS — cube rotation keyframes attempted at frames 1 and 120; timeline corrected to Start 1 / End 120 | Last screenshot raised concern that Z rotation remained 360° at frame 35. Owner paused before verification. Rotation across timeline and MP4 export are NOT PASS. Saving .blend was instructed but not confirmed. Do not recreate setup from scratch. |
+
+All completed local image and still-render smoke tests used no paid AI-generation API credits; electricity, time and subscriptions are separate costs. No end-to-end video, automated Blender pipeline, ComfyUI batch automation, commercial-quality animation, YouTube publication or monetization has been validated yet.
+
+### Resume point and owner workload
+1. Resume from the unfinished animation verification: reopen saved test project if available, confirm frame 1 Z=0° and frame 120 Z=360° (and intermediate changing values), or inspect the existing keyframes and correct only the faulty step. Stop manual experimentation once the diagnostic is understood.
+2. Prefer a small deterministic Blender Python test script, reusable and run locally, to build a simple 3–5 second animation, export MP4 (or frames + FFmpeg), inspect via FFprobe and play the result. Do not require the owner to hand-model every object or wire nodes for each image. No need to finish the hand-built cube if a verified scripted smoke test supersedes it; record that decision and evidence.
+3. Verify local Git workspace / correct repo, writable private output folder, supported tool versions, and Claude authorization after the owner-approved date. Media OS PR/deployment verification is a separate track, not a prerequisite for this local smoke test.
+4. Implement only the first reusable scene + saved ComfyUI workflow automation and a minimal assembly pipeline. Use ChatGPT for research/script/storyboard; use Claude Code for bounded coding tasks when available; use local scripts for repeatable runs. Keep extra paid usage off unless owner explicitly approves. Measure actual coding usage, render time, peak memory, finished-minute cost, owner time and quality before scaling.
+5. Production direction remains premium original content, not generic AI-image slideshows: purposeful animation, original script, verified facts, consistent art direction, strong narration/editing/sound and human approval. 9/10 is the target, not an achieved score. Existing professional 3D channels are quality references, not proof of our own automation quality.
 ## Budget
 Indicative EUR 206/month historical planning envelope, not an approved bill. No new subscriptions to test tools. Abacus deferred. Measure total cost and prioritize existing/free components. No private financial details here.
 ## Handoff log
@@ -51,3 +79,5 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Automotive competitor initial desktop research: I Show Autos (https://www.youtube.com/channel/UCdjc4--GrEw6HTmpBEfp55g). Returbe dated Nov 27 snapshot reports 19K subscribers, 2.35M views and 172x recent median for $21,500 pickup video (https://returbe.com/blog/how-to-find-viral-youtube-videos). Separate Zolotube snapshot https://zolotube.com/channel?id=UCdjc4--GrEw6HTmpBEfp55g shows daily uploads, recent ~14–15 minute videos and large dispersion in views. Direct YouTube fetch blocked; actual footage, AI workflow, comments and monetization unverified. Proposed angle: US affordability, truck market, technology and verified price comparisons; original narration, licensed visuals, Python/FFmpeg charts and selective 3D. No fabricated prices or footage. Additional references https://www.youtube.com/@electricviking and https://www.youtube.com/@EngineeringExplained for topic discovery and evidence-led explanations respectively. First video topic not yet approved. YouTube AI/inauthentic content guidance: https://support.google.com/youtube/blog/356734251/response-to-creator-questions-about-ypp-policies-july-2025?hl=en-AU .
 
 - 2026-11-29: First local SDXL image generation PASS (owner-supplied PNG with embedded workflow and prompt metadata inspected). ComfyUI 0.46.3; SDXL 1.0 Base; 7 nodes, 9 links; 768×768, batch 1, seed 0, 20 steps, CFG 8, Euler/simple, denoise 1. PNG visually verified. No external generation API used in the workflow. Runtime and GPU memory measurements pending; Blender render test and Claude account authorization pending (owner defers Claude until Dec 1). Workflow JSON extracted as local backup; original image not uploaded to public repo.
+
+- 2026-11-30: Consolidated November 29 workstation progress, remaining animation blocker, next local MP4 test and owner workload/cost constraints. No new execution or deployment performed by this documentation update.
