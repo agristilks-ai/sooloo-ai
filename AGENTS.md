@@ -2,6 +2,7 @@
 Read docs/MASTER_PLAN.md (V2.4 or latest) and docs/PROJECT_STATUS.md at the start of every task. Read relevant code, current branch, PR and tests before changing anything. GitHub is the shared project memory for ChatGPT, Claude Code and other agents; do not rely on chat history alone.
 ## Non-negotiable direction
 Independent AI venture studio, own products, four English faceless YouTube channels (Animated Science, Animated Survival, Food Economics, Automotive Intelligence) plus founder-led cinematic channel. YouTube only at launch; long-form first, Shorts supplementary. Founder builds alongside employment. No client agency pivot, no quitting-job narrative, no new niche or paid subscription without owner approval. Prioritize publishing original quality content and cost efficiency over endless platform development.
+Use the canonical YouTube channel registry in docs/MASTER_PLAN.md for brand names, niche mapping and launch priority. Historical references and proposed names do not override it.
 ## Work protocol
 - Explain to owner in Latvian, visually and simply; code and shared docs in English.
 - Read current state; distinguish verified, reported, planned and blocked. Never claim success without evidence.

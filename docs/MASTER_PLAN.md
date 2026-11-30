@@ -1,8 +1,23 @@
 # TILKSWEB — Master Plan V2.4
-Updated: 2026-11-29. Approved strategic direction; not a claim of implemented functionality.
+Updated: 2026-11-30. Approved strategic direction; not a claim of implemented functionality.
 
 ## Business model
 Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
+
+## Canonical YouTube channel registry — owner-approved 2026-11-30
+This registry is authoritative for channel display names, niche mapping and launch priority. The owner-provided YouTube channel-switcher screenshot confirms all seven display names are present. Four faceless brands plus one founder brand are the planned production portfolio; two additional channels are retained outside that portfolio.
+
+| Channel display name | Role / niche | Production priority |
+|---|---|---|
+| TilksWeb | Founder-led AI business, build in public; authentic face and voice | Launch first, alongside Motor Thesis |
+| Motor Thesis | Automotive Intelligence | First faceless launch |
+| Food Ledger | Food Economics | Deferred until initial production is validated |
+| Curious Matter | Animated Science | Deferred until initial production is validated |
+| Last Instinct | Animated Survival | Deferred until initial production is validated |
+| Rusty Flint | Existing legacy channel; preserve current theme and content | Reserve; no rebrand or new production required |
+| Think Unfolded | Additional existing channel | Reserve; no new production required |
+
+These display names supersede older candidate names and generic niche labels when naming our channels. I Show Autos, Rocketyard, Bluntly Explained and The Doom Scroll are reference/competitor names, not owned channel brands. Beyond Thrust and Collapse Signal are rejected earlier candidates, not active brands. Think Unfolded is a separate reserve channel, not Food Ledger. Exact handles, channel IDs, monetization eligibility and account ownership settings are not verified; do not derive handles from display names or invent them. Verify the target channel in YouTube Studio before upload. No deletion, rebranding, new channel creation or public publishing without owner approval. Initial production scope remains TilksWeb and Motor Thesis; existence of the other channels does not authorize parallel production.
 
 ## Production targets
 Per four-week cycle, target four long-form videos and eight Shorts per channel (16 long-form and 32 Shorts overall), only after pilot validation. Initial duration hypotheses: Science 12–18 min, Survival 15–25, Food and Automotive 8–12. Owner's target on work rotation: 15–30 min/day after stabilization, not measured. Build and test one complete video first, then one per channel; scale only if quality, cost and workload are acceptable. Maintain a two-week content buffer once viable.
