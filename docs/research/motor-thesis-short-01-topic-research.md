@@ -71,3 +71,23 @@ Will Americans buy less truck, for a lot less money?
 Claim links: line 1 → C6; line 2 → C1; line 3 → arithmetic 67,912 − 2×24,950 = 18,012; lines 5–8 → C3, C4; line 9 → C4; line 10 → C5, C9.
 B07 self-check done by drafting agent; independent review (second agent/ChatGPT) still required before lock. Re-verify C5 on publish day.
 
+## Independent review (SOP B07) — 2026-12-01
+Separate Claude agent without drafting context checked v1 against Cox/KBB, slate.auto, InsideEVs, Jalopnik, Engadget and others. Verdict: REVISE. Must-fix: (1) "buy two, $18K left" mixed transaction price with pre-destination base price → use $26,400 delivered (destination $1,450): 67,912 − 2×26,400 = 15,112; (2) no customer deliveries confirmed as of 2026-12-01, many buyers have 2027 windows → attribute to Slate and add caveat; (3) ATP is before incentives → not "sold for"; "almost everything else is an add-on" overstated (base includes AC, backup camera, airbags; speakers, touchscreen, power windows are extras). Also: name Slate on screen/aloud, add not-like-for-like caption, reviews were prototype drives. Dec-delivery report sourced from an aggregator summary — treat as reported, not verified.
+
+## Narration v2 (after review) — awaiting owner lock
+```
+In October, the average new full-size pickup in America went for sixty-seven thousand, nine hundred twelve dollars, before incentives.
+The Slate Truck starts at twenty-four thousand, nine hundred fifty.
+Two of them, delivered, still leave you about fifteen thousand dollars.
+So what did they take out?
+Paint. Every one leaves the factory gray. Want color? Wrap it.
+Seats. The pickup has two.
+Battery choice. There's one, with about two hundred five miles of estimated range.
+The dealership. You order direct, and independent shops handle service.
+Even speakers and a touchscreen are add-ons, though most add-ons cost under five hundred dollars.
+Slate says first deliveries are close, but many buyers won't get one until 2027. And early test drivers are split on whether it's worth it.
+So here's the real question.
+Will Americans buy less truck, for a lot less money?
+```
+On-screen notes: "Compact 2-seat EV vs full-size pickups — not like-for-like." / "KBB average transaction price, full-size pickups, Oct 2026, before incentives. Slate $24,950 base; $26,400 incl. $1,450 destination; before taxes and options." Re-verify price and delivery status on publish day.
+
