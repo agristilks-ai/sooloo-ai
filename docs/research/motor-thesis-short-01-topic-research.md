@@ -25,3 +25,26 @@ Date: 2026-12-01. Author: Claude (desk research, free web search only). Status: 
 | D | Why the $20,000 new car disappeared | Clear story, one number (13% vs 40%), strong visuals (vanishing cars) | Less timely; overlaps with A/B |
 
 Recommendation for an engineering pilot: B or A (single number, simple animated data scene, reuses Blender/FFmpeg pipeline). Final choice: owner.
+
+## Owner decision — 2026-12-01
+Owner selected **topic A** (the $24,950 Slate truck).
+
+## Job brief (SOP B01) — awaiting owner approval
+- Channel: Motor Thesis (Faceless). Audience: US car/truck shoppers and auto-curious viewers. Format: vertical Short, English, target 45 s (~110–120 spoken words).
+- Original angle: not "a cheap truck exists" (already widely covered) but **the gap** — the average full-size pickup buyer paid $67,912 in Oct 2026 (KBB) vs a $24,950 base Slate (≈2.7×), and *what was removed* to reach that price, ending on an open thesis: will US buyers accept less truck for less money?
+- Budget: EUR 0 new spend. Local Blender/FFmpeg; narration method still to be chosen under SOP A08 (free/already-paid option first).
+- Visual rights: no Slate press photos, logos or exact product replicas; original stylised generic pickup forms, charts and typography only.
+
+## Evidence register (SOP B04, draft)
+| ID | Claim | Source (publisher, date) | Note |
+|---|---|---|---|
+| C1 | Slate base price $24,950 before destination | KBB 2026-06-24; Electrek 2026-06-24 | Primary: Slate press release 2026-06-24 to be opened |
+| C2 | ≈$26,400 including destination | InsideEVs 2026-09-03 (via Business Insider) | KBB says destination not announced at launch — verify on slate.auto configurator |
+| C3 | Est. 205-mile range, single rear motor, RWD, 2 seats, one battery option | KBB 2026-06-24 | HP differs by source (180 vs 201) — do not state HP |
+| C4 | Factory gray; color via wrap; 200+ accessories, >80% under $500; no dealerships, RepairPal service network | KBB 2026-06-24; CBT News 2026-11-24 | |
+| C5 | Deliveries planned Q4 2026; some customers offered December; no customer delivery reported as of 2026-11-16 | Slate/press; InsideEVs 2026-09-03; slatemod.com 2026-11-16 (unofficial) | Re-check on render/publish day |
+| C6 | Average full-size pickup ATP $67,912, Oct 2026 | KBB/Cox 2026-11-10; Motor1; ConsumerAffairs | Primary: Cox Oct 2026 ATP tables PDF |
+| C7 | Industry ATP record $51,109, Oct 2026 | Cox Automotive Oct 2026 ATP report | Optional |
+| C8 | Ford's ~$30K electric truck ("Fathom") preorders early 2027 | InsideEVs 2026-09-03 (via WSJ) | Optional; verify name |
+| C9 | Early reviews mixed (handling praised; wind noise/value disputed) | CBT News 2026-11-24 | Optional |
+Conflicts: HP figures; destination fee; delivery date. Hook must not claim deliveries have happened unless verified.
