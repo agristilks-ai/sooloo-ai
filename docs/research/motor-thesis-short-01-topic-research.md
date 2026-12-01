@@ -97,3 +97,21 @@ Owner supplied an edited script (hook-first: "What if two electric pickups cost 
 
 ## Owner-supplied reference images — 2026-12-01 (not stored in repo)
 1. Slate Truck exterior press-style render (gray pickup, warehouse); 2. Slate interior render (phone mount, crank window handle, HVAC knobs); 3. generic exploded EV skateboard chassis illustration from a third-party test-equipment website (stock-style). Rights: none cleared. Use as art-direction reference only (warehouse mood, matte gray, exploded-chassis "how it works" shot). Do not place these images in the video unless Slate's media-kit terms (1–2) or a licence (3) explicitly allow it; build original 3D/graphics instead.
+
+## LOCKED narration v3.1 — owner approved 2026-12-01
+```
+What if two electric pickups cost less than one average American full-size truck?
+In October, the average new full-size pickup cost nearly sixty-eight thousand dollars, before incentives.
+The compact, two-seat Slate Truck starts at twenty-six thousand, four hundred dollars, including destination.
+Buy two, and you'd still have about fifteen thousand dollars left, before taxes.
+So how does Slate keep costs down?
+No traditional paint. Just gray body panels.
+Two seats.
+One battery, with an estimated two hundred five miles of range.
+Manual windows. No built-in infotainment system. Even speakers are optional.
+You order directly, without a traditional dealership.
+Slate expects deliveries to begin in late twenty twenty-six, with some buyers waiting until twenty twenty-seven.
+But here's the real question.
+Would Americans give up size, power and luxury for a dramatically cheaper truck?
+```
+Re-verify price ($24,950 base / $1,450 destination) and delivery status on publish day; any change reopens the script.
