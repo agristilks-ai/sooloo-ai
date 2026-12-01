@@ -22,3 +22,12 @@ Read docs/VISUAL_ROADMAP.md for the high-level execution map. Keep the roadmap a
 
 ## Mandatory video production SOP
 Read docs/VIDEO_PRODUCTION_GUIDE.md before any video-production work. Follow step IDs in order; never silently skip setup, dependencies, actual file creation, testing, rights checks or approval gates. Explain each manual step in Latvian with exact action, expected result, verification and recovery. Record actual evidence for PASS; optional steps require explicit N/A reason. Keep job state and private assets outside the public repository. Do not claim implementation from documentation.
+
+## Production tool restrictions (owner instruction, 2026-12-01 — permanent)
+- **Higgsfield is prohibited.** Do not access, install, integrate or use Higgsfield (MCP tools, API, web app, credits) under any circumstances.
+- **No paid external generation services** (video, image, voice, music) without the owner's explicit prior approval of the exact service and cost.
+- **Do not spend money or credits** of any kind without explicit approval. Present exact costs first.
+- **Approved production tools:** ComfyUI, Blender, Remotion, Premiere Pro, DaVinci Resolve, FFmpeg, Python. Prioritize local AI generation and reusable workflows on the owner's workstation.
+- If local hardware cannot reach the required visual quality, explain the limitation and present alternatives with exact costs **before** proceeding.
+- Do not produce a video exclusively in Blender; Motor Thesis uses a hybrid workflow (photorealistic visuals, official media only where rights permit, local AI generation, Blender engineering animation with realistic models, Remotion motion graphics, cinematic edit and sound). Never misrepresent a real vehicle.
+- Visual samples require owner approval before full production. Production stays paused until the owner approves the proposed workflow.
