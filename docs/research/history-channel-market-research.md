@@ -265,3 +265,6 @@ Acceptance criteria: no primitive placeholder visible; every number sourced; own
 - 6 GB VRAM limits Cycles and dense vegetation; must be benchmarked, not assumed.
 - Megascans terms: confirm each listing is free on Fab at download time.
 - Synthetic-content disclosure will be required for photoreal reconstructions.
+
+## Owner decisions — 2026-12-01 17:17
+Approved: (1) first documentary **"How Rome Moved Water Without Pumps"** (aqueducts, option B); (2) working channel name **Chisel & Crown**, subject to the owner's own EUIPO/USPTO/WIPO and domain checks — nothing registered; (3) next step: licensed asset shortlist for the 45–60 s prototype (R8) with per-asset fields (URL, author, licence, commercial use, attribution, format, size, texture resolution, VRAM estimate, historical reference). No downloads, rendering or production until the owner approves that shortlist.
