@@ -118,3 +118,11 @@ Re-verify price ($24,950 base / $1,450 destination) and delivery status on publi
 
 ## Voice pilot (SOP A08 / B08) — 2026-12-01
 Method: Kokoro-82M via kokoro-onnx (open weights, Apache-2.0; free, runs locally, no API/credits). Generated full locked narration in a Linux container, speed 1.05, 0.28 s pause between lines: am_fenrir 54.1 s, am_michael 60.1 s, bm_george 60.9 s. Samples sent to owner for listening; pronunciation not yet checked by ear; voice not yet chosen. Licence of model and voice packs to be re-confirmed from the official model card before publishing. Audio files kept out of repo.
+
+## 3D asset research (asset-first workflow) — 2026-12-01
+Owner direction: stop primitive geometry; use professional, license-verified assets; never present a generic pickup as Slate.
+- Slate Truck models: none free found. Paid third-party replicas only: CGTrader Slate Truck EV 2027 ($45, .blend 209 MB, "Royalty Free No AI"), HQ variant (.blend 219 MB), Slate SUV variants ($25–60); RenderHub same vendor ($39, sale $27.30) under an Extended Use License with an **Editorial Use Only** restriction because the depicted IP is not endorsed by Slate. Accuracy vs the production truck unverified (models built from 2025 renders).
+- Free realistic modern pickups: scarce. Sketchfab CC-BY results found are mostly low-poly/game assets (e.g. "Truck" by roy.3dartist, CC BY, 36.8k tris; design origin unclear). No free high-detail modern unbranded pickup confirmed yet.
+- Paid generic unbranded option seen: CGTrader "Generic Midsize Pickup Truck" ($25, unbranded, no logo).
+- Environments/materials: Poly Haven (HDRIs, textures, models) and ambientCG (PBR materials) are CC0 — free for commercial use; per-asset check still applies.
+Status: nothing downloaded or purchased; awaiting owner decision.
