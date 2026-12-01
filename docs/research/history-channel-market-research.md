@@ -1,4 +1,5 @@
 # History channel — market research & strategy proposal
+> Revision 2 (2026-12-01, after independent ChatGPT review: APPROVE WITH CHANGES) is appended below and supersedes sections 3, 4, 5 and 9 of revision 1 where they differ. CPM/revenue projections removed as unsupported.
 Research date: 2026-12-01 (Claude, free desk research). Status: **proposal for owner approval — no production, rendering, downloads or channel creation started.**
 
 ## Method and limits (read first)
@@ -42,7 +43,6 @@ Research date: 2026-12-01 (Claude, free desk research). Status: **proposal for o
 - **Visual gap:** most faceless history = 2D stickman, stock maps or AI slideshows. 3D cinematic documentary style (fern, PULSAR) performs strongly but is rare in history — **opportunity for cinematic 3D reconstruction**.
 - **Sleep-history niche:** large volume, low effort, saturated; high policy risk.
 - **Platform risk (verified):** YouTube's July 2026 inauthentic-content guidance demonetizes generic/repetitive/template content, off-putting content, and AI personas on sensitive topics; AI assistance is allowed when each video offers distinct value. Implication: few, distinct, well-researched videos — not volume.
-- **CPM (assumption, single source):** history/storytelling CPM reported ~$15–25 by a creator-tools blog; treat as unverified.
 
 ## 3. Five sub-niches evaluated (1 = weak, 5 = strong)
 | Sub-niche | Demand | Competition (5 = little) | Originality potential | Monetization | Feasibility on RTX 4050 | Note |
@@ -108,3 +108,160 @@ Environment-first 3D: Megascans/Poly Haven terrain + heritage scans → Blender 
 
 ## 9. Proposed first documentary
 **"How the Romans Built a Dome That Has Stood for 1,900 Years" (Pantheon, ~10–12 min).** Why: strong evergreen search interest, clear engineering story (coffers, step rings, lighter aggregate toward the top, oculus), visually ideal for layer-by-layer 3D build, minimal character animation. Open items: verify facts at step B; find a rights-cleared Pantheon model or build from licensed scans/plans; Shorts cut-downs later.
+
+---
+# REVISION 2 — corrections after independent review (2026-12-01)
+Positioning adopted for evaluation: **"Ancient worlds. Rebuilt from evidence."** Pillars: ancient engineering, lost cities, ancient daily life. Evidence system on screen: DOCUMENTED / RECONSTRUCTED / DEBATED; every claim traceable to a credible source.
+
+## R1. Corrected competitor analysis (direct competitors first)
+Observation date 2026-12-01 unless stated. Views are lifetime totals at the snapshot date, so recent uploads are understated. Ratio = views ÷ subscribers.
+
+**Manuel Bravo** — https://www.youtube.com/channel/UCdZGNOYhDdHJ8HtsLdMR88w — 709,000 subs (vidIQ, 2026-12-01). Architecture/urban explainers (Rome, Egypt, cathedrals), EN + ES versions. Most direct style competitor for "engineering explained".
+| Published | Title | Length | Views | Ratio |
+|---|---|---|---|---|
+| 2026-11-13 | Notre Dame Explained | 24:06 | 59,791 | 0.08 |
+| 2026-09-17 | Versailles Explained | 17:27 | 939,921 | 1.33 |
+| 2026-09-24 | Versalles Explicado (ES) | 17:29 | 162,832 | 0.23 |
+| 2026-06-19 | The Most Beautiful Cathedral in France | 15:29 | 52,991 | 0.07 |
+| 2026-06-26 | La Catedral Más Impresionante… (ES) | 15:28 | 35,670 | 0.05 |
+| 2026-05-21 | Madrid Explained | 17:58 | 292,799 | 0.41 |
+| 2026-05-29 | Madrid Explicado (ES) | 18:01 | 356,136 | 0.50 |
+| 2026-04-01 | La Arquitectura del Palacio Real… (ES) | 17:43 | 13,800 | 0.02 |
+Shorts (separate): Ancient Greek Architecture (1:23, 11,904), Greatest Gothic Cathedrals (1:04, 34,829). Pattern: "[Place] Explained", 15–24 min, map + 3D/aerial + photo hybrid; large variance (0.02–1.33).
+
+**History in 3D** — https://www.youtube.com/@historyin3d — 110,000 subs (vidIQ, 2026-11-18). Highly detailed custom 3D reconstruction of ancient Rome; virtual walking tours.
+| Published | Title | Length | Views | Ratio |
+|---|---|---|---|---|
+| 2026-10-31 | Trajan's Markets – Virtual Tour | 11:41 | 17,943 | 0.16 |
+| 2026-08-31 | Via Appia – Virtual Tour, Part 1 | 14:25 | 32,298 | 0.29 |
+| 2026-08-24 | Theater of Pompey | 12:13 | 16,925 | 0.15 |
+| 2026-03-30 | Top 5 Greatest Baths | 8:23 | 7,258 | 0.07 |
+| 2026-03-16 | The exact spot where Gaius Caesar ended his life | 5:12 | 23,470 | 0.21 |
+| 2026-03-02 | Triumphal Route – walking tour | 26:13 | 15,235 | 0.14 |
+| 2026-02-13 | Porta Appia to St. Peter's basilica | 21:47 | 182,463 | 1.66 |
+| 2026-01-27 | Walking along Subura | 26:04 | 19,443 | 0.18 |
+| 2026-01-14 | Coloseum to Pantheon | 22:46 | 72,742 | 0.66 |
+Short/announcement: Rome in 3D Game DEMO (1:30, 4,828). Lesson: world-class 3D alone does not guarantee views; walking tours without a story question mostly score 0.1–0.3.
+
+**History Time** — https://www.youtube.com/@HistoryTime — 1.34M subs (vidIQ, 2026-11-21). 1–3 h archaeology documentaries; narration over maps/photos/art.
+| Published | Title | Length | Views | Ratio |
+|---|---|---|---|---|
+| 2026-11-03 | Britain After Rome – The Irish Invasion | 1:26:07 | 135,083 | 0.10 |
+| 2026-08-28 | What Happened To The Sunken City Of Naxos? | 1:03:06 | 299,815 | 0.22 |
+| 2026-07-17 | Homer's Odyssey – The Real History & Archaeology | 1:13:02 | 1,070,114 | 0.80 |
+| 2026-07-11 | The Real Trojan War – Archaeology & History | 1:28:25 | 437,676 | 0.33 |
+| 2026-06-13 | The Amazon Wasn't Empty: prehistoric cities | 2:15:30 | 274,205 | 0.20 |
+| 2026-04-25 | After Alexander – Greco-Bactrians | 1:35:47 | 281,431 | 0.21 |
+| 2025-11-19 | The Forgotten Origins Of Medieval Britain | 2:54:46 | 769,376 | 0.57 |
+| 2025-06-13 | Who Made The Nazca Lines? And Why? | 1:46:08 | 938,401 | 0.70 |
+(Conference streams excluded; no recent Shorts.) Lesson: "real history behind a famous myth / lost city" questions outperform.
+
+**World of Antiquity** — https://www.youtube.com/@worldofantiquity — 362,000 subs (vidIQ, 2026-11-26; views as of 2026-09-05). Archaeology-literate listicles and reviews.
+| Published | Title | Length | Views | Ratio |
+|---|---|---|---|---|
+| 2026-08-27 | 10 Heated Controversies Shaking Up Ancient History | 35:09 | 198,787 | 0.55 |
+| 2026-08-16 | 10 Famous Ancient Events That Never Happened | 30:48 | 279,789 | 0.77 |
+| 2026-08-02 | The Largest Pyramid in the World | 14:52 | 60,335 | 0.17 |
+| 2026-07-28 | The Rise and Fall of the Zapotec Empire | 37:56 | 20,227 | 0.06 |
+| 2026-07-22 | Ancient Historian Reviews Nolan's ODYSSEY | 20:52 | 42,356 | 0.12 |
+| 2026-07-17 | 20 Greatest Historical Discoveries of 2025–2026 | 43:37 | 232,753 | 0.64 |
+Lesson: myth-busting and "what scholars debate" framing performs — supports our DEBATED layer.
+
+Identity verified, statistics NOT retrieved (handle page shows no counts; not analysed):
+- **TimeWarp Cities** — https://www.youtube.com/@timewarpcities — evidence-based city reconstructions (Ancient Rome, Medieval Paris, Tenochtitlan), weekly; closest positioning overlap → must be analysed before launch.
+- **Rome Unscrolled** — https://www.youtube.com/@romeunscrolled — little-known facts about ancient Rome.
+- **ancient editions** — https://www.youtube.com/@ancienteditions — human evolution/prehistory; declares its visuals interpretive.
+- **Paladin** — channel identity NOT verified (several unrelated channels share the name); excluded until a URL is supplied.
+Audience comments: not accessible with current tools — no comment claims are made.
+
+## R2. Verified market evidence (summary)
+- Strong performers among direct competitors are framed as a question or myth vs evidence (Odyssey 0.80, Nazca 0.70, "Events That Never Happened" 0.77, Versailles 1.33), not as neutral tours.
+- High-end 3D alone (History in 3D) is not sufficient; story framing drives views.
+- Competition in "engineering/architecture explained" is real (Manuel Bravo, History in 3D, TimeWarp Cities) → low-competition score lowered.
+- YouTube monetization: inauthentic (mass-produced/repetitive/template) content is ineligible (YouTube Help 1311392; July 2026 clarification). Realistic altered/synthetic content must be disclosed at upload; disclosure does not limit audience or monetization eligibility (YouTube Help 14328491). Our photoreal reconstructions of real places → **disclose as altered/synthetic** and label RECONSTRUCTED on screen.
+
+## R3. Revised niche scores (Demand / Low competition / Originality / Monetization / Feasibility; hypotheses)
+| Niche | Reviewer | Claude after evidence | Comment |
+|---|---|---|---|
+| Ancient engineering | 4/2/4/3/3 | **4/2/4/3/3** agree | competitors above confirm 2; accurate architecture is hard → 3 |
+| Ancient daily life | 4/2/4/3/3 | **4/2/4/3/2** | people/characters and costume accuracy are the hardest asset class on 6 GB VRAM |
+| Lost cities | 4/2/4/3/3 | **4/2/4/3/3** agree | History Time results support demand |
+| Rise & fall | 5/1/2/3/2 | **5/1/2/3/2** agree | |
+| Historical mysteries | 4/2/3/3/3 | **4/2/3/3/3** agree; reputational risk noted | |
+Unsupported CPM/revenue figures removed.
+
+## R4. Channel name verification (2026-12-01)
+| Check | Chisel & Crown | The Builders of Old |
+|---|---|---|
+| YouTube handle | @ChiselAndCrown — fetch returned site error (no page) | @TheBuildersOfOld — site error (no page) |
+| Exact-name channels | not checked via YouTube search (no API) | not checked |
+| Web brands | none found for the exact phrase; similar: "Chisel & Cloth" (US TM, clothing, serial 98872848), Crown Hand Tools (chisel maker) | no identical brand found; many book titles "The Builders…" |
+| Domains | NOT verified (no WHOIS access) | NOT verified |
+| EUIPO / USPTO / WIPO | NOT searched (dynamic databases not reachable) | NOT searched |
+A failed page request does not prove availability. Owner manual checks before any registration: EUIPO eSearch, USPTO Trademark Search, WIPO Global Brand Database; YouTube search for exact name; domain registrar lookup (.com). Nothing registered.
+
+## R5. First documentary recommendation — A (Pantheon) vs B (Aqueducts)
+| Criterion | A. Pantheon dome | B. How Rome moved water without pumps |
+|---|---|---|
+| Demand | high, evergreen | high, evergreen |
+| Existing coverage | heavy (History in 3D "Coloseum to Pantheon", many explainers) | heavy but mostly generic; few show gradient + siphon hydraulics visually |
+| Original angle | aggregate-density gradient, coffers, step rings | "17 m of fall over 50 km" + inverted siphons as the counter-intuitive twist |
+| Sources | core facts documented; construction method (centering, casting sequence) DEBATED (e.g. Brandon/Wilson "Pantheon 1.0" speculative paper) | Frontinus, Vitruvius, modern hydraulic studies (Chanson, Ortloff), site data |
+| Licensed assets | needs an accurate interior + coffer geometry → custom modelling, high accuracy risk | modular: arches, channel, terrain, stone (Megascans/Poly Haven) |
+| Visual potential | superb interior light, dome cross-section | gradient visualisation, channel cross-section, siphon cutaway, landscape scale |
+| Production time | higher (one complex hero building) | moderate (repeated modules) |
+| Rendering | interior GI/light beam → Cycles-heavy | outdoor; EEVEE feasible for most shots |
+| Asset reuse | low outside Pantheon | high: arches, roads, terrain, stone for future Roman episodes |
+Verified facts used: Pantheon completed c. 125 CE under Hadrian; dome of tufa and scoria concrete, five rings of 28 coffers decreasing upward, 8.8 m oculus (World History Encyclopedia); lighter aggregate higher up; largest unreinforced concrete dome. Do NOT claim self-healing lime-clast chemistry explains the Pantheon's survival. Aqueducts: the Nîmes aqueduct's source is only 17 m above the Nîmes distribution basin over ~50 km; Pont du Gard descends 2.5 cm in 456 m (Wikipedia, sourced); the Gier aqueduct (Lyon) crossed deep valleys with inverted siphons using lead pipes on bridge arcades (ASCE 2008 paper; Wikipedia).
+**Recommendation: B — How Rome Moved Water Without Pumps**, because sources are stronger, fewer disputed construction claims, modular licensed assets, EEVEE-friendly rendering and high asset reuse.
+
+## R6. Commercially licensed asset shortlist (source-level verified; per-asset fields to be completed before download approval)
+| Source | Licence (verified) | Commercial | Attribution | Notes |
+|---|---|---|---|---|
+| Quixel Megascans on Fab | Fab Standard License; full library free (Epic, Nov 2026, listings updated by 12 Nov) | yes, any tool incl. Blender | no | no standalone redistribution; account required; check each listing shows free |
+| Poly Haven (HDRIs, textures, models) | CC0 | yes | no | — |
+| ambientCG (materials) | CC0 | yes | no | — |
+| Sketchfab cultural heritage | per model: CC0 / CC BY / NC | CC0/CC BY yes; NC no | CC BY yes | reject NC and editorial-only |
+| Smithsonian Open Access (3D) | CC0 (via Sketchfab public-domain dedication) | yes | no | objects, not Roman buildings |
+| BlenderKit | Royalty Free or CC0; all downloads commercial | yes | no | no resale of models |
+| Mixamo | royalty-free for personal/commercial/non-profit projects; no redistribution of raw assets | yes | no | characters are generic, not period-accurate → avoid for historical people |
+Per-asset table (URL, author, licence, format, size, texture res, VRAM need, historical reference) will be filled for the B shot list only after owner approval of topic; no downloads made.
+
+## R7. Realistic production pipeline (RTX 4050 6 GB, 24 GB RAM)
+1. Research & claim register (sources, DOCUMENTED/RECONSTRUCTED/DEBATED tags) → script → owner approval.
+2. Kokoro narration first; edit timing drives shots.
+3. Asset kit per episode: Megascans terrain/stone, Poly Haven HDRI, modular arch/channel built to published dimensions (reference drawings cited), no primitive placeholders in final frames.
+4. Blender: EEVEE for landscapes and motion; Cycles only for 2–3 hero stills/close-ups; 2K textures, instancing, simplified distant geometry to fit 6 GB.
+5. Remotion: maps (route, elevation profile), gradient diagram, siphon cutaway labels, evidence tags, sources on screen.
+6. ComfyUI: only skies/matte backgrounds, labelled RECONSTRUCTED; no AI images of real artefacts as if real.
+7. Edit in Premiere/DaVinci with sound design (water, stone, wind); disclose altered/synthetic content at upload.
+No full-city reconstructions, no character animation at launch.
+
+## R8. Prototype plan — 45–60 s test segment (part of the future long-form, not a Short)
+Narration v0 (~105 words, all figures from R5 sources):
+> Fifty kilometres. Seventeen metres of fall. No pumps.
+> In the first century AD, engineers had to carry spring water to the Roman city of Nemausus — modern Nîmes. The spring sat only seventeen metres above the city's distribution basin.
+> So the channel had to fall all the way — but only just. Across the Pont du Gard, the water drops about two and a half centimetres in four hundred and fifty-six metres.
+> Where valleys were too deep for arches, Roman engineers near Lyon chose another answer: sealed lead pipes that ran down into the valley and up the other side.
+> Gravity, measured to the centimetre.
+| # | Shot (≈s) | Content | Camera / light | Tool | Evidence tag |
+|---|---|---|---|---|---|
+| 1 | 0–5 | dawn landscape, river gorge, aqueduct silhouette | slow aerial push-in, low warm sun, haze | Blender EEVEE, Megascans terrain, Poly Haven HDRI | RECONSTRUCTED |
+| 2 | 5–14 | animated map: spring → Nîmes, 50 km route, elevation profile 17 m | 2D map pan | Remotion | DOCUMENTED |
+| 3 | 14–24 | channel cross-section on the bridge, water flowing, "2.5 cm / 456 m" measurement | macro dolly along channel | Blender EEVEE + Remotion labels | DOCUMENTED (figures) / RECONSTRUCTED (visual) |
+| 4 | 24–30 | exaggerated gradient diagram (marked "vertical scale exaggerated") | static to slow tilt | Remotion | DOCUMENTED |
+| 5 | 30–44 | inverted siphon cutaway: header tank, pipes down valley, bridge, up again | lateral tracking, cutaway reveal | Blender (Cycles hero still + EEVEE motion) | DOCUMENTED principle / RECONSTRUCTED geometry |
+| 6 | 44–55 | wide shot of arches at golden hour, title card | crane-up, rim light | Blender EEVEE | RECONSTRUCTED |
+Materials: limestone (Megascans scan), lead pipe (ambientCG metal, aged), water (Blender principled + normal map). Sound: river ambience, water trickle, stone resonance, low drone; licensed/CC0 libraries only.
+Estimated (NOT measured) needs: EEVEE 1080p with 2K textures ~3–5 GB VRAM; Cycles hero stills may hit the 6 GB limit → test at 1 hero frame first. Proposed settings: EEVEE 1920×1080 (16:9 long-form), 24 fps, 64 TAA samples; Cycles OptiX 128 spp + denoise for stills.
+Measurement protocol: render time per frame from Blender log; peak VRAM via `nvidia-smi --query-gpu=memory.used --format=csv -l 1` logged during render; RAM via Windows performance counters; total production hours logged per step; visual quality by owner scorecard (composition, light, materials, motion, legibility; 1–10) against the cinematic standard; historical accuracy by checking each on-screen claim against the claim register; reusability = count of assets reused in shot list and tagged for library.
+Acceptance criteria: no primitive placeholder visible; every number sourced; owner visual score ≥ 8 to proceed (9/10 remains the target); render fits 6 GB without crashes; total render ≤ overnight.
+
+## R9. Remaining risks and unresolved questions
+- TimeWarp Cities statistics and overlap not yet analysed; Paladin identity unknown.
+- No comment mining → audience questions inferred only from titles.
+- Names: trademark/domain checks pending (owner manual).
+- Accurate Pont du Gard/channel/siphon geometry needs cited drawings; risk of inaccurate reconstruction.
+- 6 GB VRAM limits Cycles and dense vegetation; must be benchmarked, not assumed.
+- Megascans terms: confirm each listing is free on Fab at download time.
+- Synthetic-content disclosure will be required for photoreal reconstructions.
