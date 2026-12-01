@@ -48,3 +48,26 @@ Owner selected **topic A** (the $24,950 Slate truck).
 | C8 | Ford's ~$30K electric truck ("Fathom") preorders early 2027 | InsideEVs 2026-09-03 (via WSJ) | Optional; verify name |
 | C9 | Early reviews mixed (handling praised; wind noise/value disputed) | CBT News 2026-11-24 | Optional |
 Conflicts: HP figures; destination fee; delivery date. Hook must not claim deliveries have happened unless verified.
+
+## Direction approved (SOP B05) — 2026-12-01
+Owner approved the hook / 3-beat direction: (1) the $67,912 vs $24,950 gap, (2) what was removed, (3) open thesis.
+
+## Narration v1 (SOP B06) — draft, not locked
+```
+In October, the average full-size pickup in America sold for sixty-seven thousand, nine hundred twelve dollars.
+This truck starts at twenty-four thousand, nine hundred fifty.
+You could buy two, and still have eighteen thousand left.
+So what did they take out?
+Paint. Every one leaves the factory gray. Want color? Wrap it.
+Seats. There are two.
+Battery choice. There's one, with about two hundred five miles of estimated range.
+And the dealership. You order direct, and independent shops handle service.
+Almost everything else is an add-on, and most cost under five hundred dollars.
+First deliveries are due before the year ends, and early reviewers are split on whether it's worth it.
+So here's the real question.
+Will Americans buy less truck, for a lot less money?
+```
+~118 words ≈ 45–50 s at 145–155 wpm. On-screen footnote needed: "Base price before destination, taxes and fees. Full-size pickup average: Kelley Blue Book, Oct 2026."
+Claim links: line 1 → C6; line 2 → C1; line 3 → arithmetic 67,912 − 2×24,950 = 18,012; lines 5–8 → C3, C4; line 9 → C4; line 10 → C5, C9.
+B07 self-check done by drafting agent; independent review (second agent/ChatGPT) still required before lock. Re-verify C5 on publish day.
+
