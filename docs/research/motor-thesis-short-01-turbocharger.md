@@ -29,3 +29,6 @@ Materials/PBR and part separation not stated on any page; must be inspected afte
 | Turbocharger Compressor Wheel (2c0669ec…) | Marcel (MarcelBittrich) | 22.2k | single compressor wheel — macro insert shots |
 | Turbocharger (624d65ab…) | _JooL_ | 10.8k | materials only, low detail — reject |
 Not yet verified: actual geometry quality, separable rotating parts, materials. Requires owner visual check in the Sketchfab 3D viewer, then download approval (free Sketchfab login). Attribution required in the video description for every CC BY asset.
+
+## Selected model inspected — 2026-12-01
+Owner chose ml-design "Car Turbocharger" (CC BY 4.0; attribution required). Owner downloaded the zip (FBX 7.4, 7.8 MB + 16 PNG PBR textures: albedo/metalness/roughness-or-gloss/normal for copper, metal, metal-rough, metalblack). Inspection in Blender 5.3: one merged mesh, 276,102 tris, real-world size ~26.7 × 26.6 × 23.9 cm; separates into 53 loose parts (housings, wheel/blade sets, bolts) → exploded view feasible; rotating-wheel grouping still to be identified. Textures were not linked in the FBX; relinked by script. CPU preview render (Cycles 48 spp, 720×1280) confirms credible cast/polished metal look; lighting/framing of the preview not final. Asset kept outside the public repo.
