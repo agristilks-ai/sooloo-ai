@@ -1,5 +1,5 @@
 # TILKSWEB — shared project status
-Updated 2026-11-30. This is a documentation checkpoint, not a fresh code/deployment audit.
+Updated 2026-12-01. Includes a fresh repository/live-site check and a verified local scripted Blender → MP4 smoke test (see handoff log).
 ## Visual project map
 ```mermaid
 flowchart TD
@@ -18,16 +18,16 @@ Four faceless channels share the pipeline; founder channel uses authentic A-roll
 ## Status
 | Area | Status | Evidence / caveat |
 |---|---|---|
-| Website | Previously merged | PR #1 reported merged; live current deployment not rechecked |
+| Website | Live, rechecked 2026-12-01 | https://tilksweb.com loads (title "TilksWeb — Building an AI Business in Public", `noindex`); /studio shows login. Homepage hero says "Real results" with none shown yet — copy review pending owner |
 | Legacy Studio | Historical verification | README records v0.10 checks on 2026-11-24; not proof of new media pipeline |
-| Media OS phase one | Needs verification | PR #2 / media-os-phase-one last known draft; inspect current head, tests, migration and preview before merging |
+| Media OS phase one | Needs verification | 2026-12-01: PR #2 still open draft, 3 commits ahead / 45 behind main, merges without textual conflict; full review, tests on merged result, migration and preview NOT yet done |
 | Research, source engine and book library | Planned | Master Plan requirements, no confirmed implementation |
-| Skills, agent team, SVG/3D library, video pipeline | Planned; local component smoke tests passed | SDXL image and Blender still render verified; animation/export and full pipeline not verified |
+| Skills, agent team, SVG/3D library, video pipeline | Planned; local component smoke tests passed | SDXL image, Blender still render and scripted Blender animation → MP4 verified (2026-12-01); full pipeline not verified |
 | Remote control, browser automation, survival library | Optional candidates | Availability, setup, costs unverified |
 | YouTube publishing, analytics, revenue | Planned / unverified | No verified new channel output or revenue in this checkpoint |
 | SIA | Planned | Registration not confirmed |
 ## Next actionable task
-Resume the local workstation checkpoint below. Verify the existing animation or supersede it with a documented scripted render; export and play a short local MP4. Check PR #2 and deployment separately when working on Media OS. Do not wait for every module. No paid calls or public uploads without authorization.
+First practical milestone (SOP): owner selects the topic for one original English 30–60-second Automotive Intelligence Short; then sources/rights, script and audio timing, storyboard and the first reusable scene. Separately: full PR #2 review. Render-speed investigation (3.7 s/frame on RTX 4050 for a trivial scene) before long-form. No paid calls or public uploads without authorization.
 
 ## Workstation checkpoint — 2026-11-30
 Evidence: owner-provided Windows screenshots, command outputs and first generated PNG in the November 29 setup session. These are local workstation results, not a fresh remote execution or deployment audit. Do not repeat passed installation checks unless a specific dependency or environment change requires it.
@@ -38,7 +38,7 @@ Evidence: owner-provided Windows screenshots, command outputs and first generate
 | npm | PASS — 11.20.0 via `npm.cmd --version` | Use npm.cmd in PowerShell; npm.ps1 was blocked by execution policy, which was not changed |
 | Git | PASS — 2.56.1 installed and responds to `git --version` | Local repo clone, authentication and branch verification pending |
 | Python | PASS — 3.14.2 responds to `python --version` | Dependency compatibility not tested; ComfyUI has its own Python environment |
-| FFmpeg | PASS — 9.1 responds after reopening PowerShell | Actual video encode/export smoke test pending |
+| FFmpeg | PASS — 9.1 responds; encode PASS 2026-12-01 (120 PNG → H.264 MP4 via smoke test) | — |
 | FFprobe | PASS — 9.1 responds to `ffprobe -version` | Inspect first exported MP4 |
 | Claude Code | CLI PASS — 2.1.332 installed and version verified | Account authorization and actual coding session pending; owner defers use until Dec 1 subscription renewal; no extra paid usage authorized |
 | ComfyUI | Local server and browser UI PASS — 0.46.3, port 8188 | Programmatic queue/API integration and repeatable batch execution not implemented |
@@ -46,7 +46,7 @@ Evidence: owner-provided Windows screenshots, command outputs and first generate
 | First SDXL image | PASS — actual 768×768 astronaut-on-Mars PNG produced locally, seven nodes and nine links, 20 steps, CFG 8, Euler/simple, batch 1 | Runtime and peak GPU memory not measured; local workflow JSON backup supplied to owner, successful re-import not independently confirmed |
 | NVIDIA RTX 4050 Laptop GPU | PASS — nvidia-smi detects device, 6 GB VRAM; observed idle/low-load snapshot ~51°C, ~3.97 GB VRAM in use; driver 591.74, driver CUDA support 13.1 | Not a sustained load benchmark; test rendering performance and memory under real workload |
 | Blender | PASS — application opens (version reported 5.3.0); OptiX RTX 4050 selected, preferences saved; Cycles GPU Compute, render max samples 64 and denoise configured | Simple cube still render completed; precise render duration and GPU telemetry not measured |
-| Blender animation | IN_PROGRESS — cube rotation keyframes attempted at frames 1 and 120; timeline corrected to Start 1 / End 120 | Last screenshot raised concern that Z rotation remained 360° at frame 35. Owner paused before verification. Rotation across timeline and MP4 export are NOT PASS. Saving .blend was instructed but not confirmed. Do not recreate setup from scratch. |
+| Blender animation | PASS 2026-12-01 — hand-built cube superseded by scripted test `tools/blender/smoke_test.py` | Owner screenshot: rotation keyframes PASS (linear 0→360°), .blend saved, 120/120 frames rendered on GPU OptiX RTX 4050 in 449 s (3.7 s/frame, 1280×720, 32 samples, denoise), MP4 created, FFprobe h264 1280×720 120 frames 4.00 s, RESULT ALL PASS; owner watched MP4 and confirmed smooth rotation. Output kept privately in owner's Documents/TILKSWEB_private/smoke_test (not in repo). Earlier manual failure cause: default Bezier easing. Render speed not yet optimized. |
 
 All completed local image and still-render smoke tests used no paid AI-generation API credits; electricity, time and subscriptions are separate costs. No end-to-end video, automated Blender pipeline, ComfyUI batch automation, commercial-quality animation, YouTube publication or monetization has been validated yet.
 
@@ -87,3 +87,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - This is a documentation and owner-reported channel setup checkpoint, not an API verification, monetization check, video production or deployment. Exact handles and channel IDs remain unverified. Next channel task: prepare original brand identity for the two launch-priority channels while continuing the existing local video pilot; no additional channel creation or paid tooling is required by this update.
 
 - 2026-11-30: Owner explicitly made cinematic visual quality mandatory for all active channels and public visual assets. Added cross-channel standard to Master Plan, AGENTS.md, CLAUDE.md and final production QC in the SOP. This is a documentation update only; no new assets, software functionality, video quality result, production test or paid usage is claimed. The next local production pilot remains unchanged.
+
+- 2026-12-01 (Claude): Repository check — main f48fbfd, `node --test` 31/31 PASS, CI green on main, no secrets found in history; live site and /studio load; PR #2 still draft (see status table). Added reusable `tools/blender/smoke_test.py` (Blender 5.3 background script: scene, linear keyframes with numeric check, Cycles GPU render, FFmpeg MP4, FFprobe check). Verified first in a Linux container with bpy 5.3.0 (CPU, reduced resolution), then on the owner's Windows workstation: ALL PASS on RTX 4050 OptiX and owner visual approval of the motion. Smoke test only — not a production asset or quality claim. Next: owner picks topic for first Automotive Intelligence Short.
+- 2026-12-01: Owner shared an 8-stage production pipeline overview: (1) market/competitor research — YouTube videos, comments, demand; (2) script and storyboard — ChatGPT + Claude; (3) AI voiceover; (4) visuals — ComfyUI + Blender; (5) animation/graphics — Blender + Remotion; (6) editing/render — FFmpeg + Premiere Pro; (7) quality control, target 9/10; (8) publishing and analytics. Consistent with Master Plan V2.4 and SOP; only new item is Premiere Pro as an owner-listed editing tool (licence/availability not verified here). No strategy change. Correction: first faceless channel display name is Motor Thesis (Automotive Intelligence niche), per canonical registry; first Short topic must come from stage 1 research, not from unresearched suggestions.
+- 2026-12-01: Stage 1 desk research for Motor Thesis Short #1 recorded in [research/motor-thesis-short-01-topic-research.md](research/motor-thesis-short-01-topic-research.md): four candidate topics with sources and risks. Free web search only; no YouTube comment data retrieved; figures to be re-verified at SOP step B. Awaiting owner topic choice.
