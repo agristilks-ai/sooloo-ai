@@ -115,3 +115,6 @@ But here's the real question.
 Would Americans give up size, power and luxury for a dramatically cheaper truck?
 ```
 Re-verify price ($24,950 base / $1,450 destination) and delivery status on publish day; any change reopens the script.
+
+## Voice pilot (SOP A08 / B08) — 2026-12-01
+Method: Kokoro-82M via kokoro-onnx (open weights, Apache-2.0; free, runs locally, no API/credits). Generated full locked narration in a Linux container, speed 1.05, 0.28 s pause between lines: am_fenrir 54.1 s, am_michael 60.1 s, bm_george 60.9 s. Samples sent to owner for listening; pronunciation not yet checked by ear; voice not yet chosen. Licence of model and voice packs to be re-confirmed from the official model card before publishing. Audio files kept out of repo.
