@@ -20,3 +20,12 @@ ARCHIVED 2026-12-01 by owner decision (not deleted). Research, locked narration 
 | "Turbocharger (w/ supports)" by arjuntripathi2k10 (e1167ee5…) | CC BY 4.0 | 14.6k tris | Low detail; 1:64 scale-model print asset with print supports — not premium; usable only as fallback after cleanup |
 | "Car Turbocharger" (086dde20…) | not verified | — | Page not readable from Claude's tools; owner/browser check needed |
 Materials/PBR and part separation not stated on any page; must be inspected after download (owner approval needed for download/login).
+
+## Wider free-model search — 2026-12-01 (Sketchfab listings, CC BY 4.0 = commercial OK with attribution)
+| Model | Author | Tris | Note |
+|---|---|---|---|
+| Car Turbocharger (d6b04f7d…) | Kappa_3D | 805.9k | "Complete model of a car turbocharger", Blender — top candidate for macro/cutaway |
+| Car Turbocharger (086dde20…, owner link #2) | ml-design | 276.1k | "Simple turbocharger modeled in Blender 3.0", high-poly — second candidate |
+| Turbocharger Compressor Wheel (2c0669ec…) | Marcel (MarcelBittrich) | 22.2k | single compressor wheel — macro insert shots |
+| Turbocharger (624d65ab…) | _JooL_ | 10.8k | materials only, low detail — reject |
+Not yet verified: actual geometry quality, separable rotating parts, materials. Requires owner visual check in the Sketchfab 3D viewer, then download approval (free Sketchfab login). Attribution required in the video description for every CC BY asset.
