@@ -91,3 +91,9 @@ Will Americans buy less truck, for a lot less money?
 ```
 On-screen notes: "Compact 2-seat EV vs full-size pickups — not like-for-like." / "KBB average transaction price, full-size pickups, Oct 2026, before incentives. Slate $24,950 base; $26,400 incl. $1,450 destination; before taxes and options." Re-verify price and delivery status on publish day.
 
+
+## Owner narration v3 — 2026-12-01
+Owner supplied an edited script (hook-first: "What if two electric pickups cost less than one average American full-size truck?"), using $26,400 incl. destination, "nearly $68K before incentives", manual windows, no built-in infotainment, optional speakers, direct ordering, deliveries late 2026 with some buyers in 2027, closing on giving up size, power and luxury. Claude check: consistent with evidence register and independent review. One wording fix proposed: line "That's a price difference of roughly fifteen thousand dollars for two Slates" is ambiguous → "Buy two, and you'd still have about fifteen thousand dollars left, before taxes." Awaiting owner lock.
+
+## Owner-supplied reference images — 2026-12-01 (not stored in repo)
+1. Slate Truck exterior press-style render (gray pickup, warehouse); 2. Slate interior render (phone mount, crank window handle, HVAC knobs); 3. generic exploded EV skateboard chassis illustration from a third-party test-equipment website (stock-style). Rights: none cleared. Use as art-direction reference only (warehouse mood, matte gray, exploded-chassis "how it works" shot). Do not place these images in the video unless Slate's media-kit terms (1–2) or a licence (3) explicitly allow it; build original 3D/graphics instead.
