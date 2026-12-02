@@ -230,10 +230,17 @@ Per-asset table (URL, author, licence, format, size, texture res, VRAM need, his
 ## R7. Realistic production pipeline (RTX 4050 6 GB, 24 GB RAM)
 1. Research & claim register (sources, DOCUMENTED/RECONSTRUCTED/DEBATED tags) → script → owner approval.
 2. Kokoro narration first; edit timing drives shots.
-3. Asset kit per episode: Megascans terrain/stone, Poly Haven HDRI, modular arch/channel built to published dimensions (reference drawings cited), no primitive placeholders in final frames.
-4. Blender: EEVEE for landscapes and motion; Cycles only for 2–3 hero stills/close-ups; 2K textures, instancing, simplified distant geometry to fit 6 GB.
+3. Asset kit per episode: reference brief per scene (cited dimensions, materials, period, setting); licensed or generated assets registered in the episode manifest; no primitive placeholders in final frames.
+4. Blender is OPTIONAL (owner decision 2026-12-02), not the default visual tool. Use it only for precise engineering cutaways, camera moves that need a consistent 3D layout, or as a depth/blockout guide for ComfyUI structure workflows. EEVEE first; 2K textures, instancing, simplified distant geometry to fit 6 GB.
 5. Remotion: maps (route, elevation profile), gradient diagram, siphon cutaway labels, evidence tags, sources on screen.
-6. ComfyUI: only skies/matte backgrounds, labelled RECONSTRUCTED; no AI images of real artefacts as if real.
+6. **R7.6 (revised, owner-approved 2026-12-02) — AI historical reconstructions.** AI-generated reconstructions (local ComfyUI by default; any paid generator only with the owner's explicit per-job spending approval — Higgsfield remains NOT approved, decision pending) are allowed as a primary visual technique for places, structures, landscapes and construction scenes, provided that:
+   a) each scene has a reference brief with cited sources (dimensions, materials, period, setting) linked to the claim register;
+   b) realistic reconstructions carry an on-screen "AI reconstruction" label on first appearance, a description note, and YouTube's altered/synthetic disclosure where required;
+   c) they are never presented as archival footage, photographs or scans, and never invent artefacts, inscriptions, documents, quotes or real people's likenesses;
+   d) numbers and engineering mechanisms (gradients, siphons, measurements) use deterministic diagrams, not AI imagery;
+   e) each accepted asset passes historical review (no anachronisms: modern roads, power lines, clothing, out-of-place vegetation);
+   f) the model or provider licence permits commercial use.
+   Supersedes the earlier rule "ComfyUI: only skies/matte backgrounds". Integration, saved workflows, scene pipeline and manifest: docs/COMFYUI_INTEGRATION.md.
 7. Edit in Premiere/DaVinci with sound design (water, stone, wind); disclose altered/synthetic content at upload.
 No full-city reconstructions, no character animation at launch.
 
