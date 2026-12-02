@@ -112,3 +112,9 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Open fact flag: gradient "2.5 cm over 456 m" (R5) vs Structurae "0.19 m/km" — must be reconciled before export. Dating: keep "first century AD" (pontdugard.fr c. 50 CE).
 - Spend: RunPod $10 deposit by owner; test ~$0.30; pod terminated. No paid generators used.
 - NEXT: motion clips for S01, S02, S04, S07 on a rented GPU (approval per session), retime diagrams to the 40.7 s narration, assemble, owner QC.
+
+## 2026-12-02 — Launch priority change: Food Ledger first (owner decision)
+- Owner decision: Food Ledger (Food Economics) becomes the first faceless production channel; the history channel (Chisel & Crown) is paused, assets and research preserved.
+- Reason (verified in EP01 tests): ancient-history visuals depend on AI reconstructions that the owner judged "very AI / unprofessional"; free real footage of Pont du Gard was not found. Food economics topics have abundant licensed real footage (Pexels/Pixabay), enabling a Netflix-style documentary look at $0.
+- Target style (owner): documentary, "like Netflix" — real footage, cinematic grade, minimal elegant titles, real music, gripping script.
+- Next: pick first Food Ledger topic, write a source-backed 45–60 s cold open, assemble from licensed real footage in DaVinci Resolve Studio. No paid services.

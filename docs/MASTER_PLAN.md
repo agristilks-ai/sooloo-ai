@@ -2,7 +2,7 @@
 Updated: 2026-11-30. Approved strategic direction; not a claim of implemented functionality.
 
 ## Business model
-Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: History (name TBD, first priority), Food Economics (Food Ledger), Animated Science (Curious Matter), Animated Survival (Last Instinct). Automotive Intelligence (Motor Thesis) was suspended and archived on 2026-12-01. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
+Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Food Economics (Food Ledger, first priority since 2026-12-02), History (Chisel & Crown working name, paused), Animated Science (Curious Matter), Animated Survival (Last Instinct). Automotive Intelligence (Motor Thesis) was suspended and archived on 2026-12-01. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
 
 ## Canonical YouTube channel registry — owner-approved 2026-11-30
 This registry is authoritative for channel display names, niche mapping and launch priority. The owner-provided YouTube channel-switcher screenshot confirms all seven display names are present. Four faceless brands plus one founder brand are the planned production portfolio; two additional channels are retained outside that portfolio.
@@ -10,9 +10,9 @@ This registry is authoritative for channel display names, niche mapping and laun
 | Channel display name | Role / niche | Production priority |
 |---|---|---|
 | TilksWeb | Founder-led AI business, build in public; authentic face and voice | Launch first, alongside the history channel |
-| History channel (name TBD) | Cinematic history documentaries | **First faceless production priority (owner decision 2026-12-01)** |
+| History channel (name TBD) | Cinematic history documentaries | **Paused 2026-12-02** (owner decision): EP01 tests showed AI reconstructions of ancient scenes did not reach publishable quality; all research, scripts and assets preserved |
 | Motor Thesis | Automotive Intelligence | **Suspended and archived 2026-12-01**; all research, scripts and assets preserved |
-| Food Ledger | Food Economics | Deferred until initial production is validated |
+| Food Ledger | Food Economics | **First faceless production priority (owner decision 2026-12-02)**: abundant licensed real footage allows a Netflix-style documentary look without AI-generated scenes |
 | Curious Matter | Animated Science | Deferred until initial production is validated |
 | Last Instinct | Animated Survival | Deferred until initial production is validated |
 | Rusty Flint | Existing legacy channel; preserve current theme and content | Reserve; no rebrand or new production required |
