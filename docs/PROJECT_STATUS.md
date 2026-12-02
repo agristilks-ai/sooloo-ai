@@ -104,3 +104,11 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Owner decisions 2026-12-02 08:44–08:45: (1) revised R7.6 APPROVED; (2) Higgsfield: decision pending — earlier prohibition stays; (3) model downloads for W3–W5 tests approved (show size before each); (4) copy cloud files to PC and stop old render APPROVED — done (`ChiselCrown_test\legacy_v0_cloud\`, 19 files). Narration: use 40.7 s version; original file not found → regenerate identical text/voice when production resumes.
 - Docs: R7 items 3, 4, 6 revised; new docs/COMFYUI_INTEGRATION.md (local API client plan, workflows W1–W6, mandatory scene pipeline, manifest, legacy inventory).
 - NEXT: authorise Claude Code on the PC → build comfy_client.py → acceptance tests W1/W2 → model size check and approved downloads for W3–W5 → regenerate 40.7 s narration → scene list + reference briefs for owner approval.
+
+### 2026-12-02 09:00–11:05 — ComfyUI integration acceptance + first EP01 key frames
+- Claude Code authorised on the owner's PC; local client `comfy_client.py` (health, run, remote --server, auth via env var, run log runs.jsonl) built and used. Evidence files on the PC: `Documents\ChiselCrown_test\comfy\ACCEPTANCE_W1_W2.md`, `ACCEPTANCE_W3.md`, `ACCEPTANCE_W5.md`, `runs.jsonl`.
+- W1, W2, W3 VERIFIED locally; W5 local works but too slow (44.5 min per 4 s clip, almost no motion); W5b on rented RTX 4090: 133 s, visible push-in, bridge stable (details in docs/COMFYUI_INTEGRATION.md).
+- EP01 opening: narration regenerated to 40.70 s (same text and voice); scene list v1 (7 scenes) APPROVED by owner; 16 key-frame candidates for S01/S02/S04/S07 made with W1/W3; recommended picks S01 #2, S02 #3, S04 #3, S07 #3 (owner chose motion option B; picks assumed accepted).
+- Open fact flag: gradient "2.5 cm over 456 m" (R5) vs Structurae "0.19 m/km" — must be reconciled before export. Dating: keep "first century AD" (pontdugard.fr c. 50 CE).
+- Spend: RunPod $10 deposit by owner; test ~$0.30; pod terminated. No paid generators used.
+- NEXT: motion clips for S01, S02, S04, S07 on a rented GPU (approval per session), retime diagrams to the 40.7 s narration, assemble, owner QC.
