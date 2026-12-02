@@ -2,15 +2,16 @@
 Updated: 2026-11-30. Approved strategic direction; not a claim of implemented functionality.
 
 ## Business model
-Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
+Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: History (name TBD, first priority), Food Economics (Food Ledger), Animated Science (Curious Matter), Animated Survival (Last Instinct). Automotive Intelligence (Motor Thesis) was suspended and archived on 2026-12-01. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
 
 ## Canonical YouTube channel registry — owner-approved 2026-11-30
 This registry is authoritative for channel display names, niche mapping and launch priority. The owner-provided YouTube channel-switcher screenshot confirms all seven display names are present. Four faceless brands plus one founder brand are the planned production portfolio; two additional channels are retained outside that portfolio.
 
 | Channel display name | Role / niche | Production priority |
 |---|---|---|
-| TilksWeb | Founder-led AI business, build in public; authentic face and voice | Launch first, alongside Motor Thesis |
-| Motor Thesis | Automotive Intelligence | First faceless launch |
+| TilksWeb | Founder-led AI business, build in public; authentic face and voice | Launch first, alongside the history channel |
+| History channel (name TBD) | Cinematic history documentaries | **First faceless production priority (owner decision 2026-12-01)** |
+| Motor Thesis | Automotive Intelligence | **Suspended and archived 2026-12-01**; all research, scripts and assets preserved |
 | Food Ledger | Food Economics | Deferred until initial production is validated |
 | Curious Matter | Animated Science | Deferred until initial production is validated |
 | Last Instinct | Animated Survival | Deferred until initial production is validated |
@@ -248,3 +249,6 @@ Derived TILKSWEB operating rules:
 
 ## Working rules
 Plan → research → design → architecture → build → test → launch → scale. Preserve existing Studio and database; use additive migrations and tested branches. Never claim a feature works merely because code or mockups exist. No autonomous publishing or paid provider calls without configured authorization and limits. Estimates of cost, time and income are hypotheses until measured. The roadmap does not authorize purchasing services or deploying untested changes.
+
+## Strategy change — 2026-12-01 (owner decision)
+Motor Thesis suspended and archived (nothing deleted). A premium cinematic history documentary channel replaces it as the first faceless production priority. Long-form 8–15 min is the primary product; Shorts secondary; English; faceless; 9/10 quality target. Research and recommendations: docs/research/history-channel-market-research.md. Channel name, content pillars and first topic await owner approval; no production, rendering, asset downloads or channel creation until approved.

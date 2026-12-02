@@ -34,7 +34,7 @@ flowchart TD
   G2 --> C["03 RESEARCH SYSTEM"] --> C1["Competitor radar"] --> C2["Comments and replies"] --> C3["Outlier and topic opportunity ranking"] --> C4["Source / claim register"] --> C5["Private book and operational KB"] --> G3{"Evidence workflow validated?"}
   G3 --> D["04 PRODUCTION SYSTEM"] --> D1["Channel-specific skills"] --> D2["Character and voice library"] --> D3["Timed scene and asset manifest"] --> D4["SVG / Three.js / Blender library"] --> D5["Preview, Builder & Critic"] --> D6["Render, captions, sound, thumbnails and Shorts"] --> G4{"Full original long-form video passes?"}
   G4 --> E["05 PUBLISH AND LEARN"] --> E1["YouTube authorization and policy check"] --> E2["Owner approves private upload / schedule"] --> E3["CTR, retention, watch time"] --> E4["Costs, revenue and experiment lab"] --> G5{"Repeatable quality and economics?"}
-  G5 --> F["06 SCALE CHANNELS"] --> F1["Science"] & F2["Survival"] & F3["Food Economics"] & F4["Automotive Intelligence"]
+  G5 --> F["06 SCALE CHANNELS"] --> F1["Science"] & F2["Survival"] & F3["Food Economics"] & F4["History (first priority)"]
   F1 & F2 & F3 & F4 --> F5["Validated production capacity and buffer"] --> F6["Automation registry, evaluation and daily brief"]
   A --> P["PARALLEL: FOUNDER CHANNEL"] --> P1["Authentic A-roll and personal voice"] --> P2["Cinematic B-roll, graphics, demonstrations"] --> P3["Founder pilot and approved publishing"] --> P4["Audience, optional opt-in newsletter"]
   F6 & P4 -.-> Z["07 FUTURE — validate demand first"] --> Z1["Digital products"] & Z2["SaaS"] & Z3["Academy / community"]
