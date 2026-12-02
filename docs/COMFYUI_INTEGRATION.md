@@ -17,13 +17,16 @@ Governing rule: R7.6 (revised) in docs/research/history-channel-market-research.
 ## 2. Saved, reusable workflows (`workflows/comfy/<id>.json` + `<id>.map.json` + README)
 | ID | Purpose | 6 GB status |
 |---|---|---|
-| W1 cc_still_t2i_sdxl | key frame from text brief | VERIFIED (2026-12-01) |
-| W2 cc_still_i2i_guide | key frame from sketch/blockout/Blender guide | VERIFIED (2026-12-01) |
-| W3 cc_structure_controlnet | geometry-faithful frame from depth/line guide or reference drawing | NOT TESTED — needs SDXL ControlNet model (download approved; size shown before download) |
+| W1 cc_still_t2i_sdxl | key frame from text brief | VERIFIED 2026-12-02 via local client: 29.6 s, peak 5.3 GB (1344×768, 30 steps) |
+| W2 cc_still_i2i_guide | key frame from sketch/blockout/Blender guide | VERIFIED 2026-12-02: 31.3 s, peak 5.3 GB; output looks CG at denoise 0.58 |
+| W3 cc_structure_controlnet | geometry-faithful frame from Blender depth guide | VERIFIED 2026-12-02: diffusers/controlnet-depth-sdxl-1.0-small fp16 (320 MB, openrail++, SHA256 checked); ~28–30 s, peak 5.4–5.6 GB; 3 tiers held in 13/13 bridge images; exact arch counts not reliable |
 | W4 cc_upscale | upscale to ≥1920×1080 | NOT TESTED — needs upscaler model |
-| W5 cc_i2v_motion | image→video motion clip | NOT TESTED — candidate small/quantised video models; benchmark VRAM and time first |
+| W5 cc_i2v_motion | image→video motion clip | LOCAL (Wan2.2 TI2V-5B Q4_K_M GGUF + ComfyUI-GGUF, Apache 2.0): PASS but 44.5 min per 4 s clip, peak 5.9 GB, almost no motion (no ModelSamplingSD3). W5b CLOUD (RunPod RTX 4090, fp16 model, ModelSamplingSD3 shift 8): PASS, 133 s wall clock, peak 19.7 GB, visible slow push-in, bridge stable. Owner-approved test cap $5; ~$0.30 spent; pod terminated |
 | W6 cc_inpaint_fix | remove anachronisms / local fixes | NOT TESTED |
 Rules: fixed seeds recorded; versions bumped on any change; no workflow used in production before its acceptance test passes.
+
+## 2b. Compute decision (2026-12-02)
+Local RTX 4050 6 GB: key frames (W1–W3). Image-to-video (W5b) on a rented RTX 4090 (RunPod, ~$0.89/h Secure Cloud, per-ms billing) only with owner approval of service and cap per session; terminate the pod after each session. Paid generators (Higgsfield etc.) remain not approved.
 
 ## 3. Mandatory scene-by-scene pipeline (based on the approved narration)
 1. Lock narration (audio + timing.json) — single source of truth. Current decision: 40.7 s version (to be regenerated with identical text and voice am_fenrir; the 42.4 s file is kept as legacy).
