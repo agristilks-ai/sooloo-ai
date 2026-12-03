@@ -6,6 +6,25 @@ Use one active job at a time for the first pilot. Every numbered step has an act
 Roles: Owner (O) approves budget, editorial decisions and publishing; ChatGPT (G) researches/plans/reviews; Claude Code (C) works with local files/code/test/render when available. Either assistant may perform a role when capable; don't pretend local access. Do not wait for the entire Media OS or all five channels to be built.
 Status vocabulary: NOT_STARTED, IN_PROGRESS, BLOCKED, PASS, N/A. Record actual evidence, file path, command/result, timestamp, cost and next step in the private job log.
 
+## Standard episode sequence — owner-approved 2026-12-03 (all channels)
+This is the mandatory order for every video on every channel. It refines sections B–F below; where they differ, this sequence controls. Gate = owner approval required before continuing. Detailed methods live in the saved skills: cc-episode-pipeline, blockout-to-ai-video, blender-cinematic-shot, cinematic-motion-language, resolve-fusion-history-scenes, cc-sound-design, cc-visual-quality-gate.
+
+| Stage | Step | Output | Gate |
+|---|---|---|---|
+| A. Idea and text | 1. Topic + rough idea, developed together | concept note | Owner |
+| | 2. Source-backed script with a gripping cold open | script + source registry | Owner |
+| | 3. Narration recorded (Kokoro) — timing master | narration.wav + timing.json | — |
+| B. Direction (no GPU spend) | 4. Shot list: per line what is seen, camera move, lens | shot list | Owner |
+| | 5. Blender grey blockout, striped-pill stand-ins; owner reviews in viewport (Space) and gives notes until approved | blockout .blend | Owner |
+| | 6. Reference frames for locations/characters from blockout stills | reference images | Owner |
+| C. Production (RunPod) | 7. Draft video clips (fast mode) guided by blockout; fix blockout/prompt | draft clips | — |
+| | 8. Final clips in quality mode; state cost first | final clips + cost log | Owner (cost) |
+| D. Edit (DaVinci Resolve Studio) | 9. Cut to narration, one consistent grade, film grain | timeline | — |
+| | 10. Motion graphics (numbers, maps, charts) per cinematic-motion-language | graphics layers | — |
+| | 11. Sound: licensed music, real SFX synced to motion, clear voice, −14 LUFS / ≤ −1 dBTP | mix + SFX-only WAV | — |
+| E. Check and deliver | 12. Quality gate: contact sheets, transitions, facts, licences | QC report | Owner |
+| | 13. Final MP4, title, description, YouTube altered/synthetic-content disclosure; owner publishes | upload package | Owner publishes |
+
 ## A. One-time setup (repeat checks before each job)
 | ID | Action (in order) | Evidence / pass |
 |---|---|---|
