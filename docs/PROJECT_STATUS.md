@@ -124,3 +124,8 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Verified lessons (Dec 2–3): code-built realistic objects in Blender (liquid chocolate, cocoa pods) and local fluid sims did not reach quality and froze the owner's laptop; Wan 2.2 14B T2V on RunPod A40 gave owner-approved quality in quality mode (~43 min/clip at 1280x704; ~17 min at 960x544), fast LightX2V mode (~4 min) looked flat/"AI".
 - Food Ledger EP01 cold open (chocolate/cocoa prices) in progress: narration 30 s, s01 HQ pods shot approved by owner ("nu beidzot"), h04–h08 HQ shots rendering; Blender price chart drafted — historic line is approximate and must be replaced with ICCO annual data before publishing.
 - Next video: use blockout-to-ai-video (Blender grey blockout approved by owner before any GPU spend).
+
+## 2026-12-03 — Food Ledger EP01 cold open: draft 1 delivered
+- Draft 1 (30.5 s, 1080p24, narration + owner's Suno track "The Weight of Memory" (paid plan, owner-confirmed), Wan 2.2 HQ clips, Blender price chart, grade + grain, −15 LUFS / −1.4 dBFS) delivered to the owner in chat. Assembly script and clips kept in the cloud workspace; licences in EP01/LICENSES.md (outside repo).
+- Open items: store shot (h05b re-render was in progress when the pod was stopped — redo); beans shot is fast-mode and brighter than the rest; chart "$12,000" label small and historic line approximate (replace with ICCO data); loudness to −14 LUFS in final.
+- RunPod pod 0niy1g5hojcmtp stopped; Terminate clicked but unconfirmed because the owner's PC disconnected — verify next session. Balance ~$6.70.
