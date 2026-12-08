@@ -24,15 +24,21 @@ export function plan(f,today){const guests=int(f.guests,500),budget=Number(f.bud
  const n=guests||1,fits=HOTEL.rooms.filter(r=>r.seats>=n),free=fits.filter(r=>!(HOTEL.booked[r.id]||[]).includes(c.date));c.room=(free[0]||fits[0]||HOTEL.rooms.at(-1)).id;
  const room=by(HOTEL.rooms,c.room),dr=by(HOTEL.drinks,c.drinks),ok=c.budget?HOTEL.menus.filter(m=>total(m,room,dr,n).each<=c.budget):[];c.menu=(c.budget?(ok.at(-1)||HOTEL.menus[0]):by(HOTEL.menus,'house')).id;return c}
 // everything a person has to look at before sending
-export function quote(c,today,email=''){const menu=by(HOTEL.menus,c.menu)||HOTEL.menus[0],room=by(HOTEL.rooms,c.room)||HOTEL.rooms[0],drinks=by(HOTEL.drinks,c.drinks)||HOTEL.drinks[0],check=[],stop=[];
- if(!c.guests)stop.push('The number of guests is missing.');else if(email&&!new RegExp(`(^|\\D)${c.guests}(\\D|$)`).test(email))check.push(`“${c.guests} guests” is not written as a number in the email. Check it.`);
+export function quote(c,today,email=''){const menu=by(HOTEL.menus,c.menu)||HOTEL.menus[0],room=by(HOTEL.rooms,c.room)||HOTEL.rooms[0],drinks=by(HOTEL.drinks,c.drinks)||HOTEL.drinks[0],check=[],stop=[],note=[];
+ if(!c.guests)stop.push('The number of guests is missing.');else if(email&&!new RegExp(`(^|\\D)${c.guests}(\\D|$)`).test(email))check.push(`${c.guests} guests is right. The email does not give it as a number.`);
  if(!c.date)stop.push('The date is missing or unclear.');else if(c.date<today)stop.push('The date has already passed.');else if((HOTEL.booked[room.id]||[]).includes(c.date))stop.push(`${room.name} is already booked on ${longDate(c.date)}.`);
  if(c.guests>room.seats)stop.push(`${room.name} seats ${room.seats}. This group is ${c.guests}.`);
- if(!c.time)check.push('The guest did not say what time dinner starts.');else if(c.time<'17:00'||c.time>'21:00')check.push('Dinner is served between 17:00 and 21:00.');
- if(c.vegetarian>c.guests)check.push('There are more vegetarians than guests.');
- if(c.allergies)check.push(`The kitchen must confirm this before you send: ${c.allergies}.`);
- const t=c.guests?total(menu,room,drinks,c.guests):null;if(t&&c.budget&&t.each>c.budget)check.push(`${money(t.each)} per person is over the guest’s budget of ${money(c.budget)}.`);
- return{menu,room,drinks,t,check,stop}}
+ if(!c.time)note.push('No start time in the email. The guest picks it on the offer page.');else if(c.time<'17:00'||c.time>'21:00')check.push(`${c.time} is fine, although dinner is served between 17:00 and 21:00.`);
+ if(c.vegetarian>c.guests)stop.push('There are more vegetarians than guests.');
+ if(c.allergies)check.push(`The kitchen can handle this: ${c.allergies}.`);
+ const t=c.guests?total(menu,room,drinks,c.guests):null;if(t&&c.budget&&t.each>c.budget)check.push(`${money(t.each)} per person is fine, although the guest’s budget is ${money(c.budget)}.`);
+ return{menu,room,drinks,t,check,stop,note}}
 // numbers that may appear in the letter
 export function letterOk(text,c,q){const ok=new Set();const add=v=>String(v).match(/\d+/g)?.forEach(x=>ok.add(String(+x)));[c.guests,c.vegetarian,c.date,c.time,q.t.sum,q.t.each,q.menu.price,q.drinks.price,q.room.price,q.room.seats,q.menu.courses.length,c.allergies,...HOTEL.info].forEach(add);add(Math.max(0,c.guests-c.vegetarian));
  const nums=(text.replace(/(\d)[.,\s\u00a0\u202f’'](?=\d{3}(\D|$))/g,'$1').match(/\d+/g)||[]).map(x=>String(+x));const bad=nums.filter(x=>!ok.has(x)&&x!=='0');return{ok:!bad.length&&nums.includes(String(Math.floor(q.t.sum))),bad}}
+
+const TITLE={'company dinner':'Company dinner',birthday:'Birthday dinner',wedding:'Wedding dinner',anniversary:'Anniversary dinner','family dinner':'Family dinner',meeting:'Working dinner'};
+export const title=(o,n)=>`${TITLE[o]||'Dinner'} for ${n||'…'}`;
+// the offer travels inside its own link, so nothing has to be stored
+export const pack=o=>btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+export const unpack=t=>{try{return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))))}catch{return null}};

@@ -3,6 +3,7 @@
 ## 2026-12-08: first automation demo, email to event quote
 - Owner approved building it. `public/quote/` (page, `calc.mjs`), `functions/api/quote.js`, `tests/quote.test.mjs`. Made-up hotel; nothing is stored or sent.
 - The AI sorts the email, reads the details and writes the letter (English only for now, owner decision). Plain code picks the menu and room and does all sums. A letter with an unknown number, or without the right total, is rejected. Missing time, allergies, budget, booked rooms and capacity are shown to a person.
+- Owner found the first version cheap-looking. Rebuilt the same day: `public/quote/` is an events inbox that sorts itself, `public/quote/offer/` is the page the guest opens and confirms. The offer data travels in the link, nothing is stored. Sending and booking are simulated and labelled as a demo. Clips: existing Pexels `hands` and `bar`.
 - Needs a Workers AI binding named `AI`. Free allowance: 10,000 neurons a day for the account.
 - Verified locally: 10 tests, phone and desktop layout with a stand-in for the AI. Live AI test on the preview address with the free plan: English, German and Latvian requests, a complaint, an advert, a vague email and an email trying to set its own price were handled correctly; usual time 5 to 11 seconds.
 - Known limits: the free service sometimes answers slowly, so a second model takes over after 9 seconds. The `AI` binding exists only for preview, not production. Not connected to any mailbox.
