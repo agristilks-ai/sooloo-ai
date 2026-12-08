@@ -1,5 +1,11 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08 (later): positioning changed to AI automations for restaurants
+- Owner direction: the site says tilksweb builds AI automations for restaurants. This replaces the invoice review offer below and the food cost calculator on the home page (`check.html` is no longer linked).
+- Examples on the page: invoices, spoken stock count, supplier orders, guest messages, prep lists, reviews, morning report. They describe what can be built to order, not finished products. Only a spoken stock count test exists (branch `count-tool`).
+- Branch `ai-automations`. Verified locally: phone and desktop layout, no script errors. Production deployment waits for the owner's approval.
+- Open: prices, first working demo to show clients.
+
 ## 2026-12-08 (services first: invoice review offer)
 - Owner direction: start with a service for European restaurants before building SaaS. Offer approved for the home page: "Send me last month's invoices. In 3 days I'll show you where your food money went." No price on the page; it is agreed by email before work starts.
 - `public/index.html`: offer in the first screen, new `#offer` section, contact `rusty@tilksweb.com`. `public/privacy.html`: how emailed invoices are handled.
