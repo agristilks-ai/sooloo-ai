@@ -1,5 +1,11 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08 (latest): whole hospitality business, not only restaurants
+- Owner direction: AI automations for hotels, restaurants, bars, caterers and venues. Five groups: guests, sales, team, kitchen and bar, office.
+- Branch `hospitality`, home page text only. Verified locally: phone and desktop layout, no script errors. Production waits for the owner's approval.
+- Proposed first demo, not confirmed: an event or group request turned into a drafted quote that a person checks and sends.
+- Open: the clips still show only kitchens; hotel and bar footage needed (owner approves downloads).
+
 ## 2026-12-08 (later): positioning changed to AI automations for restaurants
 - Owner direction: the site says tilksweb builds AI automations for restaurants. This replaces the invoice review offer below and the food cost calculator on the home page (`check.html` is no longer linked).
 - Examples on the page: invoices, spoken stock count, supplier orders, guest messages, prep lists, reviews, morning report. They describe what can be built to order, not finished products. Only a spoken stock count test exists (branch `count-tool`).
