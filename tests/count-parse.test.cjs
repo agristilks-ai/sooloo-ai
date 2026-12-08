@@ -1,0 +1,27 @@
+const { parse, food, foodName } = require('../public/count/parse.js');
+const test = require('node:test'), assert = require('node:assert');
+const f = (t, l) => parse(t, l).rows.map(r => `${r.name}|${r.qty}|${r.unit}${r.pack ? '|' + r.pack : ''}`).join(' ; ');
+const C = [
+  ['en', 'Salmon four kilos, cream twelve litres, butter three boxes', 'salmon|4|kg ; cream|12|l ; butter|3|box'],
+  ['en', 'four kilos of salmon and twelve litres of cream', 'salmon|4|kg ; cream|12|l'],
+  ['en', 'Salmon 4 kg cream 12 L butter 3 boxes', 'salmon|4|kg ; cream|12|l ; butter|3|box'],
+  ['en', 'salmon 4.5kg', 'salmon|4.5|kg'], ['en', 'potatoes twenty five kilos', 'potatoes|25|kg'],
+  ['en', 'flour two and a half kilos', 'flour|2.5|kg'], ['en', 'half a box of lemons', 'lemons|0.5|box'],
+  ['en', 'salmon for kilos', 'salmon|4|kg'], ['en', 'cream to litres', 'cream|2|l'],
+  ['en', 'cream thirty five percent twelve litres', 'cream 35%|12|l'], ['en', 'eggs one hundred and eighty', 'eggs|180|null'],
+  ['en', 'beef one kilo two hundred grams', 'beef|1.2|kg'], ['en', 'flour four 10 kilo bags', 'flour|4|bag|10 kg'],
+  ['en', 'a box of tomatoes', 'tomatoes|1|box'], ['en', 'olive oil six full bottles', 'olive oil|6|bottle'],
+  ['en', 'two point five litres of milk', 'milk|2.5|l'], ['en', 'salmon', 'salmon|null|null'], ['en', 'four kilos', 'null|4|kg'],
+  ['lv', 'Lasis četri kilogrami, krējums divpadsmit litri, sviests trīs kastes', 'lasis|4|kg ; krējums|12|l ; sviests|3|box'],
+  ['lv', 'četri kilogrami laša un divpadsmit litri krējuma', 'laša|4|kg ; krējuma|12|l'],
+  ['lv', 'lasis 4 kg krējums 12 l', 'lasis|4|kg ; krējums|12|l'], ['lv', 'milti pusotrs kilograms', 'milti|1.5|kg'],
+  ['lv', 'kartupeļi divdesmit pieci kilogrami', 'kartupeļi|25|kg'], ['lv', 'sīpoli divarpus kilogrami', 'sīpoli|2.5|kg'],
+  ['lv', 'olas simts astoņdesmit gabali', 'olas|180|pc'], ['lv', 'citroni puse kastes', 'citroni|0.5|box'], ['lv', 'milti divi ar pusi kilogrami', 'milti|2.5|kg'],
+  ['no', 'Laks fire kilo, fløte tolv liter, smør tre kasser', 'laks|4|kg ; fløte|12|l ; smør|3|box'],
+  ['no', 'fire kilo laks og tolv liter fløte', 'laks|4|kg ; fløte|12|l'], ['no', 'poteter tjuefem kilo', 'poteter|25|kg'],
+  ['no', 'melk en liter', 'melk|1|l'], ['no', 'mel halvannen kilo', 'mel|1.5|kg'], ['no', 'mel to og en halv kilo', 'mel|2.5|kg'], ['no', 'en halv kasse sitroner', 'sitroner|0.5|box'], ['no', 'løk 12,5 kg', 'løk|12.5|kg']
+];
+for (const [l, t, e] of C) test(`${l}: ${t}`, () => assert.equal(f(t, l), e));
+test('undo', () => { assert.ok(parse('undo', 'en').undo); assert.ok(parse('Dzēs to', 'lv').undo); assert.ok(parse('angre', 'no').undo) });
+test('fix', () => { assert.equal(parse('no, five kilos', 'en').fix.qty, 5); assert.equal(parse('nē pieci', 'lv').fix.qty, 5); assert.equal(parse('nei fem kilo', 'no').fix.qty, 5) });
+test('one list language', () => { assert.equal(foodName(food('laša', 'lv'), 'en'), 'salmon'); assert.equal(foodName(food('fløte', 'no'), 'lv'), 'krējums'); assert.equal(food('smoked salmon', 'en'), null) });

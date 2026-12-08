@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Count by talking</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#060708"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+/* A cold room, one free hand, maybe a glove. The microphone is the largest thing, the list fills itself, every line can be fixed with a thumb. */
+@font-face{font-family:Marcellus;src:url(/film/marcellus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(/film/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:dark;--bg:#060708;--up:#121517;--up2:#1c2023;--ink:#f4eee6;--soft:#bdb5ab;--line:#ffffff1f;--fire:#ff8a2b;--warn:#ffc46b}
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);-webkit-tap-highlight-color:#0000}
+body{margin:0;color:var(--ink);font:400 18px/1.45 Figtree,"Segoe UI",sans-serif;min-height:100svh;padding-bottom:calc(270px + env(safe-area-inset-bottom))}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}h1,h2,p,ul{margin:0;padding:0}h1,h2{font-family:Marcellus,"Times New Roman",serif;font-weight:400;line-height:1.1;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}::selection{background:var(--fire);color:#140a02}[hidden]{display:none!important}
+.in{width:min(100%,680px);margin:auto;padding-inline:20px}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:10px}
+header h1{font-size:25px}.txt{background:none;border:0;min-height:48px;padding:0 4px;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;color:var(--soft)}.txt:hover{color:var(--ink)}
+.set{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-block:6px 14px}.set label{font-size:16px;color:var(--soft);display:grid;gap:5px}
+select,input[type=text]{width:100%;min-height:52px;border:1px solid #ffffff3d;border-radius:12px;background:var(--up);padding:0 14px}select{appearance:none;background:var(--up) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23bdb5ab' stroke-width='2'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:34px}
+.areas{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:2px 14px}.areas::-webkit-scrollbar{display:none}.areas button{flex:none;min-height:48px;padding:0 18px;border-radius:24px;border:1px solid #ffffff3d;background:none}.areas [aria-pressed=true]{background:var(--ink);color:#12100d;border-color:var(--ink);font-weight:600}
+.empty{padding:12px 0}.empty h2{font-size:31px}.empty p{color:var(--soft);margin-top:14px;max-width:32em}.say{margin-top:14px!important;font-size:21px;line-height:1.5;color:var(--ink)!important}
+ul{list-style:none}.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:15px 0}.row b{font-weight:500;font-size:21px;overflow-wrap:anywhere}.row .q{font-size:27px;font-variant-numeric:tabular-nums;white-space:nowrap}.row .q small{font-size:18px;color:var(--soft)}.row i{font-style:normal;font-size:16px;color:var(--soft);grid-column:1/-1;overflow-wrap:anywhere}
+.row.ck .q,.row.ck b.e{color:var(--warn)}.row.ck i{color:var(--warn)}
+.new{animation:in 1.4s ease-out}@keyframes in{0%{background:#ff8a2b52}100%{background:#ff8a2b00}}
+.dock{position:fixed;inset:auto 0 0;background:linear-gradient(#06070800,#060708 34px);padding-top:34px;z-index:5}.dock .in{display:grid;gap:12px;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+.hear{min-height:54px;max-height:104px;overflow:hidden;display:flex;align-items:end;justify-content:center;text-align:center;font-size:20px;line-height:1.3;color:var(--soft)}.hear.live{color:var(--ink)}.hear.bad{color:var(--warn);font-size:18px}
+.mic{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:88px;border:0;border-radius:44px;background:var(--ink);color:#12100d;font-weight:650;font-size:23px}.mic svg{width:30px;height:30px}.mic.on{background:var(--fire);color:#140a02;animation:pulse 1.8s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 12px #ff8a2b2e}}
+.duo{display:grid;grid-template-columns:1fr auto;gap:10px}.duo form{display:contents}.btn{min-height:52px;padding:0 20px;border-radius:26px;border:1px solid #ffffff59;background:var(--up);font-weight:600}.btn:hover{background:var(--up2)}.btn.p{background:var(--ink);color:#12100d;border-color:var(--ink)}
+dialog{border:0;padding:0;background:var(--up);color:var(--ink);width:min(100%,560px);max-width:none;margin:auto auto 0;border-radius:24px 24px 0 0;max-height:92svh;overflow:auto}dialog::backdrop{background:#000b}dialog form,dialog .b{padding:24px 20px calc(22px + env(safe-area-inset-bottom));display:grid;gap:16px}dialog h2{font-size:28px}dialog label{display:grid;gap:6px;color:var(--soft);font-size:16px}dialog input,dialog select{color:var(--ink);font-size:20px;background-color:var(--up2)!important}
+.step{display:grid;grid-template-columns:64px 1fr 64px;gap:10px}.step button{min-height:64px;border-radius:16px;border:1px solid #ffffff3d;background:var(--up2);font-size:32px;line-height:1}.step input{min-height:64px;text-align:center;font-size:30px!important;font-variant-numeric:tabular-nums}.end{display:flex;gap:10px;justify-content:space-between}.end .p{flex:1}.end .del{color:#ffb3a3}
+@media(min-width:760px){dialog{margin:auto;border-radius:24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in"><h1 data-t="title"></h1><button class="txt" id="fresh" type="button" data-t="fresh"></button></div></header>
+<main class="in">
+  <div class="set"><label><span data-t="speak"></span><select id="sl" name="speak"><option value="en">English</option><option value="lv">Latviešu</option><option value="no">Norsk</option></select></label><label><span data-t="listin"></span><select id="ll" name="list"><option value="en">English</option><option value="lv">Latviešu</option><option value="no">Norsk</option></select></label></div>
+  <div class="areas" id="areas" role="group"></div>
+  <section class="empty" id="empty"><h2 data-t="e1"></h2><p class="say" id="ex"></p><button class="txt" id="demo" type="button" data-t="demo" style="padding:0;margin-top:4px"></button><p data-t="priv" style="margin-top:4px"></p><p data-t="e2"></p></section>
+  <ul id="list" aria-live="polite"></ul>
+</main>
+<div class="dock"><div class="in">
+  <div class="hear" id="hear" role="status"></div>
+  <button class="mic" id="mic" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2.500" width="6" height="12" rx="3"/><path d="M5 11.500a7 7 0 0014 0M12 18.500V22"/></svg><span id="mt"></span></button>
+  <div class="duo"><form id="tf"><input type="text" id="ti" name="line" autocomplete="off" enterkeyhint="done"></form><button class="btn" id="save" type="button" data-t="save"></button></div>
+</div></div>
+<dialog id="ed" aria-labelledby="eh"><form method="dialog" id="ef"><h2 id="eh" data-t="fix"></h2><label><span data-t="name"></span><input type="text" id="en" name="name" autocomplete="off"></label><label><span data-t="qty"></span><span class="step"><button type="button" id="mi">−</button><input type="text" id="eq" name="qty" inputmode="decimal" autocomplete="off"><button type="button" id="pl">+</button></span></label><label><span data-t="unit"></span><select id="eu" name="unit"></select></label><p id="es" style="color:var(--soft);font-size:16px"></p><div class="end"><button class="btn del" type="button" id="de" data-t="del"></button><button class="btn p" value="ok" data-t="done"></button></div></form></dialog>
+<dialog id="cf" aria-labelledby="ch"><div class="b"><h2 id="ch" data-t="newq"></h2><p data-t="newp"></p><div class="end"><button class="btn" type="button" id="cn" data-t="keep"></button><button class="btn p" type="button" id="cy" data-t="newy"></button></div></div></dialog>
+<script src="parse.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),C=self.Count;
+const TX={
+en:{title:'Count by talking',fresh:'New count',speak:'I speak',listin:'List in',areas:['Walk-in','Freezer','Dry store','Kitchen line'],e1:'Walk along the shelf and say what’s there.',ex:'“Salmon four kilos, cream twelve litres, butter three boxes.”',e2:'Made a mistake? Say “no, five kilos” or “undo”. You can also tap any line and fix it.',demo:'Show me with this example',priv:'Your browser turns speech into text, through Google or Apple. We don’t get the sound. The list stays on this phone.',start:'Start counting',stop:'Stop',type:'Or type here',save:'Save to Excel',fix:'Fix this line',name:'Product',qty:'How much',unit:'Unit',del:'Delete',done:'Done',newq:'Start a new count?',newp:'This list will be cleared. Save it to Excel first if you need it.',keep:'Keep this one',newy:'Start new',listening:'Listening…',heard:'Heard',noq:'How much? Say the amount or tap here.',non:'What is it? Say the product or tap here.',nou:'Unit missing, tap to add it.',none:'No unit',gone:'Removed',nothing:'Nothing to save yet.',allow:'The microphone is blocked. Allow it for this page in your browser settings.',net:'No connection, so your phone can’t turn speech into text here. Move to where there is signal, or type the line below.',lang:'This phone can’t listen in this language. Choose another one above, or type below.',unsup:'This browser can’t listen. Open the page in Chrome or Safari, or type below.',mich:'No microphone was found. You can type below.',h:['Area','Product','Amount','Unit','Pack','Heard'],less:'Less',more:'More',each:'each'},
+lv:{title:'Skaiti runājot',fresh:'Jauna skaitīšana',speak:'Es runāju',listin:'Saraksts',areas:['Aukstumkamera','Saldētava','Noliktava','Virtuve'],e1:'Ej gar plauktu un saki, kas tur ir.',ex:'“Lasis četri kilogrami, krējums divpadsmit litri, sviests trīs kastes.”',e2:'Kļūdījies? Saki “nē, pieci kilogrami” vai “dzēs”. Vari arī uzspiest uz rindas un izlabot.',demo:'Parādi ar šo piemēru',priv:'Runu par tekstu pārvērš pārlūks, ar Google vai Apple palīdzību. Mēs skaņu nesaņemam. Saraksts paliek šajā telefonā.',start:'Sākt skaitīt',stop:'Beigt',type:'Vai raksti te',save:'Saglabāt Excel',fix:'Labot rindu',name:'Produkts',qty:'Cik daudz',unit:'Mērvienība',del:'Dzēst',done:'Gatavs',newq:'Sākt jaunu skaitīšanu?',newp:'Šis saraksts tiks notīrīts. Ja tas vajadzīgs, vispirms saglabā to Excel.',keep:'Paturēt šo',newy:'Sākt jaunu',listening:'Klausos…',heard:'Dzirdēju',noq:'Cik daudz? Pasaki daudzumu vai spied šeit.',non:'Kas tas ir? Pasaki produktu vai spied šeit.',nou:'Trūkst mērvienības, spied un pieliec.',none:'Bez mērvienības',gone:'Izdzēsts',nothing:'Vēl nav ko saglabāt.',allow:'Mikrofons ir bloķēts. Atļauj to šai lapai pārlūka iestatījumos.',net:'Nav interneta, tāpēc telefons te nevar pārvērst runu tekstā. Paej tur, kur ir zona, vai ieraksti rindu apakšā.',lang:'Šis telefons neprot klausīties šajā valodā. Izvēlies augšā citu vai raksti apakšā.',unsup:'Šis pārlūks neprot klausīties. Atver lapu Chrome vai Safari, vai raksti apakšā.',mich:'Mikrofons nav atrasts. Vari rakstīt apakšā.',h:['Vieta','Produkts','Daudzums','Mērvienība','Iepakojums','Dzirdēts'],less:'Mazāk',more:'Vairāk',each:'katrs'},
+no:{title:'Tell ved å snakke',fresh:'Ny telling',speak:'Jeg snakker',listin:'Liste på',areas:['Kjølerom','Fryser','Tørrlager','Kjøkken'],e1:'Gå langs hylla og si hva som står der.',ex:'“Laks fire kilo, fløte tolv liter, smør tre kasser.”',e2:'Sagt feil? Si “nei, fem kilo” eller “angre”. Du kan også trykke på en linje og rette den.',demo:'Vis meg med dette eksempelet',priv:'Nettleseren gjør tale om til tekst, via Google eller Apple. Vi får ikke lyden. Lista blir på denne telefonen.',start:'Start telling',stop:'Stopp',type:'Eller skriv her',save:'Lagre til Excel',fix:'Rett linjen',name:'Vare',qty:'Hvor mye',unit:'Enhet',del:'Slett',done:'Ferdig',newq:'Starte en ny telling?',newp:'Denne lista blir tømt. Lagre den til Excel først hvis du trenger den.',keep:'Behold denne',newy:'Start ny',listening:'Lytter…',heard:'Hørte',noq:'Hvor mye? Si mengden eller trykk her.',non:'Hva er det? Si varen eller trykk her.',nou:'Enhet mangler, trykk for å legge til.',none:'Ingen enhet',gone:'Fjernet',nothing:'Ingenting å lagre ennå.',allow:'Mikrofonen er blokkert. Tillat den for denne siden i nettleseren.',net:'Ingen dekning, så telefonen kan ikke gjøre tale om til tekst her. Gå dit det er dekning, eller skriv linjen under.',lang:'Denne telefonen kan ikke lytte på dette språket. Velg et annet over, eller skriv under.',unsup:'Denne nettleseren kan ikke lytte. Åpne siden i Chrome eller Safari, eller skriv under.',mich:'Fant ingen mikrofon. Du kan skrive under.',h:['Sted','Vare','Mengde','Enhet','Pakning','Hørt'],less:'Mindre',more:'Mer',each:'hver'}};
+const BCP={en:'en-GB',lv:'lv-LV',no:'nb-NO'},KEY='tilksweb-count-1';
+const nav=(navigator.language||'en').slice(0,2).toLowerCase(),def=nav==='lv'?'lv':/^(no|nb|nn)$/.test(nav)?'no':'en';
+let S={sl:def,ll:def,area:0,rows:[],id:1};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.rows)&&TX[o.sl]&&TX[o.ll])S=o}catch(e){}
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}},t=k=>TX[S.sl][k];
+const el=(n,c,x)=>{const e=document.createElement(n);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const num=q=>q===null?'?':(+q.toFixed(3)).toString().replace('.',S.ll==='en'?'.':',');
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+const shown=r=>r.food!==null&&r.food!==undefined?cap(C.foodName(r.food,S.ll)):cap(r.name||'');
+
+function draw(hot){
+ document.documentElement.lang=S.sl;document.title=t('title');document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+ $('ex').textContent=t('ex');$('sl').value=S.sl;$('ll').value=S.ll;$('ti').placeholder=t('type');$('ti').setAttribute('aria-label',t('type'));$('mt').textContent=on?t('stop'):t('start');$('mi').setAttribute('aria-label',t('less'));$('pl').setAttribute('aria-label',t('more'));
+ $('areas').replaceChildren(...t('areas').map((a,i)=>{const b=el('button','',a);b.type='button';b.setAttribute('aria-pressed',i===S.area);b.onclick=()=>{S.area=i;keep();draw();$('areas').children[i].focus({preventScroll:true})};return b}));
+ const R=S.rows.filter(r=>r.area===S.area);$('empty').hidden=S.rows.length>0;$('fresh').hidden=!S.rows.length;
+ $('list').replaceChildren(...R.slice().reverse().map(r=>{const bad=r.qty===null?'noq':!(r.name||r.food!=null)?'non':!r.unit&&!r.ok?'nou':'';
+  const li=el('li'),b=el('button','row'+(bad?' ck':'')+(r.id===hot?' new':''));b.type='button';
+  b.append(el('b',shown(r)?'':'e',shown(r)||'?'));const q=el('span','q',num(r.qty)+' ');q.append(el('small','',C.unitLabel(r.unit,S.ll)));b.append(q);
+  const note=[r.parts.length>1?r.parts.map(num).join(' + '):'',r.pack?r.pack+' '+TX[S.ll].each:'',bad?t(bad):''].filter(Boolean).join('. ');if(note)b.append(el('i','',note));
+  b.onclick=()=>edit(r);li.append(b);return li}));
+}
+let hearT;const hear=(x,c,ms)=>{clearTimeout(hearT);$('hear').textContent=x;$('hear').className='hear '+(c||'');if(ms)hearT=setTimeout(()=>{$('hear').textContent=on?t('listening'):'';$('hear').className='hear'},ms)};
+const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+
+// put one spoken sentence into the list; returns an undo
+function add(text){
+ const before=JSON.stringify([S.rows,S.id]),p=C.parse(text,S.sl),last=S.rows[S.rows.length-1];let hot=null;
+ if(p.undo){if(last){const prev=hist.pop();if(prev){[S.rows,S.id]=JSON.parse(prev)}else S.rows.pop();hear(t('gone'),'',1800);buzz([30,60,30]);keep();draw()}return}
+ if(p.fix){if(last){if(p.fix.unit&&p.fix.unit!==last.unit&&last.parts.length>1){const w=last.parts.pop();last.qty=+(last.qty-w).toFixed(3);const n={...last,id:S.id++,qty:p.fix.qty,unit:p.fix.unit,pack:p.fix.pack,parts:[p.fix.qty],heard:text};S.rows.push(n);hot=join(n)}else{last.parts[last.parts.length-1]=p.fix.qty;last.qty=+last.parts.reduce((a,b)=>a+(b||0),0).toFixed(3);last.unit=p.fix.unit||last.unit;last.pack=p.fix.pack||last.pack;hot=last.id}}}
+ else for(const r of p.rows){
+  const l=S.rows[S.rows.length-1];
+  if(!r.name&&l&&l.qty===null&&l.area===S.area){l.qty=r.qty;l.unit=r.unit;l.pack=r.pack;l.parts=[r.qty];l.heard+=' … '+text;hot=join(l);continue}
+  if(r.qty===null&&l&&l.qty!==null&&!l.name&&l.food==null&&l.area===S.area){l.name=r.name;l.food=C.food(r.name,S.sl);l.heard+=' … '+text;hot=join(l);continue}
+  const n={id:S.id++,area:S.area,name:r.name,food:r.name?C.food(r.name,S.sl):null,qty:r.qty,unit:r.unit,pack:r.pack,parts:[r.qty],heard:text};if(n.food===EGG&&n.qty!==null&&!n.unit)n.unit='pc';S.rows.push(n);hot=join(n)}
+ if(hot===null)return;hist.push(before);if(hist.length>60)hist.shift();keep();draw(hot);buzz(40);hear('“'+text+'”','live',2600);scrollTo({top:0,behavior:'smooth'})}
+let hist=[];const EGG=C.food('eggs','en');
+// the same product said twice in one place is added together
+function join(n){if(n.qty===null||(!n.name&&n.food==null))return n.id;const o=S.rows.find(r=>r!==n&&r.area===n.area&&r.unit===n.unit&&r.pack===n.pack&&r.qty!==null&&(n.food!=null?r.food===n.food:r.food==null&&C.key(r.name)===C.key(n.name)));
+ if(!o)return n.id;o.parts=o.parts.concat(n.parts);o.qty=+(o.qty+n.qty).toFixed(3);o.heard+=' … '+n.heard;S.rows.splice(S.rows.indexOf(n),1);S.rows.splice(S.rows.indexOf(o),1);S.rows.push(o);return o.id}
+
+// listening
+const SR=self.SpeechRecognition||self.webkitSpeechRecognition,phone=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+let on=false,rec=null,lock=null,fails=0;
+const wake=async()=>{try{if(on&&navigator.wakeLock&&!document.hidden)lock=await navigator.wakeLock.request('screen')}catch(e){}};
+function listen(){
+ const r=rec=new SR();r.lang=BCP[S.sl];r.interimResults=true;r.continuous=!phone;r.maxAlternatives=1;let used=0,open='',t0=Date.now();
+ r.onresult=e=>{if(rec!==r)return;let live='';for(let i=used;i<e.results.length;i++){const x=e.results[i],s=x[0].transcript.trim();if(x.isFinal){used=i+1;open='';if(s)add(s)}else live+=' '+s}open=live.trim();if(open)hear(open,'live');fails=0};
+ r.onerror=e=>{if(rec!==r)return;const k={'not-allowed':'allow','service-not-allowed':S.sl==='lv'&&phone?'lang':'allow','language-not-supported':'lang','audio-capture':'mich'}[e.error];if(k){halt();hear(t(k),'bad')}else if(e.error==='network'&&++fails>1){halt();hear(t('net'),'bad')}};
+ // some phones end without a final result: use what was on the screen
+ r.onend=()=>{if(rec!==r)return;if(open){const s=open;open='';add(s)}if(!on)return;if(Date.now()-t0<250&&++fails>6){halt();hear(t('lang'),'bad');return}setTimeout(()=>{if(on&&rec===r)listen()},phone?120:0)};
+ try{r.start()}catch(e){}}
+function go(){if(!SR){hear(t('unsup'),'bad');$('ti').focus();return}on=true;fails=0;$('mic').classList.add('on');$('mic').setAttribute('aria-pressed','true');$('mt').textContent=t('stop');hear(t('listening'));listen();wake()}
+function halt(){on=false;$('mic').classList.remove('on');$('mic').setAttribute('aria-pressed','false');$('mt').textContent=t('start');if(rec){try{rec.stop()}catch(e){}}if(lock){lock.release().catch(()=>{});lock=null}if(!$('hear').classList.contains('bad'))hear('')}
+$('mic').onclick=()=>on?halt():go();
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(on)halt()}});
+
+$('sl').onchange=e=>{const same=S.sl===S.ll;S.sl=e.target.value;if(same&&!S.rows.length)S.ll=S.sl;keep();if(on){halt();go()}hear('');draw()};$('ll').onchange=e=>{S.ll=e.target.value;keep();draw()};
+$('tf').onsubmit=e=>{e.preventDefault();const v=$('ti').value.trim();if(v){add(v);$('ti').value=''}};$('demo').onclick=()=>add(t('ex').replace(/[“”]/g,''));
+
+// fixing a line
+let cur=null;
+function edit(r){if(on)halt();cur=r;$('en').value=shown(r);$('eq').value=r.qty===null?'':num(r.qty);$('eu').replaceChildren(new Option(t('none'),''),...C.UNITS.map(u=>new Option(C.unitLabel(u,S.ll),u)));$('eu').value=r.unit||'';$('es').textContent=r.heard?t('heard')+': “'+r.heard+'”':'';$('ed').returnValue='';$('ed').showModal();const f=!shown(r)?$('en'):r.qty===null?$('eq'):null;if(f)f.focus()}
+const val=()=>{const v=parseFloat($('eq').value.replace(',','.'));return isFinite(v)&&v>=0?v:null},bump=d=>{$('eq').value=num(Math.max(0,+((val()||0)+d).toFixed(3)))};$('mi').onclick=()=>bump(-1);$('pl').onclick=()=>bump(1);
+const snap=()=>{hist.push(JSON.stringify([S.rows,S.id]))};
+$('ed').onclose=()=>{const r=cur;cur=null;if(!r||$('ed').returnValue!=='ok')return;snap();const n=$('en').value.trim(),v=val();if(n!==shown(r)){r.name=n;r.food=n?C.food(n,S.ll)??C.food(n,S.sl):null}if(v!==r.qty){r.qty=v;r.parts=[v]}r.unit=$('eu').value||null;r.ok=true;keep();draw(r.id)};
+$('de').onclick=()=>{snap();S.rows=S.rows.filter(x=>x!==cur);cur=null;$('ed').close('');keep();draw();hear(t('gone'),'',1800)};
+for(const d of [$('ed'),$('cf')])d.addEventListener('click',e=>{if(e.target===d)d.close('')});
+$('fresh').onclick=()=>{if(on)halt();$('cf').showModal()};$('cn').onclick=()=>$('cf').close();$('cy').onclick=()=>{S.rows=[];S.area=0;hist=[];keep();$('cf').close();draw();hear('')};
+
+// a real .xlsx, written by hand so nothing has to be downloaded
+function xlsx(R){
+ const enc=new TextEncoder(),x=s=>String(s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const cell=(v,c,r,b)=>{const a='ABCDEFG'[c]+r;return v===null||v===''||v===undefined?'':typeof v==='number'?`<c r="${a}"><v>${v}</v></c>`:`<c r="${a}" t="inlineStr"${b?' s="1"':''}><is><t xml:space="preserve">${x(v)}</t></is></c>`};
+ const sheet='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols><col min="1" max="1" width="16" customWidth="1"/><col min="2" max="2" width="28" customWidth="1"/><col min="3" max="5" width="12" customWidth="1"/><col min="6" max="6" width="50" customWidth="1"/></cols><sheetData>'+R.map((r,i)=>`<row r="${i+1}">${r.map((v,c)=>cell(v,c,i+1,!i)).join('')}</row>`).join('')+`</sheetData><autoFilter ref="A1:F${R.length}"/></worksheet>`;
+ const H='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',O='http://schemas.openxmlformats.org/',F={
+ '[Content_Types].xml':H+`<Types xmlns="${O}package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`,
+ '_rels/.rels':H+`<Relationships xmlns="${O}package/2006/relationships"><Relationship Id="rId1" Type="${O}officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`,
+ 'xl/workbook.xml':H+`<workbook xmlns="${O}spreadsheetml/2006/main" xmlns:r="${O}officeDocument/2006/relationships"><sheets><sheet name="Count" sheetId="1" r:id="rId1"/></sheets></workbook>`,
+ 'xl/_rels/workbook.xml.rels':H+`<Relationships xmlns="${O}package/2006/relationships"><Relationship Id="rId1" Type="${O}officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="${O}officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`,
+ 'xl/styles.xml':H+`<styleSheet xmlns="${O}spreadsheetml/2006/main"><fonts count="2"><font><sz val="12"/><name val="Calibri"/></font><font><b/><sz val="12"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="2"><xf fontId="0"/><xf fontId="1" applyFont="1"/></cellXfs></styleSheet>`,'xl/worksheets/sheet1.xml':sheet};
+ const T=new Uint32Array(256).map((_,n)=>{for(let k=0;k<8;k++)n=n&1?3988292384^n>>>1:n>>>1;return n}),crc=b=>{let c=-1;for(const v of b)c=T[(c^v)&255]^c>>>8;return(c^-1)>>>0};
+ const out=[],dir=[];let off=0;for(const n in F){const nm=enc.encode(n),d=enc.encode(F[n]),c=crc(d),h=(sig,cen)=>{const b=new DataView(new ArrayBuffer(cen?46:30));let p=0;const w=(v,s)=>{s===4?b.setUint32(p,v,true):b.setUint16(p,v,true);p+=s};w(sig,4);if(cen)w(20,2);w(20,2);w(0,2);w(0,2);w(0,2);w(33,2);w(c,4);w(d.length,4);w(d.length,4);w(nm.length,2);w(0,2);if(cen){w(0,2);w(0,2);w(0,2);w(0,4);w(off,4)}return new Uint8Array(b.buffer)};
+  const l=h(67324752);dir.push(h(33639248,1),nm);out.push(l,nm,d);off+=l.length+nm.length+d.length}
+ const cs=dir.reduce((a,b)=>a+b.length,0),e=new DataView(new ArrayBuffer(22)),k=Object.keys(F).length;e.setUint32(0,101010256,true);e.setUint16(8,k,true);e.setUint16(10,k,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
+ return new Blob([...out,...dir,new Uint8Array(e.buffer)],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})}
+$('save').onclick=async()=>{if(on)halt();if(!S.rows.length){hear(t('nothing'),'',2200);return}
+ const L=TX[S.ll],A=S.rows.slice().sort((a,b)=>a.area-b.area||shown(a).localeCompare(shown(b),S.ll)),d=new Date(),day=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+ const b=xlsx([L.h,...A.map(r=>[L.areas[r.area],shown(r)||'?',r.qty,C.unitLabel(r.unit,S.ll),r.pack||'',r.heard])]),f=new File([b],`stock ${day}.xlsx`,{type:b.type});
+ if(phone&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==='AbortError')return}}
+ const a=el('a');a.href=URL.createObjectURL(b);a.download=f.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2e4)};
+draw();if(!SR)hear(t('unsup'),'bad');
+}
+</script>
+</body>
+</html>

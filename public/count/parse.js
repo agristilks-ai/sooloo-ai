@@ -1,0 +1,208 @@
+// Turns what a cook says into stock lines. No network, no dependencies.
+// "salmon four kilos cream 12 litres" -> [{name:'salmon',qty:4,unit:'kg'},{name:'cream',qty:12,unit:'l'}]
+(function (root) {
+  const UNITS = ['kg', 'g', 'l', 'dl', 'cl', 'ml', 'pc', 'box', 'bag', 'bottle', 'can', 'tray', 'pack', 'bunch', 'jar', 'bucket'];
+  const UNIT_LABEL = {
+    en: { pc: 'pcs', box: 'boxes', bag: 'bags', bottle: 'bottles', can: 'cans', tray: 'trays', pack: 'packs', bunch: 'bunches', jar: 'jars', bucket: 'buckets' },
+    lv: { pc: 'gab.', box: 'kastes', bag: 'maisi', bottle: 'pudeles', can: 'bundžas', tray: 'paplātes', pack: 'pakas', bunch: 'saišķi', jar: 'burkas', bucket: 'spaiņi' },
+    no: { pc: 'stk', box: 'kasser', bag: 'poser', bottle: 'flasker', can: 'bokser', tray: 'brett', pack: 'pakker', bunch: 'bunter', jar: 'glass', bucket: 'bøtter' }
+  };
+  const ANY = { kg: /^(kg|kgs|kilo|kilos)$/, g: /^(g|gr)$/, l: /^l$/, dl: /^dl$/, cl: /^cl$/, ml: /^ml$/, pc: /^(pcs|pc|gab|stk)$/ };
+  const UNIT_RE = {
+    en: { kg: /^kilogram(me)?s?$/, g: /^gram(me)?s?$/, l: /^lit(er|re)s?$/, ml: /^millilit(er|re)s?$/, dl: /^decilit(er|re)s?$/, pc: /^(pieces?|units?|each)$/, box: /^(box|boxes|cases?|cartons?|crates?)$/, bag: /^(bags?|sacks?)$/, bottle: /^bottles?$/, can: /^(cans?|tins?)$/, tray: /^trays?$/, pack: /^(packs?|packets?|packages?)$/, bunch: /^bunch(es)?$/, jar: /^jars?$/, bucket: /^(buckets?|tubs?)$/ },
+    lv: { kg: /^(kilogram\w*|kilogrāms?|kilogrām\S*|kil[ai]s?)$/, g: /^gram\S*$/, l: /^litr\S*$/, ml: /^mililitr\S*$/, dl: /^decilitr\S*$/, pc: /^(gabal\S*|gabaliņ\S*)$/, box: /^(kast(e|es|i|ēm|u)|kārb(a|as|u|ām))$/, bag: /^(mais(s|i|us|u|a|iem)|maisiņ\S*)$/, bottle: /^pudel\S*$/, can: /^(bundž\S*|skārden\S*)$/, tray: /^paplāt\S*$/, pack: /^(pak(a|as|u|ām)|paciņ\S*|iepakojum\S*)$/, bunch: /^(saišķ\S*|bunt(e|es|i|ēm))$/, jar: /^(burk(a|as|u|ām)|burciņ\S*)$/, bucket: /^spai(nis|ni|ņi|ņus|ņa|ņu)$/ },
+    no: { kg: /^kilogram$/, g: /^gram$/, l: /^liter$/, ml: /^milliliter$/, dl: /^desiliter$/, pc: /^(stykk|stykker|stykke)$/, box: /^(kasser?|esker?|kartong(er)?)$/, bag: /^(poser?|sekk(er)?)$/, bottle: /^flasker?$/, can: /^(boks(er)?|hermetikkboks(er)?)$/, tray: /^brett$/, pack: /^(pakker?|pakk)$/, bunch: /^bunt(er)?$/, jar: /^glass$/, bucket: /^(bøtter?|spann)$/ }
+  };
+  const WEIGHT = { kg: 1, g: 1, l: 1, ml: 1, dl: 1, cl: 1 }, BASE = { kg: ['w', 1], g: ['w', .001], l: ['v', 1], dl: ['v', .1], cl: ['v', .01], ml: ['v', .001] };
+
+  const M = { en: {}, lv: {}, no: {} };
+  const put = (l, words, from, step) => words.split(' ').forEach((w, i) => w.split('/').forEach(x => M[l][x] = from + i * (step || 1)));
+  put('en', 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen', 0);
+  put('en', 'twenty thirty forty/fourty fifty sixty seventy eighty ninety hundred', 20, 10); M.en.dozen = 12;
+  put('no', 'null - to tre fire fem seks sju/syv åtte ni ti elleve tolv tretten fjorten femten seksten sytten atten nitten', 0);
+  put('no', 'tjue/tyve tretti/tredve førti femti seksti sytti åtti nitti hundre', 20, 10); M.no.halvannen = 1.5; M.no.dusin = 12;
+  const NT = ['tjue', 'tretti', 'førti', 'femti', 'seksti', 'sytti', 'åtti', 'nitti'], NU = ['en', 'to', 'tre', 'fire', 'fem', 'seks', 'sju', 'åtte', 'ni'];
+  NT.forEach((t, i) => NU.forEach((u, j) => M.no[t + u] = 20 + i * 10 + j + 1)); delete M.no['-'];
+  const LS = [['vien', 's/a/u/i/as/am'], ['div', 'i/as/us/iem/ām/u'], ['tr', 'īs/ijas/im/īsi'], ['četr', 'i/as/us/iem/ām/u'], ['piec', 'i/as/us/iem/ām/u'], ['seš', 'i/as/us/iem/ām/u'], ['septiņ', 'i/as/us/iem/ām/u'], ['astoņ', 'i/as/us/iem/ām/u'], ['deviņ', 'i/as/us/iem/ām/u']];
+  LS.forEach(([s, e], i) => e.split('/').forEach(x => M.lv[s + x] = i + 1));
+  ['vien', 'div', 'trīs', 'četr', 'piec', 'seš', 'septiņ', 'astoņ', 'deviņ'].forEach((s, i) => { M.lv[s + 'padsmit'] = 11 + i; if (i) { M.lv[s + 'desmit'] = 20 + (i - 1) * 10; M.lv[s + 'arpus'] = i + 1.5 } });
+  Object.assign(M.lv, { nulle: 0, desmit: 10, simts: 100, simtu: 100, simt: 100, simti: 100, pusotrs: 1.5, pusotra: 1.5, pusotru: 1.5, pusotri: 1.5, ducis: 12, duci: 12 });
+
+  const HALF = { en: /^(half|halves)$/, lv: /^(puse|pusi|pus|puses)$/, no: /^(halv|halvt|halve|halvparten)$/ };
+  const AND = { en: /^and$/, lv: /^(un|ar)$/, no: /^og$/ }, POINT = { en: /^(point|comma)$/, lv: /^(komats|komat)$/, no: /^(komma)$/ };
+  const ART = { en: /^(a|an)$/, lv: /^$/, no: /^(en|ei|et|ett)$/ }, SOFT = { en: { a: 1, an: 1, for: 4, to: 2, too: 2, won: 1, ate: 8 }, lv: {}, no: { en: 1, ei: 1, et: 1, ett: 1, én: 1 } };
+  const ADJ = { en: /^(full|big|small|large|whole|open|opened)$/, lv: /^(piln\S*|liel\S*|maz[aiu]\S*|vesel\S*)$/, no: /^(fulle?|store?|små|liten|hele?|hel)$/ };
+  const PCT = /^(%|percent|procent\S*|prosent)$/;
+  const STOP = {
+    en: /^(of|and|then|next|okay|ok|um|uh|so|the|we|have|got|i|there's|there|is|are|also|plus|with|some|now|please)$/,
+    lv: /^(un|tad|vēl|nu|labi|ir|tur|mums|arī|tagad|plus|nākamais|nākamā|ee+|em+)$/,
+    no: /^(og|av|så|da|ok|okei|vi|har|det|er|også|neste|pluss|eh+|med)$/
+  };
+  const NOPE = { en: /^(no|sorry|actually|correction|wait)$/, lv: /^(nē|ne|pareizi|labojums|atvainojiet)$/, no: /^(nei|unnskyld|rettelse|vent)$/ };
+  const UNDO = { en: /^(undo|delete|remove|scratch)( (that|it|the last one|last|last one))?$/, lv: /^(dzēs|dzēst|izdzēs|izdzēst|atcel|atcelt|noņem)( (to|šo|pēdējo))?$/, no: /^(angre|slett|fjern)( (den|det|siste|den siste))?$/ };
+
+  function tokens(s) {
+    s = s.toLowerCase().normalize('NFC').replace(/[’`]/g, "'").replace(/½/g, ' 1/2 ').replace(/¼/g, ' 0.25 ').replace(/¾/g, ' 0.75 ')
+      .replace(/(\d+)\s+1\/2/g, '$1.5').replace(/\b1\/2/g, '0.5').replace(/(\d)[.,](\d)/g, '$1.$2').replace(/(\d)([^\d\s.])/g, '$1 $2').replace(/%/g, ' % ');
+    return s.replace(/[.,;:!?"()]+(?=\s|$)/g, ' ').replace(/(^|\s)[.,;:!?"(-]+/g, ' ').split(/\s+/).filter(Boolean);
+  }
+  function unitOf(w, l) {
+    if (!w) return null;
+    for (const u in ANY) if (ANY[u].test(w)) return u;
+    for (const u in UNIT_RE[l]) if (UNIT_RE[l][u].test(w)) return u;
+    return null;
+  }
+  const isDigit = w => /^\d+(\.\d+)?$/.test(w || '');
+  function number(T, i, l) {
+    const m = M[l], has = w => w !== undefined && Object.prototype.hasOwnProperty.call(m, w); let v, n = 0, w = T[i];
+    if (w === undefined) return null;
+    if (isDigit(w)) { v = parseFloat(w); n = 1 }
+    else if (HALF[l].test(w)) { n = 1; if (T[i + 1] && ART[l].test(T[i + 1])) n++; return { v: .5, n } }
+    else if (has(w)) {
+      v = m[w]; n = 1;
+      if (Number.isInteger(v)) {
+        if (v < 10 && v > 0 && has(T[i + 1]) && m[T[i + 1]] === 100) { v *= 100; n++ }
+        if (v >= 100) { let k = i + n; if (AND[l].test(T[k] || '') && has(T[k + 1]) && !HALF[l].test(T[k + 1])) k++; if (has(T[k]) && m[T[k]] < 100) { v += m[T[k]]; n = k - i + 1; if (m[T[k]] >= 20 && m[T[k]] % 10 === 0 && has(T[k + 1]) && m[T[k + 1]] < 10) { v += m[T[k + 1]]; n++ } } }
+        else if (v >= 20 && v % 10 === 0) { let k = i + 1; if (l === 'no' && T[k] === 'og' && has(T[k + 1]) && m[T[k + 1]] < 10) k++; if (has(T[k]) && m[T[k]] > 0 && m[T[k]] < 10) { v += m[T[k]]; n = k - i + 1 } }
+      }
+    }
+    else if (SOFT[l][w] !== undefined) { let k = i + 1; if (ADJ[l].test(T[k] || '')) k++; if (ART[l].test(w) && HALF[l].test(T[k] || '')) return { v: .5, n: 2 }; if (unitOf(T[k], l) || (has(T[k]) && m[T[k]] === 100)) { v = SOFT[l][w]; n = 1; if (m[T[k]] === 100) { v = 100; n = 2 } else if (m[T[k]] === 12) { v = 12; n = 2 } } else return null }
+    else return null;
+    if (POINT[l].test(T[i + n] || '')) { let k = i + n + 1, d = ''; while (T[k] !== undefined && (isDigit(T[k]) || (has(T[k]) && m[T[k]] < 10)) && d.length < 2) { d += isDigit(T[k]) ? T[k] : m[T[k]]; k++ } if (d) { v = parseFloat(v + '.' + d); n = k - i } }
+    else if (AND[l].test(T[i + n] || '')) { let k = i + n + 1; if (ART[l].test(T[k] || '')) k++; if (HALF[l].test(T[k] || '')) { v += .5; n = k - i + 1 } }
+    return { v, n };
+  }
+  function quantity(T, i, l) {
+    const a = number(T, i, l); if (!a) return null;
+    let k = i + a.n;
+    if (PCT.test(T[k] || '')) return { pct: a.v, n: a.n + 1 };
+    if (AND[l].test(T[k] || '') || ART[l].test(T[k] || '')) { if (a.v === .5 && ART[l].test(T[k] || '')) k++ }
+    while (ADJ[l].test(T[k] || '') && unitOf(T[k + 1], l)) k++;
+    // four five kilo bags
+    const b = number(T, k, l); if (b) { const u = unitOf(T[k + b.n], l), c = unitOf(T[k + b.n + 1], l); if (u && WEIGHT[u] && c && !WEIGHT[c]) return { qty: a.v, unit: c, pack: b.v + ' ' + u, n: k + b.n + 2 - i } }
+    const u = unitOf(T[k], l); if (!u) return { qty: a.v, unit: null, n: a.n };
+    k++; let q = a.v, e = k;
+    // one kilo two hundred grams
+    if (WEIGHT[u]) { if (AND[l].test(T[e] || '')) e++; const c = number(T, e, l), w = c && unitOf(T[e + c.n], l); if (w && w !== u && BASE[w] && BASE[w][0] === BASE[u][0] && BASE[w][1] < BASE[u][1]) { q = +(q + c.v * BASE[w][1] / BASE[u][1]).toFixed(3); k = e + c.n + 1 } }
+    // one and a half is also said after the unit: two kilos and a half
+    if (AND[l].test(T[k] || '')) { let h = k + 1; if (ART[l].test(T[h] || '')) h++; if (HALF[l].test(T[h] || '') && !unitOf(T[h + 1], l)) { q += .5; k = h + 1 } }
+    return { qty: q, unit: u, n: k - i };
+  }
+  function trim(words, l) { let a = 0, b = words.length; while (a < b && STOP[l].test(words[a])) a++; while (b > a && STOP[l].test(words[b - 1])) b--; return words.slice(a, b).join(' ') }
+
+  function parse(text, lang) {
+    const l = M[lang] ? lang : 'en'; let T = tokens(text || '');
+    if (!T.length) return { rows: [] };
+    if (UNDO[l].test(T.join(' '))) return { undo: true, rows: [] };
+    let fix = false; if (NOPE[l].test(T[0])) { fix = true; T = T.slice(1); while (T.length && NOPE[l].test(T[0])) T = T.slice(1) }
+    const seg = []; let w = [], i = 0;
+    const flush = () => { const s = trim(w, l); if (s) seg.push({ name: s }); w = [] };
+    while (i < T.length) {
+      const q = quantity(T, i, l);
+      if (q && q.pct !== undefined) { w.push(q.pct + '%'); i += q.n }
+      else if (q) { flush(); seg.push(q); i += q.n }
+      else w.push(T[i++]);
+    }
+    flush();
+    if (fix && seg.length === 1 && seg[0].qty !== undefined) return { fix: seg[0], rows: [] };
+    const rows = [], isQ = s => s && s.qty !== undefined, row = (n, q) => ({ name: n ? n.name : null, qty: q ? q.qty : null, unit: q ? q.unit : null, pack: q && q.pack || null });
+    const first = isQ(seg[0]) && seg.length > 1;
+    for (let k = 0; k < seg.length; k++) {
+      const s = seg[k], t = seg[k + 1];
+      if (first ? isQ(s) && t && !isQ(t) : !isQ(s) && isQ(t)) { rows.push(first ? row(t, s) : row(s, t)); k++ }
+      else rows.push(isQ(s) ? row(null, s) : row(s, null));
+    }
+    return { rows };
+  }
+
+  // Everyday products, so one cook can speak Latvian and the list still comes out in English or Norwegian.
+  const FOOD = `salmon/salmons;lasis/laša/laši/lašu/lasi;laks/laksen
+cod;menca/mencas/mencu;torsk
+tuna;tuncis/tunča/tunci/tunču;tunfisk
+shrimp/shrimps/prawns/prawn;garneles/garnele/garneļu;reker/reke
+mussels/mussel;mīdijas/mīdija/mīdiju;blåskjell
+chicken/chickens;vista/vistas/vistu;kylling/kyllinger
+chicken breast/chicken breasts;vistas fileja/vistas filejas/vistas fileju/vistu fileja;kyllingbryst/kyllingfilet
+beef;liellops/liellopa gaļa/liellopu gaļa/liellopa gaļas/liellopu gaļas;storfe/storfekjøtt/oksekjøtt/biff
+minced beef/ground beef/mince;maltā gaļa/maltās gaļas/malto gaļu;kjøttdeig
+pork;cūkgaļa/cūkgaļas/cūkgaļu/cūkas gaļa;svin/svinekjøtt
+lamb;jērs/jēra gaļa/jēra gaļas;lam/lammekjøtt
+duck/ducks;pīle/pīles/pīļu;and
+bacon;bekons/bekona/bekonu;bacon/beikon
+ham;šķiņķis/šķiņķa/šķiņķi;skinke
+sausages/sausage;desas/desa/desu/desiņas/desiņu;pølser/pølse
+eggs/egg;olas/ola/olu;egg
+milk;piens/piena/pienu;melk/mjølk
+cream;krējums/krējuma/krējumu/saldais krējums/saldā krējuma;fløte/kremfløte
+sour cream;skābais krējums/skābā krējuma/skābo krējumu;rømme
+butter;sviests/sviesta/sviestu;smør
+cheese;siers/siera/sieru/sieri;ost
+parmesan;parmezāns/parmezāna/parmezānu;parmesan
+mozzarella;mocarella/mocarellas/mocarellu;mozzarella
+yoghurt/yogurt;jogurts/jogurta/jogurtu;yoghurt/jogurt
+flour;milti/miltu/miltus;mel/hvetemel
+sugar;cukurs/cukura/cukuru;sukker
+salt;sāls/sāli;salt
+pepper/black pepper;pipari/piparu/melnie pipari/melno piparu;pepper/sort pepper
+rice;rīsi/rīsu/rīsus;ris
+pasta;pasta/pastas/pastu/makaroni/makaronu;pasta
+spaghetti;spageti/spagetti;spagetti/spaghetti
+bread;maize/maizes/maizi;brød
+olive oil;olīveļļa/olīveļļas/olīveļļu/olīvu eļļa/olīvu eļļas;olivenolje
+oil/frying oil;eļļa/eļļas/eļļu;olje/frityrolje
+vinegar;etiķis/etiķa/etiķi;eddik
+mustard;sinepes/sinepju;sennep
+ketchup;kečups/kečupa/kečupu;ketsjup/ketchup
+mayonnaise/mayo;majonēze/majonēzes/majonēzi;majones
+soy sauce;sojas mērce/sojas mērces/sojas mērci;soyasaus
+potatoes/potato;kartupeļi/kartupeļu/kartupeļus/kartupelis;poteter/potet
+french fries/fries/chips;frī kartupeļi/frī kartupeļu/frī;pommes frites/pommes
+onions/onion;sīpoli/sīpolu/sīpolus/sīpols;løk
+red onions/red onion;sarkanie sīpoli/sarkano sīpolu;rødløk
+garlic;ķiploki/ķiploku/ķiplokus/ķiploks;hvitløk
+carrots/carrot;burkāni/burkānu/burkānus/burkāns;gulrøtter/gulrot
+celery;selerija/selerijas/seleriju;selleri/stangselleri
+leeks/leek;puravi/puravu/puravs;purre/purreløk
+tomatoes/tomato;tomāti/tomātu/tomātus/tomāts;tomater/tomat
+cucumbers/cucumber;gurķi/gurķu/gurķus/gurķis;agurker/agurk
+peppers/bell peppers/bell pepper;paprika/paprikas/papriku;paprika
+mushrooms/mushroom;sēnes/sēņu/šampinjoni/šampinjonu;sopp/sjampinjong
+spinach;spināti/spinātu/spinātus;spinat
+lettuce/salad;salāti/salātu/salātus/lapu salāti;salat
+cabbage/cabbages;kāposti/kāpostu/kāpostus/kāposts;kål/hodekål
+cauliflower;ziedkāposti/ziedkāpostu/ziedkāposts;blomkål
+broccoli;brokoļi/brokoļu/brokoļus/brokolis;brokkoli
+beetroot/beets;bietes/biešu/biete;rødbeter/rødbete
+peas;zirņi/zirņu/zirņus;erter
+beans;pupas/pupu/pupiņas/pupiņu;bønner
+corn/sweetcorn;kukurūza/kukurūzas/kukurūzu;mais
+avocado/avocados;avokado;avokado/avokadoer
+lemons/lemon;citroni/citronu/citronus/citrons;sitroner/sitron
+limes/lime;laimi/laimu/laims;lime/limer
+oranges/orange;apelsīni/apelsīnu/apelsīnus/apelsīns;appelsiner/appelsin
+apples/apple;āboli/ābolu/ābolus/ābols;epler/eple
+bananas/banana;banāni/banānu/banānus/banāns;bananer/banan
+strawberries/strawberry;zemenes/zemeņu/zemene;jordbær
+blueberries/blueberry;mellenes/melleņu/mellene;blåbær
+parsley;pētersīļi/pētersīļu/pētersīļus;persille
+dill;dilles/diļļu/dille;dill
+basil;baziliks/bazilika/baziliku;basilikum
+thyme;timiāns/timiāna/timiānu;timian
+rosemary;rozmarīns/rozmarīna/rozmarīnu;rosmarin
+chocolate;šokolāde/šokolādes/šokolādi;sjokolade
+coffee;kafija/kafijas/kafiju;kaffe
+tea;tēja/tējas/tēju;te
+water;ūdens/ūdeni;vann
+beer;alus/alu;øl
+white wine;baltvīns/baltvīna/baltvīnu;hvitvin
+red wine;sarkanvīns/sarkanvīna/sarkanvīnu;rødvin
+ice cream;saldējums/saldējuma/saldējumu;is/iskrem`.split('\n').map(r => { const [en, lv, no] = r.split(';').map(x => x.split('/')); return { en, lv, no } });
+  const IDX = { en: {}, lv: {}, no: {} };
+  FOOD.forEach((f, i) => { for (const l in IDX) f[l].forEach(a => { if (IDX[l][a] === undefined) IDX[l][a] = i }) });
+  const food = (name, l) => { const i = IDX[l] && IDX[l][(name || '').toLowerCase()]; return i === undefined ? null : i };
+  const foodName = (i, l) => FOOD[i][l][0];
+  const key = s => (s || '').toLowerCase().trim();
+  const unitLabel = (u, l) => u ? (UNIT_LABEL[l][u] || (u === 'l' ? 'L' : u)) : '';
+  const api = { parse, food, foodName, key, UNITS, unitLabel };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Count = api;
+})(typeof self !== 'undefined' ? self : this);

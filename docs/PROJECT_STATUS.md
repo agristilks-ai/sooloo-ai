@@ -1,5 +1,12 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08 (stock count tool, first test version)
+- Owner direction: focus on European kitchens; the calculator is too weak as the free tool; build "Count by talking" as a separate tool, not inside the home page.
+- Branch `count-tool`, files `public/count/` and `tests/count-parse.test.cjs`. Not merged to `main`, not linked from the site.
+- Speak in English, Latvian or Norwegian; the list can be shown and saved to Excel in any of the three for about 85 common products. Speech recognition is the browser's own, so there is no running cost.
+- Verified: parser tests and a simulated count in a test browser. Not verified: a real microphone, kitchen noise, iPhone behaviour, Latvian speech on iPhone.
+- Next: owner tests it on his phone in a cold room; then decide whether paid speech recognition is needed (cost first).
+
 ## 2026-12-08 (content channels, owner direction)
 - Face of the content: Rusty Flint, chef. Product: tilksweb, linked from every account.
 - Channels: Instagram @heyrustyflint (existing), TikTok, Facebook and YouTube Shorts as Rusty Flint; LinkedIn through the owner's personal profile. This replaces "YouTube only at launch" for founder content.
