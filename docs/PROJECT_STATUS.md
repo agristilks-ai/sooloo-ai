@@ -1,5 +1,8 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08: planned Skool community (owner direction)
+- Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
+
 ## 2026-12-08: RoboNuggets free classroom reviewed (Skool)
 - Scope: 40 lessons listed; text of all 38 PDF guides extracted and searched for business content; the Agentic OS guide read in full, about five others in part. Videos not watched, two zip files not opened.
 - Findings: mostly Claude how-to material. No pricing, sales scripts or hospitality cases. Useful: build for yourself first, then repeat the same interview and build for a client; a small model sorts and a larger one writes; a person approves anything that is sent; test on examples with known answers.
