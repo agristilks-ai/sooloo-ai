@@ -6,6 +6,7 @@
 - Speak in English, Latvian or Norwegian; the list can be shown and saved to Excel in any of the three for about 85 common products. Speech recognition is the browser's own, so there is no running cost.
 - Verified: parser tests and a simulated count in a test browser. Not verified: a real microphone, kitchen noise, iPhone behaviour, Latvian speech on iPhone.
 - Owner's first real test on his phone (2026-12-08): works, but the browser's recognition only partly understands accented English. Added: choosing the best of several recognised versions, common accent mishearings, a yes/no question for products matched by sound, and remembering corrections on the phone. Not yet retested with a real voice.
+- Added pack sizes after owner feedback: "three cans of 2.5 kilos", one size remembered per product, a choice when a product has several sizes, totals in kg/L/pieces on screen and in Excel.
 - Option if that is not enough: Whisper large v3 turbo on Cloudflare Workers AI, USD 0.0005 per audio minute, about 214 minutes a day inside the free allowance (docs checked 2026-12-08). Needs an AI binding on the Pages project and owner approval.
 - Next: owner tests it on his phone in a cold room; then decide whether paid speech recognition is needed (cost first).
 

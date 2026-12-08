@@ -10,7 +10,7 @@
   const ANY = { kg: /^(kg|kgs|kilo|kilos)$/, g: /^(g|gr)$/, l: /^l$/, dl: /^dl$/, cl: /^cl$/, ml: /^ml$/, pc: /^(pcs|pc|gab|stk)$/ };
   const UNIT_RE = {
     en: { kg: /^kilogram(me)?s?$/, g: /^gram(me)?s?$/, l: /^lit(er|re)s?$/, ml: /^millilit(er|re)s?$/, dl: /^decilit(er|re)s?$/, pc: /^(pieces?|units?|each)$/, box: /^(box|boxes|cases?|cartons?|crates?)$/, bag: /^(bags?|sacks?)$/, bottle: /^bottles?$/, can: /^(cans?|tins?)$/, tray: /^trays?$/, pack: /^(packs?|packets?|packages?)$/, bunch: /^bunch(es)?$/, jar: /^jars?$/, bucket: /^(buckets?|tubs?)$/ },
-    lv: { kg: /^(kilogram\w*|kilogrāms?|kilogrām\S*|kil[ai]s?)$/, g: /^gram\S*$/, l: /^litr\S*$/, ml: /^mililitr\S*$/, dl: /^decilitr\S*$/, pc: /^(gabal\S*|gabaliņ\S*)$/, box: /^(kast(e|es|i|ēm|u)|kārb(a|as|u|ām))$/, bag: /^(mais(s|i|us|u|a|iem)|maisiņ\S*)$/, bottle: /^pudel\S*$/, can: /^(bundž\S*|skārden\S*)$/, tray: /^paplāt\S*$/, pack: /^(pak(a|as|u|ām)|paciņ\S*|iepakojum\S*)$/, bunch: /^(saišķ\S*|bunt(e|es|i|ēm))$/, jar: /^(burk(a|as|u|ām)|burciņ\S*)$/, bucket: /^spai(nis|ni|ņi|ņus|ņa|ņu)$/ },
+    lv: { kg: /^(kilogram\w*|kilogrāms?|kilogrām\S*|kil[ai]s?)$/, g: /^gram\S*$/, l: /^litr\S*$/, ml: /^mililitr\S*$/, dl: /^decilitr\S*$/, pc: /^(gabal\S*|gabaliņ\S*)$/, box: /^(kast(e|es|i|ēm|u)|kārb(a|as|u|ām))$/, bag: /^(mais(s|i|us|u|a|iem)|maisiņ\S*)$/, bottle: /^pudel\S*$/, can: /^(bundž\S*|skārden\S*|kann(a|as|u|ām))$/, tray: /^paplāt\S*$/, pack: /^(pak(a|as|u|ām)|paciņ\S*|iepakojum\S*)$/, bunch: /^(saišķ\S*|bunt(e|es|i|ēm))$/, jar: /^(burk(a|as|u|ām)|burciņ\S*)$/, bucket: /^spai(nis|ni|ņi|ņus|ņa|ņu)$/ },
     no: { kg: /^kilogram$/, g: /^gram$/, l: /^liter$/, ml: /^milliliter$/, dl: /^desiliter$/, pc: /^(stykk|stykker|stykke)$/, box: /^(kasser?|esker?|kartong(er)?)$/, bag: /^(poser?|sekk(er)?)$/, bottle: /^flasker?$/, can: /^(boks(er)?|hermetikkboks(er)?)$/, tray: /^brett$/, pack: /^(pakker?|pakk)$/, bunch: /^bunt(er)?$/, jar: /^glass$/, bucket: /^(bøtter?|spann)$/ }
   };
   const LOOSE = { en: { kg: /^(kilo?w?s?|killo?s?|kills?|keylos?|kila|kilowatts?|killers?)$/, l: /^(leaders?|letters?|litters?|liters|lighters?|lit|leters?)$/, g: /^(grahams?|grands?|grams)$/, box: /^(books?|boxers?|foxes|fox|bucks|boxs|bosses|blocks?|boxing)$/, bag: /^(backs?|begs?|bugs?|bikes)$/, bottle: /^(battles?|bottoms?|bottled|models?)$/, can: /^(cons|kens?|gans|10s)$/, tray: /^(trades?|trace|trees|trays)$/, pack: /^(parks?|pecks?|bags?|pax|pac)$/, bunch: /^(branch|branches|punch)$/, jar: /^(jars|charts?|chars?|yards?)$/, bucket: /^(baskets?|pockets?|budgets?)$/, pc: /^(peaces?|peas|pisces)$/ }, lv: {}, no: { kasse: /^$/, l: /^(liten|litter)$/, box: /^(kassen|kassa|kassett)$/, bag: /^(posen|påse)$/ } };
@@ -33,6 +33,7 @@
   const AND = { en: /^and$/, lv: /^(un|ar)$/, no: /^og$/ }, POINT = { en: /^(point|comma)$/, lv: /^(komats|komat)$/, no: /^(komma)$/ };
   const ART = { en: /^(a|an)$/, lv: /^$/, no: /^(en|ei|et|ett)$/ }, SOFT = { en: { a: 1, an: 1, for: 4, fore: 4, to: 2, too: 2, won: 1, ate: 8, tree: 3, free: 3, fife: 5, sex: 6, sics: 6, tan: 10, twelf: 12, twelfth: 12, twelves: 12, dwell: 12, fourth: 4, fifth: 5, sixth: 6, third: 3 }, lv: {}, no: { en: 1, ei: 1, et: 1, ett: 1, én: 1 } };
   const ADJ = { en: /^(full|big|small|large|whole|open|opened)$/, lv: /^(piln\S*|liel\S*|maz[aiu]\S*|vesel\S*)$/, no: /^(fulle?|store?|små|liten|hele?|hel)$/ };
+  const PER = { en: /^(of|at|by|with|times|x)$/, lv: /^(pa|ar|x)$/, no: /^(på|à|a|av|med|x)$/ }, EACH = { en: /^(each|apiece|every|one)$/, lv: /^(katr\S*|gabalā)$/, no: /^(hver|hvert|stykket)$/ };
   const PCT = /^(%|percent|procent\S*|prosent)$/;
   const STOP = {
     en: /^(of|and|then|next|okay|ok|um|uh|so|the|we|have|got|i|there's|there|is|are|also|plus|with|some|now|please)$/,
@@ -84,6 +85,13 @@
     const b = number(T, k, l); if (b) { const u = unitOf(T[k + b.n], l), c = unitOf(T[k + b.n + 1], l); if (u && WEIGHT[u] && c && !WEIGHT[c]) return { qty: a.v, unit: c, pack: b.v + ' ' + u, n: k + b.n + 2 - i } }
     const u = unitOf(T[k], l); if (!u) return { qty: a.v, unit: null, n: a.n };
     k++; let q = a.v, e = k;
+    // three cans of two and a half kilos, six trays of thirty
+    if (!WEIGHT[u] && u !== 'pc') {
+      let z = k; const per = PER[l].test(T[z] || ''); if (per) z++;
+      const c = number(T, z, l), w = c && !PCT.test(T[z + c.n] || '') ? unitOf(T[z + c.n], l) : null;
+      if (w && (WEIGHT[w] || w === 'pc') && (EACH[l].test(T[z + c.n + 1] || '') || !unitOf(T[z + c.n + 1], l, true))) { k = z + c.n + 1; if (EACH[l].test(T[k] || '')) k++; return { qty: q, unit: u, pack: c.v + ' ' + w, n: k - i } }
+      if (per && c && !w && c.v > 1 && Number.isInteger(c.v) && !PCT.test(T[z + c.n] || '')) { k = z + c.n; if (EACH[l].test(T[k] || '')) k++; return { qty: q, unit: u, pack: c.v + ' pc', n: k - i } }
+    }
     // one kilo two hundred grams
     if (WEIGHT[u]) { if (AND[l].test(T[e] || '')) e++; const c = number(T, e, l), w = c && unitOf(T[e + c.n], l); if (w && w !== u && BASE[w] && BASE[w][0] === BASE[u][0] && BASE[w][1] < BASE[u][1]) { q = +(q + c.v * BASE[w][1] / BASE[u][1]).toFixed(3); k = e + c.n + 1 } }
     // one and a half is also said after the unit: two kilos and a half
@@ -232,7 +240,16 @@ ice cream;saldējums/saldējuma/saldējumu;is/iskrem`.split('\n').map(r => { con
     return best;
   }
   const key = s => (s || '').toLowerCase().trim();
-  const unitLabel = (u, l) => u ? (UNIT_LABEL[l][u] || (u === 'l' ? 'L' : u)) : '';
-  const api = { parse, food, foodName, which, choose, key, UNITS, unitLabel };
+  const ONE = { en: { pc: 'pc', box: 'box', bag: 'bag', bottle: 'bottle', can: 'can', tray: 'tray', pack: 'pack', bunch: 'bunch', jar: 'jar', bucket: 'bucket' }, lv: { box: 'kaste', bag: 'maiss', bottle: 'pudele', can: 'bundža', tray: 'paplāte', pack: 'paka', bunch: 'saišķis', jar: 'burka', bucket: 'spainis' }, no: { box: 'kasse', bag: 'pose', bottle: 'flaske', can: 'boks', pack: 'pakke', bunch: 'bunt', bucket: 'bøtte' } };
+  const unitLabel = (u, l, q) => u && q === 1 && ONE[l][u] ? ONE[l][u] : u ? (UNIT_LABEL[l][u] || (u === 'l' ? 'L' : u)) : '';
+  const HOLDS = { box: 1, bag: 1, bottle: 1, can: 1, tray: 1, pack: 1, jar: 1, bucket: 1 };
+  // how much product a line really is: 3 cans of 2.5 kg = 7.5 kg
+  function total(r) {
+    if (r.qty === null || !r.unit) return null; let v = r.qty, u = r.unit;
+    if (r.pack) { const p = r.pack.split(' '); v *= parseFloat(p[0]); u = p[1] } else if (HOLDS[u] || u === 'bunch') return null;
+    if (BASE[u]) { v *= BASE[u][1]; u = BASE[u][0] === 'w' ? 'kg' : 'l' }
+    return { v: +v.toFixed(3), u };
+  }
+  const api = { total, HOLDS, parse, food, foodName, which, choose, key, UNITS, unitLabel };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Count = api;
 })(typeof self !== 'undefined' ? self : this);
