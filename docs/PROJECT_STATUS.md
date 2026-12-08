@@ -1,4 +1,11 @@
 # TILKSWEB — shared project status
+
+## 2026-12-08: home page changed to restaurant kitchens (owner direction)
+- Owner direction: restaurant tools, starting with stocktaking and food cost, found through founder-led short videos. Where this conflicts with the Master Plan's channel strategy, this newer direction applies; the Master Plan itself is not rewritten yet.
+- `public/index.html` replaced (previous version is in Git history). `public/check.html` is a new five-question food cost calculator; answers stay in the visitor's browser.
+- Photos and clip: Pexels 8908214, 4253321, 4253352 (Pexels License). Portrait: owner.
+- Verified locally: phone and desktop layout, calculator result. Not verified: live deployment.
+- Open: contact address, voice stock count tool (not started), `noindex` still on.
 Updated 2026-11-30. This is a documentation checkpoint, not a fresh code/deployment audit.
 ## Visual project map
 ```mermaid
