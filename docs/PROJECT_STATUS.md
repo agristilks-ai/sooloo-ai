@@ -1,5 +1,13 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08 (content channels, owner direction)
+- Face of the content: Rusty Flint, chef. Product: tilksweb, linked from every account.
+- Channels: Instagram @heyrustyflint (existing), TikTok, Facebook and YouTube Shorts as Rusty Flint; LinkedIn through the owner's personal profile. This replaces "YouTube only at launch" for founder content.
+- Format: the approved vertical look (owner talking, kitchen b-roll, handwriting). First 10 videos carry no call to action and no tool pitch.
+- Proposed, not yet confirmed by the owner: three posts a week (Mon, Wed, Fri), topics 3-10, review after every 10 videos.
+- Home page signature changed to "Rusty Flint, chef".
+- Next: owner's filming dates, then the calendar; profile texts and old posts on Instagram.
+
 ## 2026-12-08 (later): cinematic home page, positioned as a restaurant helper
 - Owner approved the preview and the deployment to `main`. Positioning: "An extra pair of hands for your restaurant." The owner rejected opening with the salmon/20 g story and a coloured cutting-board design.
 - `public/index.html`: four scroll-driven kitchen shots (positioning, food cost, stock count, invoices), food cost check, principles, founder. `public/check.html` restyled to match. Video pause control and reduced-motion support added.
