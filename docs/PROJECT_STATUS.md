@@ -4,8 +4,8 @@
 - Owner asked for a tilksweb mailbox on the existing Google Workspace. No new licence or paid service.
 - Done: domain verified, Gmail activated, MX, SPF, DKIM (signing on) and DMARC (`p=none`) records created. Public DNS checked for MX and DKIM. Website still loads.
 - Addresses `rusty@tilksweb.com` and `info@tilksweb.com` added as alternate addresses on the existing user.
-- Not verified: receiving mail from outside. A test from the same mailbox shows only as sent, with no bounce so far, which proves nothing about delivery.
-- Open: add `rusty@tilksweb.com` as a sender in Gmail and make it default (the pop-up needs the owner's own click); then the contact address on the home page.
+- Verified: an outside message reached `rusty@tilksweb.com`. It is now the sign-in and default sender address; profile picture is the tilksweb flame. Earlier addresses stay as alternates.
+- Open: sender display name still shows the older brand (the edit pop-up needs the owner's own click); contact address on the home page.
 - Direction raised by the owner, offer and prices not confirmed: start with a service for restaurants before building SaaS.
 
 ## 2026-12-08 (stock count tool, first test version)
