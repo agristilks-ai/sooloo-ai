@@ -1,5 +1,11 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08: RoboNuggets free classroom reviewed (Skool)
+- Scope: 40 lessons listed; text of all 38 PDF guides extracted and searched for business content; the Agentic OS guide read in full, about five others in part. Videos not watched, two zip files not opened.
+- Findings: mostly Claude how-to material. No pricing, sales scripts or hospitality cases. Useful: build for yourself first, then repeat the same interview and build for a client; a small model sorts and a larger one writes; a person approves anything that is sent; test on examples with known answers.
+- Paid group is $97/month, not joined. No purchase without owner approval.
+- Proposed next step, not confirmed: one demo that drafts an event quote from an enquiry.
+
 ## 2026-12-08 (latest): whole hospitality business, not only restaurants
 - Owner direction: AI automations for hotels, restaurants, bars, caterers and venues. Five groups: guests, sales, team, kitchen and bar, office.
 - Branch `hospitality`, home page text and two clips. Verified locally: phone and desktop layout, no script errors. Production waits for the owner's approval.
