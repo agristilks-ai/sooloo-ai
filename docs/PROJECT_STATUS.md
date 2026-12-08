@@ -13,6 +13,8 @@
 
 ## 2026-12-08 (evening): first topic under review, owner resource
 - Owner is not convinced that event enquiries should be the first video. Proposed, not confirmed: a spoken shift handover that he can test in his own shifts first. The event demo stays on the preview.
+- Owner decision after that: first publish at least 10 videos on AI in restaurants and hospitality, what works and what does not. Build our own product after them. Product work (handover page, event demo) is on hold.
+- Video 1 draft: Taco Bell voice AI. Sources: AOL/CNET 2025 (18,000 cups of water, worker stepped in); CIO Dive 2026 (900+ restaurants, about 1.5% sales uplift, company figures). Check every video's facts before filming.
 - Owner shared https://youtu.be/YwYeKAjA4RE (David Scott Peters, 16 min, full transcript read). Sponsored by Toast; its data counts what US managers asked Toast IQ in April to June 2026, not results.
 - Useful: define the standard before adding AI; one named owner per task; a manager log so the next shift knows what changed; 31% of requested changes were stock updates such as marking an item sold out. Live sales, labour and void checks already sit inside Toast, so they are a poor first product for us.
 
