@@ -7,7 +7,7 @@ export const HOTEL={name:'Hotel Larkmoor',note:'A made-up hotel',currency:'€',
  rooms:[{id:'library',name:'The Library',seats:24,price:120},{id:'orangery',name:'The Orangery',seats:60,price:250}],
  drinks:[{id:'none',name:'No drinks package',price:0},{id:'soft',name:'Water, juice and coffee',price:9},{id:'wine',name:'Wine, water and coffee',price:24}],
  booked:{orangery:['2027-03-20','2027-05-15'],library:['2027-03-13']},
- info:['Free parking for 30 cars','Step-free entrance and toilet on the same floor','Dinner is served between 17:00 and 21:00','The evening ends at midnight','18 guest rooms; room prices are confirmed separately']};
+ info:['Free parking for 30 cars','No stairs: the entrance, both rooms and the toilets are on one floor','Dinner is served between 17:00 and 21:00','The evening ends at midnight','18 guest rooms; room prices are confirmed separately']};
 const by=(l,id)=>l.find(x=>x.id===id);
 const int=(v,max)=>{const n=Math.round(Number(v));return v!==null&&v!==''&&Number.isFinite(n)&&n>=0?Math.min(n,max):null};
 export const money=n=>HOTEL.currency+n.toLocaleString('en-GB',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2});
