@@ -1,5 +1,13 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08 (e-mail for tilksweb.com)
+- Owner asked for a tilksweb mailbox on the existing Google Workspace. No new licence or paid service.
+- Done: domain verified, Gmail activated, MX, SPF, DKIM (signing on) and DMARC (`p=none`) records created. Public DNS checked for MX and DKIM. Website still loads.
+- Addresses `rusty@tilksweb.com` and `info@tilksweb.com` added as alternate addresses on the existing user.
+- Not verified: receiving mail from outside. A test from the same mailbox shows only as sent, with no bounce so far, which proves nothing about delivery.
+- Open: add `rusty@tilksweb.com` as a sender in Gmail and make it default (the pop-up needs the owner's own click); then the contact address on the home page.
+- Direction raised by the owner, offer and prices not confirmed: start with a service for restaurants before building SaaS.
+
 ## 2026-12-08 (stock count tool, first test version)
 - Owner direction: focus on European kitchens; the calculator is too weak as the free tool; build "Count by talking" as a separate tool, not inside the home page.
 - Branch `count-tool`, files `public/count/` and `tests/count-parse.test.cjs`. Not merged to `main`, not linked from the site.
