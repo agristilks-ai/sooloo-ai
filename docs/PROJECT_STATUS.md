@@ -3,6 +3,7 @@
 ## 2026-12-08: RoboNuggets free classroom reviewed (Skool)
 - Scope: 40 lessons listed; text of all 38 PDF guides extracted and searched for business content; the Agentic OS guide read in full, about five others in part. Videos not watched, two zip files not opened.
 - Findings: mostly Claude how-to material. No pricing, sales scripts or hospitality cases. Useful: build for yourself first, then repeat the same interview and build for a client; a small model sorts and a larger one writes; a person approves anything that is sent; test on examples with known answers.
+- Follow-up: eight guides on agents, skills, apps, dashboards, enquiry sorting, images and client software were then read in full. Still no prices or sales method. Taken from them: plain code does sums and dates; unsure cases (for example under 60%) go to a person; test on about five examples first; a web app that installs on a phone suits clients; a dashboard shows 3 to 5 main numbers.
 - Paid group is $97/month, not joined. No purchase without owner approval.
 - Proposed next step, not confirmed: one demo that drafts an event quote from an enquiry.
 
