@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>tilksweb, a helping hand for restaurants</title>
 <meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://tilksweb.com/"><meta property="og:type" content="website"><meta property="og:url" content="https://tilksweb.com/"><meta property="og:title" content="tilksweb, a helping hand for restaurants"><meta property="og:description" content="An extra pair of hands for your restaurant. Simple tools for food cost, stock and invoices, made by a chef."><meta property="og:image" content="https://tilksweb.com/film/plate.jpg">
-<meta name="description" content="An extra pair of hands for your restaurant. Simple tools for food cost, stock and invoices, made by a chef.">
+<link rel="canonical" href="https://tilksweb.com/"><meta property="og:type" content="website"><meta property="og:url" content="https://tilksweb.com/"><meta property="og:title" content="tilksweb, a helping hand for restaurants"><meta property="og:description" content="Send me last month’s invoices. In 3 days I’ll show you where your food money went. Help for restaurants, from a chef."><meta property="og:image" content="https://tilksweb.com/film/plate.jpg">
+<meta name="description" content="Send me last month’s invoices. In 3 days I’ll show you where your food money went. Help for restaurants, from a chef.">
 <meta name="theme-color" content="#060708">
 <link rel="preload" href="/film/marcellus.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -44,6 +44,9 @@ p{text-wrap:pretty}a{color:inherit;text-underline-offset:.25em;text-decoration-t
 @keyframes up{from{opacity:0;filter:blur(14px);transform:translateY(.35em)}}@keyframes lift{from{opacity:1}to{opacity:0}}
 .shot h1 span{display:inline-block;animation:up 1.3s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(.35s + var(--i)*70ms)}.stage::after{content:"";position:absolute;inset:0;z-index:4;background:var(--bg);pointer-events:none;animation:lift 2s ease-out forwards}
 /* after the film */
+.offer{padding:clamp(90px,12vw,190px) var(--pad) 0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:54px clamp(30px,7vw,130px);align-items:start}
+.offer>div{display:grid;gap:26px;justify-items:start}.offer .btn{margin-top:8px}.offer .m{font-size:19px;padding:10px 0;overflow-wrap:anywhere}
+.offer ol{list-style:none;margin:0;padding:0}.offer li{padding:28px 0;border-top:1px solid var(--line)}.offer li:last-child{border-bottom:1px solid var(--line)}.offer h3{font-size:clamp(26px,2.4vw,35px)}.offer li p{color:var(--soft);margin-top:10px;max-width:33em}
 .chk{padding:clamp(90px,12vw,190px) var(--pad);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px clamp(30px,7vw,130px);align-items:start}
 .chk .soft{margin-top:26px}.chk iframe{display:block;width:100%;height:560px;border:0;color-scheme:dark}
 .tools{position:relative;min-height:100vh;padding:clamp(90px,10vw,160px) var(--pad);overflow:hidden;display:grid;align-items:center}
@@ -59,20 +62,20 @@ footer{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;padding:34px
 .shot .v,.flip .v{inset:0 0 24%;width:100%;-webkit-mask:linear-gradient(#000 68%,#0000);mask:linear-gradient(#000 68%,#0000)}.shot video{object-position:var(--mp,50% 50%)}
 .shot::after{background:linear-gradient(0deg,#060708 0,#060708e0 26%,#0607088c 42%,#06070800 58%),linear-gradient(180deg,#060708a6,#06070800 18%)}
 .shot .w,.flip .w{left:var(--pad);right:var(--pad);width:auto;bottom:96px;gap:20px}
-.chk{grid-template-columns:minmax(0,1fr)}.chk iframe{margin-inline:-22px;width:calc(100% + 44px)}
+.offer,.chk{grid-template-columns:minmax(0,1fr)}.chk iframe{margin-inline:-22px;width:calc(100% + 44px)}
 .tools{display:block;padding-top:0}.tools .v{position:relative;width:auto;height:74vw;margin:0 calc(var(--pad)*-1) -30px;-webkit-mask:linear-gradient(#0000,#000 25%,#000 60%,#0000);mask:linear-gradient(#0000,#000 25%,#000 60%,#0000)}.tools ul{margin-top:34px}
 .who{display:block;padding-top:0}.who img{position:static;translate:none;display:block;width:112vw;max-width:none;margin:0 calc(-6vw - var(--pad)) -54px}.who div{width:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.stage::after{display:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#check">Skip to the kitchen check</a>
+<a class="skip" href="#offer">Skip to the invoice review</a>
 <header class="top"><a class="logo" href="#" translate="no">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff8a2b" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a>
-<nav aria-label="Main"><a href="#check">Food cost check</a><a href="#tools">What it does</a><a href="#who">Who makes it</a></nav></header>
+<nav aria-label="Main"><a href="#offer">Invoice review</a><a href="#check">Food cost check</a><a href="#tools">What it does</a><a href="#who">Who makes it</a></nav></header>
 <main>
 <section class="film" id="film" aria-label="What tilksweb helps with"><span id="tools" style="position:absolute;top:24.5%"></span><div class="stage">
   <div class="shot" style="--mp:45% 70%;--vw:52%;--dy:40%"><div class="v"><video src="/film/plate.mp4" poster="/film/plate.jpg" muted loop playsinline autoplay width="900" height="1500" aria-hidden="true"></video></div>
-    <div class="w"><h1 id="h">An extra pair of hands for your restaurant.</h1><p class="soft">Simple tools that take care of the counting, the checking and the numbers, so you can take care of the food and the guests.</p><a class="btn" href="#check">Try the first one free</a></div></div>
+    <div class="w"><h1 id="h">An extra pair of hands for your restaurant.</h1><p class="soft">Send me last month’s invoices. In 3 days I’ll show you where your food money went.</p><a class="btn" href="#offer">See how it works</a></div></div>
   <div class="shot flip" style="--mp:38% 50%"><div class="v"><video src="/film/pair.mp4" poster="/film/pair.jpg" muted loop playsinline preload="metadata" width="900" height="1234" aria-hidden="true"></video></div>
     <div class="w"><h2 class="t2">Know your food cost before the month is over.</h2><p class="soft">Answer five questions and see the gap between what you planned and what you spend. <b>Ready to use.</b></p></div></div>
   <div class="shot" style="--mp:60% 30%;--vw:52%;--dy:14%"><div class="v"><video src="/film/chef.mp4" poster="/film/chef.jpg" muted loop playsinline preload="metadata" width="900" height="1500" aria-hidden="true"></video></div>
@@ -83,7 +86,13 @@ footer{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;padding:34px
   <button class="stop" id="stop" type="button" aria-label="Pause video"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path id="ic" d="M3 1h3.500v14H3zM9.500 1H13v14H9.500z"/></svg></button>
 </div></section>
 
-<section class="chk" id="check" aria-labelledby="hc"><div><h2 class="t2" id="hc">Start with your food cost.</h2><p class="soft">Five questions. You need last month’s food sales and what you paid your suppliers. It’s free, and your numbers stay in your browser.</p></div>
+<section class="offer" id="offer" aria-labelledby="ho"><div><h2 class="t2" id="ho">Where did your food money go?</h2><p class="soft">Send me last month’s invoices. I go through them the way a chef does and show you in plain words what I find.</p><a class="btn" href="mailto:rusty@tilksweb.com?subject=My%20invoices">Email me your invoices</a><a class="m" href="mailto:rusty@tilksweb.com?subject=My%20invoices">rusty@tilksweb.com</a></div>
+<ol>
+<li><h3>You send the invoices</h3><p>Photos from your phone or PDFs, one month of food purchases. Cover anything you don’t want me to see.</p></li>
+<li><h3>We agree on the price</h3><p>I reply by email and tell you what it costs. I start only when you say yes.</p></li>
+<li><h3>You get the answer in 3 days</h3><p>What you spent the most on, which prices moved during the month and what I would look at first. The 3 days start when I have all the invoices and your yes.</p></li></ol></section>
+
+<section class="chk" id="check" aria-labelledby="hc"><div><h2 class="t2" id="hc">Or check your food cost yourself.</h2><p class="soft">Five questions. You need last month’s food sales and what you paid your suppliers. It’s free, and your numbers stay in your browser.</p></div>
 <iframe id="f" src="/check.html" title="Kitchen money check, five questions"></iframe></section>
 
 <section class="tools" aria-labelledby="ht"><div class="v"><video src="/film/hands.mp4" poster="/film/hands.jpg" muted loop playsinline preload="none" width="900" height="1126" aria-hidden="true"></video></div>
@@ -95,7 +104,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;padding:34px
 <section class="who" id="who" aria-labelledby="hw"><img src="/film/rusty.jpg" width="800" height="800" alt="Rusty Flint, a chef with a red beard and a black T-shirt" loading="lazy">
 <div><h2 class="t2" id="hw">I still work in a kitchen.</h2><p class="soft">I’m a chef. I know the purchasing, the counting and what it takes to cook for a lot of people at once.</p><p class="soft">tilksweb is the help I would want in my own kitchen, so that’s what I build.</p><p class="n">Rusty Flint, chef</p></div></section>
 </main>
-<footer><a class="logo" href="#" translate="no">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff8a2b" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a><a href="/privacy.html">Privacy</a><a href="/editorial.html">Editorial policy</a></footer>
+<footer><a class="logo" href="#" translate="no">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff8a2b" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a><a href="mailto:rusty@tilksweb.com">rusty@tilksweb.com</a><a href="/privacy.html">Privacy</a><a href="/editorial.html">Editorial policy</a></footer>
 <script>
 {
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;

@@ -1,5 +1,13 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08 (services first: invoice review offer)
+- Owner direction: start with a service for European restaurants before building SaaS. Offer approved for the home page: "Send me last month's invoices. In 3 days I'll show you where your food money went." No price on the page; it is agreed by email before work starts.
+- `public/index.html`: offer in the first screen, new `#offer` section, contact `rusty@tilksweb.com`. `public/privacy.html`: how emailed invoices are handled.
+- E-mail for tilksweb.com works on the existing Google Workspace (MX, SPF, DKIM, DMARC `p=none`); receiving from outside verified. Sender name: Rusty Flint. No new paid service.
+- Verified locally: phone and desktop layout, no horizontal overflow. Live deployment is checked after the push.
+- Spoken stock count tool stays a test on branch `count-tool`; the owner finds stocktaking too hard as a first product.
+- Open: prices, report template for the review, `noindex` still on, first video scripts and filming dates.
+
 ## 2026-12-08 (content channels, owner direction)
 - Face of the content: Rusty Flint, chef. Product: tilksweb, linked from every account.
 - Channels: Instagram @heyrustyflint (existing), TikTok, Facebook and YouTube Shorts as Rusty Flint; LinkedIn through the owner's personal profile. This replaces "YouTube only at launch" for founder content.
