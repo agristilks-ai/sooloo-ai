@@ -11,6 +11,11 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-08 (evening): first topic under review, owner resource
+- Owner is not convinced that event enquiries should be the first video. Proposed, not confirmed: a spoken shift handover that he can test in his own shifts first. The event demo stays on the preview.
+- Owner shared https://youtu.be/YwYeKAjA4RE (David Scott Peters, 16 min, full transcript read). Sponsored by Toast; its data counts what US managers asked Toast IQ in April to June 2026, not results.
+- Useful: define the standard before adding AI; one named owner per task; a manager log so the next shift knows what changed; 31% of requested changes were stock updates such as marking an item sold out. Live sales, labour and void checks already sit inside Toast, so they are a poor first product for us.
+
 ## 2026-12-08: RoboNuggets free classroom reviewed (Skool)
 - Scope: 40 lessons listed; text of all 38 PDF guides extracted and searched for business content; the Agentic OS guide read in full, about five others in part. Videos not watched, two zip files not opened.
 - Findings: mostly Claude how-to material. No pricing, sales scripts or hospitality cases. Useful: build for yourself first, then repeat the same interview and build for a client; a small model sorts and a larger one writes; a person approves anything that is sent; test on examples with known answers.
