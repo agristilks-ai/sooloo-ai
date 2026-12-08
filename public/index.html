@@ -3,120 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>tilksweb, tools for restaurant kitchens</title>
-<link rel="canonical" href="https://tilksweb.com/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0b0b0c"><meta name="robots" content="noindex">
-<meta property="og:title" content="tilksweb, tools for restaurant kitchens"><meta property="og:description" content="A chef building simple tools that show restaurants where the food money goes."><meta property="og:url" content="https://tilksweb.com/"><meta property="og:type" content="website">
-<meta name="description" content="A chef building simple tools that show restaurants where the food money goes.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<title>tilksweb, a helping hand for restaurants</title>
+<meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://tilksweb.com/"><meta property="og:type" content="website"><meta property="og:url" content="https://tilksweb.com/"><meta property="og:title" content="tilksweb, a helping hand for restaurants"><meta property="og:description" content="An extra pair of hands for your restaurant. Simple tools for food cost, stock and invoices, made by a chef."><meta property="og:image" content="https://tilksweb.com/film/plate.jpg">
+<meta name="description" content="An extra pair of hands for your restaurant. Simple tools for food cost, stock and invoices, made by a chef.">
+<meta name="theme-color" content="#060708">
+<link rel="preload" href="/film/marcellus.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* VOICE  a chef talking to another chef
-   IDEA   the videos as a page: real kitchen pictures with marker written over them
-   PICTURE salmon under the knife, 200 g struck out, 180 g beside it
-   COLOUR and TYPE tilksweb black, off-white, orange; cream kitchen tape; Poppins, Caveat as the marker
-   LAYOUT picture, three moments where money leaves, the check, the tools, who is behind it */
-:root{color-scheme:dark;--bg:#0b0b0c;--ink:#f6f2ee;--mute:#c3bdb6;--or:#ff9f19;--mk:#ffb21a;--tape:#efe2bf;--line:#34302c}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-weight:700;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
-h2{font-size:clamp(30px,4.6vw,46px)}h3{font-size:22px;letter-spacing:-.02em;line-height:1.2}
-.in{max-width:1180px;margin:auto;padding-inline:max(5vw,20px)}.sec{padding-block:clamp(64px,9vw,120px)}
-.sub{color:var(--mute)}.m{font-family:Caveat,"Segoe Print",cursive;font-weight:700}a{color:inherit}
-:focus-visible{outline:3px solid var(--or);outline-offset:4px}
-.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:10px;background:var(--or);color:#14100a;font-weight:700;text-decoration:none}.btn:hover{background:#ffb347}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* VOICE  a chef, quietly, after service
+   IDEA   a short kitchen film; each shot is one job taken off your hands
+   PICTURE real cooks at work, coming out of the dark
+   COLOUR and TYPE the footage is the only colour; Marcellus as film titles, Figtree for reading
+   LAYOUT four shots on one screen, then the check, the tools and the man who makes them */
+@font-face{font-family:Marcellus;src:url(/film/marcellus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(/film/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:dark;--bg:#060708;--ink:#f4eee6;--soft:#c3bbb1;--line:#ffffff24;--fire:#ff8a2b;--pad:max(6vw,22px)}
+*{box-sizing:border-box;min-width:0}html{background:var(--bg);scroll-behavior:smooth;-webkit-tap-highlight-color:#0000}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}h1,h2,h3{font-family:Marcellus,"Times New Roman",serif;font-weight:400;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+p{text-wrap:pretty}a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}::selection{background:var(--fire);color:#140a02}
+:focus-visible{outline:2px solid var(--ink);outline-offset:5px;border-radius:4px}
+.skip{position:absolute;left:12px;top:-80px;z-index:20;background:var(--ink);color:#111;padding:12px 18px}.skip:focus{top:12px}
+.top{position:absolute;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:24px var(--pad)}
+.logo{display:inline-flex;align-items:baseline;font-weight:700;font-size:25px;letter-spacing:-.03em;text-decoration:none}.logo svg{width:.48em;height:.62em;margin-left:.05em}
+.top nav{display:flex;gap:34px;font-size:17px}.top nav a{text-decoration:none;padding:11px 0}.top nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:28px;background:var(--ink);color:#12100d;font-weight:600;text-decoration:none;touch-action:manipulation;transition:background-color .25s}.btn:hover{background:#fff}
+.t2{font-size:clamp(38px,5.4vw,80px)}.soft b{color:var(--ink);font-weight:600}.soft{color:var(--soft);font-size:clamp(18px,1.5vw,21px);max-width:31em}
+/* the film */
+.film{position:relative;height:560vh}.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--bg)}
+.shot{position:absolute;inset:0;opacity:0;visibility:hidden}.shot:first-child{opacity:1;visibility:visible}
+.shot .v{position:absolute;inset:0 0 0 auto;width:var(--vw,66%);overflow:hidden;-webkit-mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%);mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%)}
+.shot video{width:100%;height:100%;object-fit:cover;display:block;object-position:50% var(--dy,50%);will-change:transform}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#060708 0,#060708b8 14%,#06070800 42%),linear-gradient(180deg,#06070899,#06070800 20%)}
+.shot .w{position:absolute;z-index:2;left:var(--pad);bottom:clamp(90px,15vh,170px);width:min(50vw,820px);display:grid;gap:26px;justify-items:start}
+.shot h1{font-size:clamp(42px,5.7vw,92px);line-height:1.04}
+.flip .v{inset:0 auto 0 0;-webkit-mask:linear-gradient(270deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%);mask:linear-gradient(270deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%)}.flip .w{left:auto;right:var(--pad);width:min(42vw,680px)}
+.stop{position:absolute;z-index:6;right:var(--pad);bottom:26px;width:46px;height:46px;border:1px solid #ffffff59;border-radius:50%;background:#06070873;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}.stop:hover{border-color:#fff}.stop svg{width:16px;height:16px}
+.bar{position:absolute;z-index:6;left:var(--pad);bottom:48px;width:150px;height:1px;background:#ffffff40}.bar i{display:block;height:100%;background:var(--ink);transform-origin:0 0;transform:scaleX(0)}
+.grain{position:absolute;inset:-60px;z-index:5;pointer-events:none;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.2 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes up{from{opacity:0;filter:blur(14px);transform:translateY(.35em)}}@keyframes lift{from{opacity:1}to{opacity:0}}
+.shot h1 span{display:inline-block;animation:up 1.3s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(.35s + var(--i)*70ms)}.stage::after{content:"";position:absolute;inset:0;z-index:4;background:var(--bg);pointer-events:none;animation:lift 2s ease-out forwards}
+/* after the film */
+.chk{padding:clamp(90px,12vw,190px) var(--pad);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px clamp(30px,7vw,130px);align-items:start}
+.chk .soft{margin-top:26px}.chk iframe{display:block;width:100%;height:560px;border:0;color-scheme:dark}
+.tools{position:relative;min-height:100vh;padding:clamp(90px,10vw,160px) var(--pad);overflow:hidden;display:grid;align-items:center}
+.tools .v{position:absolute;inset:0 0 0 auto;width:56%;-webkit-mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%),linear-gradient(#0000,#000 22%,#000 72%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%),linear-gradient(#0000,#000 22%,#000 72%,#0000);mask-composite:intersect}
+.tools video{width:100%;height:100%;object-fit:cover;object-position:50% 80%;filter:brightness(.72)}
+.tools ul{position:relative;list-style:none;width:min(100%,680px);margin-top:54px}.tools h2{position:relative;max-width:9.5em}.tools li{padding:30px 0;border-top:1px solid var(--line)}.tools h3{font-size:clamp(27px,2.7vw,39px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 20px}.tools h3 span{font:500 16px/1 Figtree,sans-serif;letter-spacing:0;color:var(--soft)}.tools h3 .on{color:var(--fire)}.tools li p{color:var(--soft);margin-top:10px;max-width:33em}
+.who{position:relative;min-height:100vh;display:grid;align-items:center;padding:clamp(90px,10vw,150px) var(--pad);overflow:hidden}
+.who img{position:absolute;right:-2vw;top:50%;translate:0 -50%;width:min(60vw,104vh);height:auto;-webkit-mask:radial-gradient(circle closest-side at 50% 50%,#000 52%,#000a 72%,#0003 88%,#0000 97%);mask:radial-gradient(circle closest-side at 50% 50%,#000 52%,#000a 72%,#0003 88%,#0000 97%);filter:brightness(.82) contrast(1.06) saturate(.88)}
+.who div{position:relative;width:min(47vw,620px);display:grid;gap:24px}.who .n{font-size:20px}
+footer{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;padding:34px var(--pad) 44px;font-size:17px}footer .logo{margin-right:auto}footer a:not(.logo){padding:11px 0;color:var(--soft)}
+@media(max-width:860px){
+.top nav a+a{display:none}.film{height:500vh}
+.shot .v,.flip .v{inset:0 0 24%;width:100%;-webkit-mask:linear-gradient(#000 68%,#0000);mask:linear-gradient(#000 68%,#0000)}.shot video{object-position:var(--mp,50% 50%)}
+.shot::after{background:linear-gradient(0deg,#060708 0,#060708e0 26%,#0607088c 42%,#06070800 58%),linear-gradient(180deg,#060708a6,#06070800 18%)}
+.shot .w,.flip .w{left:var(--pad);right:var(--pad);width:auto;bottom:96px;gap:20px}
+.chk{grid-template-columns:minmax(0,1fr)}.chk iframe{margin-inline:-22px;width:calc(100% + 44px)}
+.tools{display:block;padding-top:0}.tools .v{position:relative;width:auto;height:74vw;margin:0 calc(var(--pad)*-1) -30px;-webkit-mask:linear-gradient(#0000,#000 25%,#000 60%,#0000);mask:linear-gradient(#0000,#000 25%,#000 60%,#0000)}.tools ul{margin-top:34px}
+.who{display:block;padding-top:0}.who img{position:static;translate:none;display:block;width:112vw;max-width:none;margin:0 calc(-6vw - var(--pad)) -54px}.who div{width:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.stage::after{display:none}}
 </style>
 </head>
 <body>
-<style>
-.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:min(860px,100svh)}
-.top{position:absolute;z-index:2;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px max(5vw,20px)}
-.logo{display:inline-flex;align-items:baseline;font-weight:700;font-size:25px;letter-spacing:-.045em;text-decoration:none}.logo svg{width:.5em;height:.66em;margin-left:.06em}
-.top nav{display:flex;gap:28px;font-size:16px}.top nav a{text-decoration:none;padding:10px 0}.top nav a:hover{text-decoration:underline;text-underline-offset:6px}
-.say{display:flex;flex-direction:column;justify-content:center;gap:26px;padding:120px 5vw 70px max(5vw,20px)}
-.say h1{font-size:clamp(40px,5.1vw,70px);line-height:1.02;letter-spacing:-.045em}.say p{font-size:19px;max-width:33em}
-.say .btn{align-self:start}.say small{font-size:14px;color:var(--mute)}
-.pic{position:relative;overflow:hidden;background:#100c0a}.pic video,.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pic::after{content:"";position:absolute;inset:0 0 50%;background:linear-gradient(#0b0b0cb3,#0b0b0c00)}
-.pic svg{position:absolute;z-index:1;left:6%;right:6%;top:14%;width:88%;overflow:visible}
-.pic text{font:700 92px Caveat,"Segoe Print",cursive}.pic path{fill:none;stroke:var(--mk);stroke-width:7;stroke-linecap:round;stroke-dasharray:1;animation:draw .5s .7s both}.pic .two{animation:show .3s 1.15s both}
-@keyframes draw{from{stroke-dashoffset:1}}@keyframes show{from{opacity:0}}
-@media(max-width:820px){.hero{display:flex;flex-direction:column}.pic{order:-1;height:56svh;min-height:380px}.pic svg{top:27%}.say{padding:34px 20px 20px;gap:20px}.say p{font-size:18px}.top nav a:not(:first-child){display:none}}
-</style>
-<header class="hero">
-  <div class="top"><a class="logo" href="#top" aria-label="tilksweb">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff7a18" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a>
-  <nav aria-label="Main"><a href="#check">Check your kitchen</a><a href="#tools">Tools</a><a href="#who">Who's behind it</a></nav></div>
-  <div class="say" id="top">
-    <h1>Twenty grams of salmon can cost you eight thousand a year.</h1>
-    <p>I'm a chef. I build simple tools that show restaurants where the food money goes, early enough to do something about it.</p>
-    <a class="btn" href="#check">Check your kitchen</a>
-    <small>20 g too much on a plate, salmon at €20 a kilo, 60 plates a day, every day of the year.</small>
-  </div>
-  <div class="pic"><video id="v" autoplay muted loop playsinline poster="/img/salmon.jpg" aria-label="Close-up of a knife cutting a piece of salmon"><source src="/img/salmon.mp4" type="video/mp4"></video>
-    <svg viewBox="0 0 460 120" role="img" aria-label="200 grams crossed out, 180 grams written next to it"><g transform="rotate(-4 230 60)"><text x="0" y="86" fill="#fff">200 g</text><path pathLength="1" d="M-8 66C50 52 120 66 196 48"/><text class="two" x="246" y="86" fill="#ffb21a">180 g</text></g></svg></div>
-</header>
-
-<style>
-.mo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:48px}
-.mo figure{position:relative;aspect-ratio:4/5;overflow:hidden;margin-bottom:22px;background:#1a1613}.mo img{width:100%;height:100%;object-fit:cover;display:block}
-.mo figure::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0b0c99,#0b0b0c00 45%)}
-.mo figcaption{position:absolute;z-index:1;top:14px;left:20px;right:16px;font-size:42px;line-height:1;transform:rotate(-3deg);transform-origin:0 0}
-.mo h3{margin-bottom:8px}
-.note{display:flex;flex-direction:column;justify-content:center;gap:10px;height:100%;padding:70px 22px 20px;background:#f4f1ea;color:#1b1917;font-size:15px;line-height:1.35}.note div{display:flex;justify-content:space-between;border-bottom:1px solid #cfc8ba;padding:7px 0}.note .hot{background:#ffb21a;margin-inline:-8px;padding-inline:8px;font-weight:700;border:0}.note s{font-weight:400;opacity:.7;margin-right:8px}
-.paper::after{display:none}.paper figcaption{color:#1b1917}
-@media(max-width:820px){.mo{grid-template-columns:minmax(0,1fr);gap:44px}.mo figure{aspect-ratio:1/1}}
-</style>
+<a class="skip" href="#check">Skip to the kitchen check</a>
+<header class="top"><a class="logo" href="#" translate="no">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff8a2b" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a>
+<nav aria-label="Main"><a href="#check">Food cost check</a><a href="#tools">What it does</a><a href="#who">Who makes it</a></nav></header>
 <main>
-<section class="sec"><div class="in">
-  <h2 style="max-width:17em">Most of it leaves in small amounts, while everyone is doing their job.</h2>
-  <div class="mo">
-    <article><figure class="paper"><figcaption class="m">7 in the morning</figcaption><div class="note" role="img" aria-label="Example delivery note. Chicken went from 6.20 to 6.80 a kilo."><div><span>Butter 82%</span><span>7.90</span></div><div><span>Cream 35%</span><span>4.10</span></div><div><span>Onions</span><span>0.95</span></div><div class="hot"><span>Chicken breast</span><span><s>6.20</s>6.80</span></div><div><span>Eggs, tray</span><span>5.60</span></div></div></figure><h3>The price on line four</h3><p class="sub">The driver is waiting and your hands are covered in fish, so you sign. Chicken went up sixty cents a kilo.</p></article>
-    <article><figure><figcaption class="m">the new guy</figcaption><img src="/img/cooks.jpg" alt="Two cooks at the stove, the older one watching the younger one" loading="lazy"></figure><h3>The generous portion</h3><p class="sub">He wants the plate to look good and cuts it a bit bigger. Nobody has shown him the right cut on a scale.</p></article>
-    <article><figure><figcaption class="m">three weeks later</figcaption><img style="object-position:50% 12%" src="/img/plate.jpg" alt="Two cooks finishing a plate at the pass" loading="lazy"></figure><h3>The report that comes too late</h3><p class="sub">Food cost is up four points and the owner asks what happened. That food was eaten weeks ago, so everybody guesses.</p></article>
-  </div>
+<section class="film" id="film" aria-label="What tilksweb helps with"><span id="tools" style="position:absolute;top:24.5%"></span><div class="stage">
+  <div class="shot" style="--mp:45% 70%;--vw:52%;--dy:40%"><div class="v"><video src="/film/plate.mp4" poster="/film/plate.jpg" muted loop playsinline autoplay width="900" height="1500" aria-hidden="true"></video></div>
+    <div class="w"><h1 id="h">An extra pair of hands for your restaurant.</h1><p class="soft">Simple tools that take care of the counting, the checking and the numbers, so you can take care of the food and the guests.</p><a class="btn" href="#check">Try the first one free</a></div></div>
+  <div class="shot flip" style="--mp:38% 50%"><div class="v"><video src="/film/pair.mp4" poster="/film/pair.jpg" muted loop playsinline preload="metadata" width="900" height="1234" aria-hidden="true"></video></div>
+    <div class="w"><h2 class="t2">Know your food cost before the month is over.</h2><p class="soft">Answer five questions and see the gap between what you planned and what you spend. <b>Ready to use.</b></p></div></div>
+  <div class="shot" style="--mp:60% 30%;--vw:52%;--dy:14%"><div class="v"><video src="/film/chef.mp4" poster="/film/chef.jpg" muted loop playsinline preload="metadata" width="900" height="1500" aria-hidden="true"></video></div>
+    <div class="w"><h2 class="t2">Count the stock by talking.</h2><p class="soft">Stand in the fridge and say what’s on the shelf. The stock sheet fills itself in. <b>Coming next.</b></p></div></div>
+  <div class="shot" style="--mp:30% 50%"><div class="v"><video src="/film/cut.mp4" poster="/film/cut.jpg" muted loop playsinline preload="metadata" width="900" height="1500" aria-hidden="true"></video></div>
+    <div class="w"><h2 class="t2">Catch a price change the day it arrives.</h2><p class="soft">Take a photo of the invoice and see which prices moved. <b>Coming later.</b></p></div></div>
+  <div class="grain" aria-hidden="true"></div><div class="bar" aria-hidden="true"><i id="b"></i></div>
+  <button class="stop" id="stop" type="button" aria-label="Pause video"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path id="ic" d="M3 1h3.500v14H3zM9.500 1H13v14H9.500z"/></svg></button>
 </div></section>
 
-<style>
-.chk{background:#141315;border-block:1px solid var(--line)}.chk .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:start}
-.chk iframe{display:block;width:100%;height:640px;border:0;border-radius:16px;background:var(--bg)}.chk .l{display:grid;gap:18px;position:sticky;top:60px}
-@media(max-width:820px){.chk .in{grid-template-columns:minmax(0,1fr)}.chk .l{position:static}.chk iframe{margin-inline:-12px;width:calc(100% + 24px)}}
-</style>
-<section class="sec chk" id="check"><div class="in">
-  <div class="l"><h2>What is it worth in your kitchen?</h2><p class="sub">Five questions. You need last month's food sales and what you paid your suppliers.</p><p class="sub">It's free, there's no sign-up, and your numbers stay in your browser.</p></div>
-  <iframe id="f" src="/check.html" title="Kitchen money check, five questions"></iframe>
-</div></section>
+<section class="chk" id="check" aria-labelledby="hc"><div><h2 class="t2" id="hc">Start with your food cost.</h2><p class="soft">Five questions. You need last month’s food sales and what you paid your suppliers. It’s free, and your numbers stay in your browser.</p></div>
+<iframe id="f" src="/check.html" title="Kitchen money check, five questions"></iframe></section>
 
-<style>
-.tl{display:grid;margin-top:44px}.tl article{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1.15fr);gap:12px 36px;align-items:center;padding:30px 0;border-top:1px solid var(--line)}
-.tape{justify-self:start;background:var(--tape);color:#1a1715;font-size:25px;line-height:1.2;padding:5px 20px 7px;transform:rotate(-2deg);clip-path:polygon(0 0,100% 0,calc(100% - 5px) 18%,100% 36%,calc(100% - 4px) 55%,100% 74%,calc(100% - 4px) 88%,100% 100%,0 100%,5px 82%,0 64%,4px 46%,0 28%,5px 12%)}
-@media(max-width:820px){.tl article{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec" id="tools"><div class="in">
-  <h2>The tools</h2>
-  <div class="tl">
-    <article><span class="tape m">ready</span><h3>Kitchen money check</h3><p class="sub">Shows the gap between the food cost you planned and the one you have. <a href="#check">Try it here.</a></p></article>
-    <article><span class="tape m">next</span><h3>Count by talking</h3><p class="sub">You stand in the fridge and say what's on the shelf. The stock sheet fills itself in, and you check it before it's saved.</p></article>
-    <article><span class="tape m">after that</span><h3>Invoice check</h3><p class="sub">Take a photo of the invoice. Every line is compared with the price you agreed, and you see the ones that moved.</p></article>
-  </div>
-</div></section>
+<section class="tools" aria-labelledby="ht"><div class="v"><video src="/film/hands.mp4" poster="/film/hands.jpg" muted loop playsinline preload="none" width="900" height="1126" aria-hidden="true"></video></div>
+<div><h2 class="t2" id="ht">Made for a busy kitchen.</h2><ul>
+<li><h3>On the phone you already have</h3><p>No new machines and nothing to install on the wall.</p></li>
+<li><h3>Quicker than the clipboard</h3><p>If a tool gives the kitchen extra work, nobody uses it for long.</p></li>
+<li><h3>You have the last word</h3><p>You check the numbers before anything is saved.</p></li></ul></div></section>
 
-<style>
-.who{background:var(--or);color:#17110a}.who .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px clamp(32px,6vw,90px)}.who .in{align-items:center}.face{display:block;width:min(100%,360px);height:auto;border-radius:50%;margin-top:32px}.who p+p{margin-top:16px}.who .sig{font-size:54px;line-height:1;margin-top:26px;transform:rotate(-3deg);transform-origin:0 0}
-footer{padding:36px 0 48px}footer .in{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;font-size:15px}footer .logo{margin-right:auto}footer a:not(.logo){padding:10px 0}
-@media(max-width:820px){.who .in{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec who" id="who"><div class="in">
-  <div><h2>I still work in a kitchen.</h2><img class="face" src="/img/rusty.jpg" width="640" height="640" alt="Rusty, a chef with a red beard and a black T-shirt" loading="lazy"></div>
-  <div style="font-size:19px"><p>I'm a chef, and that's where these tools come from. I know the purchasing, the counting and what it takes to cook for a lot of people at once.</p><p>A tool that gives the kitchen extra work won't be used for long. So anything I build has to be quicker than the clipboard, and it has to work with a phone you already have.</p><div class="sig m">Rusty, chef</div></div>
-</div></section>
+<section class="who" id="who" aria-labelledby="hw"><img src="/film/rusty.jpg" width="800" height="800" alt="Rusty, a chef with a red beard and a black T-shirt" loading="lazy">
+<div><h2 class="t2" id="hw">I still work in a kitchen.</h2><p class="soft">I’m a chef. I know the purchasing, the counting and what it takes to cook for a lot of people at once.</p><p class="soft">tilksweb is the help I would want in my own kitchen, so that’s what I build.</p><p class="n">Rusty, chef</p></div></section>
 </main>
-<footer><div class="in"><a class="logo" href="#top">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff7a18" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a><a href="/privacy.html">Privacy</a><a href="/editorial.html">Editorial policy</a></div></footer>
+<footer><a class="logo" href="#" translate="no">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff8a2b" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a><a href="/privacy.html">Privacy</a><a href="/editorial.html">Editorial policy</a></footer>
 <script>
 {
-const v=document.getElementById('v'),f=document.getElementById('f');
-if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}else{const p=v.play();if(p)p.catch(()=>{})}
-addEventListener('message',e=>{if(e.source!==f.contentWindow||!e.data)return;const h=+e.data.checkHeight;if(h>200&&h<6000)f.style.height=h+'px';if(e.data.checkTop&&f.getBoundingClientRect().top<0)f.scrollIntoView({block:'start'})});
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const h=$('h');h.setAttribute('aria-label',h.textContent);h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span aria-hidden="true" style="--i:${i}">${w}</span>`).join(' ');
+const film=$('film'),S=[...film.querySelectorAll('.shot')],V=S.map(s=>s.querySelector('video')),W=S.map(s=>s.querySelector('.w')),N=S.length,last=document.querySelector('.tools video');
+let off=still,tools=false;const run=(v,on)=>{if(on&&!off){if(v.paused)v.play().catch(()=>{})}else if(!v.paused)v.pause()};
+const c01=x=>Math.min(1,Math.max(0,x)),sm=x=>x*x*(3-2*x);
+// each shot holds, then dissolves into the next; words leave before the picture does
+function draw(){const r=film.getBoundingClientRect(),vh=innerHeight,p=c01(-r.top/(r.height-vh))*N,seen=r.bottom>0;
+ S.forEach((s,i)=>{const a=i?sm(c01((p-i+.22)/.34)):1,gone=i<N-1?c01((p-i-1-.12)):0,o=gone>0?0:a;
+  s.style.opacity=o;s.style.visibility=o>0?'visible':'hidden';
+  const ti=i?sm(c01((p-i-.02)/.18)):1,to=i<N-1?sm(c01((p-i-.68)/.14)):0,t=ti*(1-to);W[i].style.opacity=t;W[i].style.visibility=t>.02?'visible':'hidden';
+  if(!still){W[i].style.transform=`translateY(${(1-ti)*34-to*34}px)`;V[i].style.transform=`scale(${1.02+c01((p-i+.22)/1.4)*.12})`}
+  run(V[i],seen&&o>0&&!(i<N-1&&p-i-1>.12))});
+ $('b').style.transform=`scaleX(${p/N})`;run(last,tools)}
+let q=0;const ask=()=>{if(!q)q=requestAnimationFrame(()=>{q=0;draw()})};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
+new IntersectionObserver(e=>{tools=e[0].isIntersecting;ask()}).observe(last);
+const icon=()=>{$('stop').setAttribute('aria-label',off?'Play video':'Pause video');$('ic').setAttribute('d',off?'M3 1l11 7-11 7z':'M3 1h3.500v14H3zM9.500 1H13v14H9.500z')};$('stop').onclick=()=>{off=!off;icon();draw()};icon();if(off)V[0].pause();draw();
+const f=$('f');addEventListener('message',e=>{if(e.source!==f.contentWindow||!e.data)return;const h=+e.data.checkHeight;if(h>200&&h<6000)f.style.height=h+'px';if(e.data.checkTop&&f.getBoundingClientRect().top<0)f.scrollIntoView({block:'start'})});
 }
 </script>
 </body>

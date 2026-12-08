@@ -5,17 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kitchen money check</title>
 <meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Marcellus;src:url(/film/marcellus.woff2) format("woff2");font-display:swap}@font-face{font-family:Figtree;src:url(/film/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}@font-face{font-family:Caveat;src:url(/film/caveat.woff2) format("woff2");font-weight:700;font-display:swap}
 /* VOICE  a chef talking to another chef, plain and exact
    IDEA   kitchen tape: every answer is written on a strip and stuck on the fridge door
    PICTURE two strips of tape, planned and bought, with the overhang in orange
-   COLOUR and TYPE tilksweb black, off-white and orange, cream tape; Poppins, Caveat for the marker
+   COLOUR and TYPE tilksweb black, off-white and orange, cream tape; Marcellus, Figtree, Caveat for the marker
    LAYOUT one calm column, question first, strips under it; the result is the largest thing */
-:root{color-scheme:dark;--bg:#0b0b0c;--panel:#161618;--line:#3a3632;--ink:#f6f2ee;--mute:#bcb7b1;--or:#ff9f19;--tape:#efe2bf;--mark:#1a1715}
+:root{color-scheme:dark;--bg:#060708;--panel:#101213;--line:#4a4641;--ink:#f4eee6;--mute:#c3bbb1;--or:#ff8a2b;--tape:#e9dcc0;--mark:#1a1715}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
 .wrap{max-width:680px;margin:auto;padding:0 20px 64px}
 h1,h2,p{margin:0}h1,h2{font-weight:700;line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
 h1{font-size:clamp(30px,7.4vw,44px)}h2{font-size:24px}
@@ -27,6 +26,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 .btn:hover{background:#ffb347}.txt{min-height:44px;padding:0 4px;border:0;background:none;color:var(--mute);text-decoration:underline;text-underline-offset:4px}.txt:hover{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .emb .logo,.emb #intro{display:none}.emb header{justify-content:flex-end;padding-bottom:14px}.emb .wrap{padding-bottom:36px}.emb body{background:none}
+h1,h2{font-family:Marcellus,"Times New Roman",serif!important;font-weight:400!important;letter-spacing:-.01em}.btn{background:var(--ink)!important;color:#12100d!important;border-radius:28px!important}.btn:hover{background:#fff!important}
 </style>
 </head>
 <body>
@@ -98,7 +98,7 @@ details{border-top:1px solid var(--line);padding-top:8px}summary{min-height:44px
     <h2 id="ph"></h2>
     <div class="prod"><strong id="pv"></strong><span class="sub">a year</span></div>
     <label for="g" id="gl"></label>
-    <input type="range" id="g" min="5" max="60" step="5">
+    <input type="range" id="g" name="g" min="5" max="60" step="5">
     <p class="sub" id="pt"></p>
   </div>
   <div class="block">
@@ -134,7 +134,7 @@ const money=(x,d)=>{const t=d?x.toLocaleString('en-GB',{minimumFractionDigits:2,
 const about=x=>x>=10000?Math.round(x/100)*100:x>=1000?Math.round(x/50)*50:Math.round(x/10)*10;
 const COUNT=[['week','Every week',7],['two','Every two weeks',14],['month','Once a month',30],['rare','Every few months',90],['no',"We don't really count",0]];
 const pc=x=>(Math.round(x*10)/10).toString()+'%';
-const inp=(id,v,pre,suf,mode='decimal')=>`<div class="in">${pre?`<span>${pre}</span>`:''}<input id="${id}" inputmode="${mode}" autocomplete="off" value="${esc(v)}">${suf?`<span>${suf}</span>`:''}</div>`;
+const inp=(id,v,pre,suf,mode='decimal')=>`<div class="in">${pre?`<span>${pre}</span>`:''}<input id="${id}" name="${id}" inputmode="${mode}" autocomplete="off" value="${esc(v)}">${suf?`<span>${suf}</span>`:''}</div>`;
 const cash=(id,v,s)=>A.cur=='kr'?inp(id,v,'','kr '+s):inp(id,v,A.cur,s);
 const Q=[
  {t:'How much food do you sell in a normal week?',h:'Food only, before tax. Leave the drinks out.',b:()=>`<div class="field"><label for="sales">Food sales</label>${cash('sales',A.sales,'a week')}</div>`,
@@ -154,7 +154,7 @@ function show(i,focus){if(focus&&self!==top)parent.postMessage({checkTop:1},'*')
  if(r){result();if(focus){scrollTo(0,0);$('rh').focus({preventScroll:true})}return}
  const q=Q[i];$('step').textContent=`Question ${i+1} of 5`;$('dots').innerHTML=Q.map((_,k)=>`<i class="${k<=i?'on':''}"></i>`).join('');$('title').textContent=q.t;$('help').textContent=q.h;$('body').innerHTML=q.b();$('back').hidden=!i;$('intro').hidden=!!i;$('next').textContent=i==4?'Show me the number':'Next';
  if(focus){scrollTo(0,0);const f=$('body').querySelector('input');(i!=2&&i!=4&&i!=3&&f?f:$('title')).focus({preventScroll:true})}}
-function next(){const e=Q[step].ok();save();if(e){$('err').textContent=e;return}show(step+1,true)}
+function next(){const e=Q[step].ok();save();if(e){$('err').textContent=e;const b=[...$('body').querySelectorAll('input')].find(i=>i.id!='name'&&!num(i.value,1))||$('body').querySelector('input:not(#name)');if(b)b.focus();return}show(step+1,true)}
 function calc(){const s=num(A.sales),b=num(A.buy),p=num(A.plan,1),act=b/s*100,gap=b-s*p/100;return{s,b,p,act,gap,year:gap*52}}
 function product(){const pr=num(A.price,1),pl=num(A.plates),kg=A.extra/1000,w=A.unit=='kg'?kg:kg*2.20462,one=w*pr,y=one*pl*52,g=A.unit=='kg'?A.extra+' g':(A.extra/28.3495).toFixed(1)+' oz';
  $('pv').textContent=money(about(y));$('gl').textContent=g+' too much on every plate';$('g').setAttribute('aria-valuetext',g);$('pt').textContent=`That's ${money(one,1)} a plate, ${n0(pl)} plates a week, 52 weeks. Nobody sees it on the plate. Weigh ten portions during service and you'll know your own number.`;return{y,g}}

@@ -1,5 +1,12 @@
 # TILKSWEB — shared project status
 
+## 2026-12-08 (later): cinematic home page, positioned as a restaurant helper
+- Owner approved the preview and the deployment to `main`. Positioning: "An extra pair of hands for your restaurant." The owner rejected opening with the salmon/20 g story and a coloured cutting-board design.
+- `public/index.html`: four scroll-driven kitchen shots (positioning, food cost, stock count, invoices), food cost check, principles, founder. `public/check.html` restyled to match. Video pause control and reduced-motion support added.
+- Assets in `public/film/`: Pexels 4253321, 4253352, 8908214, 8908215 (Pexels License), graded and looped; fonts Marcellus, Figtree, Caveat (OFL); portrait: owner.
+- Verified locally: phone and desktop layout, video loading, calculator result. Live deployment is checked after the push.
+- Open: contact address; stock count and invoice tools are not built (marked as coming); `noindex` still on; own kitchen footage to replace stock clips.
+
 ## 2026-12-08: home page changed to restaurant kitchens (owner direction)
 - Owner direction: restaurant tools, starting with stocktaking and food cost, found through founder-led short videos. Where this conflicts with the Master Plan's channel strategy, this newer direction applies; the Master Plan itself is not rewritten yet.
 - `public/index.html` replaced (previous version is in Git history). `public/check.html` is a new five-question food cost calculator; answers stay in the visitor's browser.
