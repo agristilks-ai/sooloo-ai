@@ -12,7 +12,7 @@ const by=(l,id)=>l.find(x=>x.id===id);
 const int=(v,max)=>{const n=Math.round(Number(v));return v!==null&&v!==''&&Number.isFinite(n)&&n>=0?Math.min(n,max):null};
 export const money=n=>HOTEL.currency+n.toLocaleString('en-GB',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2});
 export const iso=d=>`${d.getUTCFullYear()}-${String(d.getUTCMonth()+1).padStart(2,'0')}-${String(d.getUTCDate()).padStart(2,'0')}`;
-export const longDate=s=>s?new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'';
+export const longDate=(s,loc='en-GB')=>s?new Date(s+'T00:00:00Z').toLocaleDateString(loc,{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'';
 // "14 March" without a year means the next 14 March
 export function findDate({day,month,year},today){day=int(day,99);month=int(month,99);if(!day||!month||month>12)return null;
  const make=y=>{const d=new Date(Date.UTC(y,month-1,day));return d.getUTCMonth()===month-1&&d.getUTCDate()===day?iso(d):null};
