@@ -13,6 +13,7 @@
     lv: { kg: /^(kilogram\w*|kilogrāms?|kilogrām\S*|kil[ai]s?)$/, g: /^gram\S*$/, l: /^litr\S*$/, ml: /^mililitr\S*$/, dl: /^decilitr\S*$/, pc: /^(gabal\S*|gabaliņ\S*)$/, box: /^(kast(e|es|i|ēm|u)|kārb(a|as|u|ām))$/, bag: /^(mais(s|i|us|u|a|iem)|maisiņ\S*)$/, bottle: /^pudel\S*$/, can: /^(bundž\S*|skārden\S*)$/, tray: /^paplāt\S*$/, pack: /^(pak(a|as|u|ām)|paciņ\S*|iepakojum\S*)$/, bunch: /^(saišķ\S*|bunt(e|es|i|ēm))$/, jar: /^(burk(a|as|u|ām)|burciņ\S*)$/, bucket: /^spai(nis|ni|ņi|ņus|ņa|ņu)$/ },
     no: { kg: /^kilogram$/, g: /^gram$/, l: /^liter$/, ml: /^milliliter$/, dl: /^desiliter$/, pc: /^(stykk|stykker|stykke)$/, box: /^(kasser?|esker?|kartong(er)?)$/, bag: /^(poser?|sekk(er)?)$/, bottle: /^flasker?$/, can: /^(boks(er)?|hermetikkboks(er)?)$/, tray: /^brett$/, pack: /^(pakker?|pakk)$/, bunch: /^bunt(er)?$/, jar: /^glass$/, bucket: /^(bøtter?|spann)$/ }
   };
+  const LOOSE = { en: { kg: /^(kilo?w?s?|killo?s?|kills?|keylos?|kila|kilowatts?|killers?)$/, l: /^(leaders?|letters?|litters?|liters|lighters?|lit|leters?)$/, g: /^(grahams?|grands?|grams)$/, box: /^(books?|boxers?|foxes|fox|bucks|boxs|bosses|blocks?|boxing)$/, bag: /^(backs?|begs?|bugs?|bikes)$/, bottle: /^(battles?|bottoms?|bottled|models?)$/, can: /^(cons|kens?|gans|10s)$/, tray: /^(trades?|trace|trees|trays)$/, pack: /^(parks?|pecks?|bags?|pax|pac)$/, bunch: /^(branch|branches|punch)$/, jar: /^(jars|charts?|chars?|yards?)$/, bucket: /^(baskets?|pockets?|budgets?)$/, pc: /^(peaces?|peas|pisces)$/ }, lv: {}, no: { kasse: /^$/, l: /^(liten|litter)$/, box: /^(kassen|kassa|kassett)$/, bag: /^(posen|påse)$/ } };
   const WEIGHT = { kg: 1, g: 1, l: 1, ml: 1, dl: 1, cl: 1 }, BASE = { kg: ['w', 1], g: ['w', .001], l: ['v', 1], dl: ['v', .1], cl: ['v', .01], ml: ['v', .001] };
 
   const M = { en: {}, lv: {}, no: {} };
@@ -30,7 +31,7 @@
 
   const HALF = { en: /^(half|halves)$/, lv: /^(puse|pusi|pus|puses)$/, no: /^(halv|halvt|halve|halvparten)$/ };
   const AND = { en: /^and$/, lv: /^(un|ar)$/, no: /^og$/ }, POINT = { en: /^(point|comma)$/, lv: /^(komats|komat)$/, no: /^(komma)$/ };
-  const ART = { en: /^(a|an)$/, lv: /^$/, no: /^(en|ei|et|ett)$/ }, SOFT = { en: { a: 1, an: 1, for: 4, to: 2, too: 2, won: 1, ate: 8 }, lv: {}, no: { en: 1, ei: 1, et: 1, ett: 1, én: 1 } };
+  const ART = { en: /^(a|an)$/, lv: /^$/, no: /^(en|ei|et|ett)$/ }, SOFT = { en: { a: 1, an: 1, for: 4, fore: 4, to: 2, too: 2, won: 1, ate: 8, tree: 3, free: 3, fife: 5, sex: 6, sics: 6, tan: 10, twelf: 12, twelfth: 12, twelves: 12, dwell: 12, fourth: 4, fifth: 5, sixth: 6, third: 3 }, lv: {}, no: { en: 1, ei: 1, et: 1, ett: 1, én: 1 } };
   const ADJ = { en: /^(full|big|small|large|whole|open|opened)$/, lv: /^(piln\S*|liel\S*|maz[aiu]\S*|vesel\S*)$/, no: /^(fulle?|store?|små|liten|hele?|hel)$/ };
   const PCT = /^(%|percent|procent\S*|prosent)$/;
   const STOP = {
@@ -46,10 +47,11 @@
       .replace(/(\d+)\s+1\/2/g, '$1.5').replace(/\b1\/2/g, '0.5').replace(/(\d)[.,](\d)/g, '$1.$2').replace(/(\d)([^\d\s.])/g, '$1 $2').replace(/%/g, ' % ');
     return s.replace(/[.,;:!?"()]+(?=\s|$)/g, ' ').replace(/(^|\s)[.,;:!?"(-]+/g, ' ').split(/\s+/).filter(Boolean);
   }
-  function unitOf(w, l) {
+  function unitOf(w, l, strict) {
     if (!w) return null;
     for (const u in ANY) if (ANY[u].test(w)) return u;
     for (const u in UNIT_RE[l]) if (UNIT_RE[l][u].test(w)) return u;
+    if (!strict) for (const u in LOOSE[l]) if (UNIT_LABEL.en[u] || WEIGHT[u]) if (LOOSE[l][u].test(w)) return u;
     return null;
   }
   const isDigit = w => /^\d+(\.\d+)?$/.test(w || '');
@@ -66,7 +68,7 @@
         else if (v >= 20 && v % 10 === 0) { let k = i + 1; if (l === 'no' && T[k] === 'og' && has(T[k + 1]) && m[T[k + 1]] < 10) k++; if (has(T[k]) && m[T[k]] > 0 && m[T[k]] < 10) { v += m[T[k]]; n = k - i + 1 } }
       }
     }
-    else if (SOFT[l][w] !== undefined) { let k = i + 1; if (ADJ[l].test(T[k] || '')) k++; if (ART[l].test(w) && HALF[l].test(T[k] || '')) return { v: .5, n: 2 }; if (unitOf(T[k], l) || (has(T[k]) && m[T[k]] === 100)) { v = SOFT[l][w]; n = 1; if (m[T[k]] === 100) { v = 100; n = 2 } else if (m[T[k]] === 12) { v = 12; n = 2 } } else return null }
+    else if (SOFT[l][w] !== undefined) { let k = i + 1; if (ADJ[l].test(T[k] || '')) k++; if (ART[l].test(w) && HALF[l].test(T[k] || '')) return { v: .5, n: 2 }; if (unitOf(T[k], l, ART[l].test(w)) || (has(T[k]) && m[T[k]] === 100)) { v = SOFT[l][w]; n = 1; if (m[T[k]] === 100) { v = 100; n = 2 } else if (m[T[k]] === 12) { v = 12; n = 2 } } else return null }
     else return null;
     if (POINT[l].test(T[i + n] || '')) { let k = i + n + 1, d = ''; while (T[k] !== undefined && (isDigit(T[k]) || (has(T[k]) && m[T[k]] < 10)) && d.length < 2) { d += isDigit(T[k]) ? T[k] : m[T[k]]; k++ } if (d) { v = parseFloat(v + '.' + d); n = k - i } }
     else if (AND[l].test(T[i + n] || '')) { let k = i + n + 1; if (ART[l].test(T[k] || '')) k++; if (HALF[l].test(T[k] || '')) { v += .5; n = k - i + 1 } }
@@ -201,8 +203,36 @@ ice cream;saldējums/saldējuma/saldējumu;is/iskrem`.split('\n').map(r => { con
   FOOD.forEach((f, i) => { for (const l in IDX) f[l].forEach(a => { if (IDX[l][a] === undefined) IDX[l][a] = i }) });
   const food = (name, l) => { const i = IDX[l] && IDX[l][(name || '').toLowerCase()]; return i === undefined ? null : i };
   const foodName = (i, l) => FOOD[i][l][0];
+  // Products a browser often writes when someone speaks English with an accent.
+  const MIS = { en: { salmon: 'some on/someone/sermon/simon/salman/salmond/seaman/solomon/summon/saloon', butter: 'better/batter/but a/butler/bata/water butter', cream: 'green/crime/grim/creme/scream/dream/krim/crim', flour: 'flower/flowers/floor', eggs: 'x/ex/acts/legs/axe/eks/aches', pork: 'fork/park/bork', leeks: 'leaks/legs of leek', peas: 'peace/piece/pies', beans: 'beings/bins/beams', thyme: 'time/taim', dill: 'deal/till/dil', cod: 'cold/caught/god/cot/code', beef: 'beaf/biff/beeth/brief', ham: 'him/hum/hem', milk: 'mil/malik/milky/mill', cheese: 'she is/jeez/cheers/chess/tease', chicken: 'kitchen/checking/chichen/checkin', rice: 'rise/rights/price/raise', onions: 'unions/onion s/opinions', carrots: 'characters/carats/parrots', potatoes: 'potato s/but a toes', bread: 'bred/breath/red', lemons: 'lemon s/le mans/limits', oil: 'oy/all/or ill', sugar: 'shooter/shuga/suger', salt: 'sold/sort/salts', shrimp: 'shrink/trim/shrimpy', mushrooms: 'mash rooms/mushroom s/marshrooms', lettuce: 'let us/letters', lamb: 'lamp/lam', duck: 'dock/dark', tuna: 'tunnel/tuner/toona', parsley: 'partially/parcel', garlic: 'gothic/garlick' }, lv: {}, no: {} };
+  const MISI = { en: {}, lv: {}, no: {} };
+  for (const l in MIS) for (const n in MIS[l]) MIS[l][n].split('/').forEach(a => { const i = IDX[l][n]; if (i !== undefined && IDX[l][a] === undefined) MISI[l][a] = i });
+  const snd = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/g, 'o').replace(/æ/g, 'e').replace(/ph/g, 'f').replace(/th/g, 't').replace(/sch|sh|ch/g, 's').replace(/[cq]/g, 'k').replace(/z/g, 's').replace(/w/g, 'v').replace(/y/g, 'i').replace(/[h\s-]/g, '').replace(/(.)\1+/g, '$1');
+  const bone = s => s[0] + s.slice(1).replace(/[aeiou]/g, '');
+  function dist(a, b) { let p = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c } return p[b.length] }
+  const SOUND = {}; for (const l in IDX) SOUND[l] = Object.keys(IDX[l]).map(a => { const s = snd(a); return [s, bone(s), IDX[l][a]] });
+  // nearest product by sound; the screen always asks before trusting it
+  function near(name, l) {
+    const a = snd(name || ''); if (a.length < 3) return null; const ab = bone(a); let best = null, bd = 9;
+    for (const [s, b, i] of SOUND[l]) { if (Math.abs(s.length - a.length) > 3) continue; const d = dist(a, s) + .5 * dist(ab, b), lim = Math.min(a.length, s.length) < 5 ? 1 : Math.min(a.length, s.length) < 8 ? 2 : 3; if (d <= lim && d < bd) { bd = d; best = i } }
+    return best;
+  }
+  // which product is it: known, learned from an earlier correction, a usual mishearing, or a guess by sound
+  function which(name, l, learned) {
+    const k = key(name); if (!k) return {}; const t = learned && learned[k];
+    if (t) return typeof t.food === 'number' ? { food: t.food, sure: true } : { name: t.name, sure: true };
+    const f = food(k, l); if (f !== null) return { food: f, sure: true };
+    if (MISI[l][k] !== undefined) return { food: MISI[l][k], sure: true, swapped: true };
+    const n = near(k, l); return n === null ? { name } : { food: n, sure: false };
+  }
+  // browsers offer several versions of one sentence: take the one that makes sense as a stock count
+  function choose(list, l, learned) {
+    let best = list[0], bs = -1e9;
+    list.forEach((t, i) => { const p = parse(t, l); let v = -i * .3; if (p.undo || p.fix) v += 4; for (const r of p.rows) { const w = which(r.name, l, learned); v += (w.sure && !w.swapped ? 3 : w.food !== undefined ? 1.5 : 0) + (r.qty !== null && r.unit ? 2 : r.qty !== null ? .5 : -2) + (r.name ? 0 : -1.5) } v /= Math.max(1, Math.sqrt(p.rows.length)); if (v > bs) { bs = v; best = t } });
+    return best;
+  }
   const key = s => (s || '').toLowerCase().trim();
   const unitLabel = (u, l) => u ? (UNIT_LABEL[l][u] || (u === 'l' ? 'L' : u)) : '';
-  const api = { parse, food, foodName, key, UNITS, unitLabel };
+  const api = { parse, food, foodName, which, choose, key, UNITS, unitLabel };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Count = api;
 })(typeof self !== 'undefined' ? self : this);

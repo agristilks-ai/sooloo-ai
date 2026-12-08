@@ -1,4 +1,4 @@
-const { parse, food, foodName } = require('../public/count/parse.js');
+const { parse, food, foodName, which, choose } = require('../public/count/parse.js');
 const test = require('node:test'), assert = require('node:assert');
 const f = (t, l) => parse(t, l).rows.map(r => `${r.name}|${r.qty}|${r.unit}${r.pack ? '|' + r.pack : ''}`).join(' ; ');
 const C = [
@@ -25,3 +25,9 @@ for (const [l, t, e] of C) test(`${l}: ${t}`, () => assert.equal(f(t, l), e));
 test('undo', () => { assert.ok(parse('undo', 'en').undo); assert.ok(parse('Dzēs to', 'lv').undo); assert.ok(parse('angre', 'no').undo) });
 test('fix', () => { assert.equal(parse('no, five kilos', 'en').fix.qty, 5); assert.equal(parse('nē pieci', 'lv').fix.qty, 5); assert.equal(parse('nei fem kilo', 'no').fix.qty, 5) });
 test('one list language', () => { assert.equal(foodName(food('laša', 'lv'), 'en'), 'salmon'); assert.equal(foodName(food('fløte', 'no'), 'lv'), 'krējums'); assert.equal(food('smoked salmon', 'en'), null) });
+
+const w = (n, l, m) => { const r = which(n, l || 'en', m); return (r.food !== undefined ? foodName(r.food, 'en') : r.name) + (r.sure ? '' : '?') };
+test('accent: units and numbers', () => { assert.equal(f('salmon for kills', 'en'), 'salmon|4|kg'); assert.equal(f('cream twelve leaders', 'en'), 'cream|12|l'); assert.equal(f('better tree books', 'en'), 'better|3|box'); assert.equal(f('green 12 letters better 3 boxers', 'en'), 'green|12|l ; better|3|box') });
+test('accent: products', () => { assert.equal(w('some on'), 'salmon'); assert.equal(w('green'), 'cream'); assert.equal(w('better'), 'butter'); assert.equal(w('tomatos'), 'tomatoes?'); assert.equal(w('brokoli'), 'broccoli?'); assert.equal(w('smoked salmon'), 'smoked salmon?'); assert.equal(w('foie gras'), 'foie gras?'); assert.equal(w('veal'), 'veal?'); assert.equal(w('burkani', 'lv'), 'carrots?') });
+test('learned correction wins', () => { assert.equal(w('samurai', 'en', { samurai: { food: food('salmon', 'en') } }), 'salmon'); assert.equal(w('turbo', 'en', { turbo: { name: 'Turbot' } }), 'Turbot') });
+test('best version of a sentence', () => assert.equal(choose(['sermon for killers', 'salmon for kilos', 'salmon four kilos'], 'en'), 'salmon for kilos'));
