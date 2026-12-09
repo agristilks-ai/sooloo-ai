@@ -11,6 +11,10 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09: owner resources, Toast-sponsored videos and RestaurantOpsDecoded
+- Second Toast-sponsored creator video (AI agency founder) on the same Toast 2026 Restaurant AI Report: Toast is paying several creators to present one report. Same figures as the earlier Peters video; no new data.
+- @RestaurantOpsDecoded (YouTube Shorts): AI-avatar presenter labelled AI, tool listicles, 30-407 views per short. Split layout (graphics top, face bottom) adopted for a test version of video 1.
+
 ## 2026-12-09: owner resource, "3 ways restaurants use ChatGPT" (transcript only)
 - 40-minute video by a founder of a YC-backed AI company who grew up in a family restaurant group; source URL not given. Gives away three custom GPTs (poster and menu design, menu analysis from a POS sales export, 8-week marketing calendar) as free links: a lead-magnet model close to our "teach first" plan.
 - Useful: menu analysis from a sales-by-item export is a concrete, testable topic; weekly campaign with one message.
