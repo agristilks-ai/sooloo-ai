@@ -11,6 +11,11 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09: graphics style approved (dark agent map)
+- Owner shared 8 TikTok references (SkillTree, ReStructure AI, Fredyai, moanwary and others); found with Apify (about $0.15 of free credit). Common pattern: money hook, 3-4 modules, "comment X" ending. Strongest views: broad dark agent maps and real working builds.
+- Owner approved the second sample: a SkillTree-style dark map (header panel with tool pills, coloured groups with agent rows, big spaced label with dot network, camera pan, white spaced captions). Own icons, no brand logos. Template: `tools/graphics/map/` (HTML frame(t) + Playwright/FFmpeg render). Used as 3-5 second inserts between the owner on camera.
+- Motion matched from one screenshot only; the reference video was not downloaded.
+
 ## 2026-12-08 (evening): first topic under review, owner resource
 - Owner is not convinced that event enquiries should be the first video. Proposed, not confirmed: a spoken shift handover that he can test in his own shifts first. The event demo stays on the preview.
 - Owner decision after that: first publish at least 10 videos on AI in restaurants and hospitality, what works and what does not. Build our own product after them. Product work (handover page, event demo) is on hold.
