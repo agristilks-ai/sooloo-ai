@@ -15,6 +15,7 @@
 - licensing.hexonasystems.com: $97/month white-label licence to resell Hexona software and automations, sales scripts, Skool; no income data, no refund policy stated; cancelling closes client sub-accounts.
 - Playlist: 18 build walkthroughs, one per industry (solar, plumbing, hotel concierge, dentist, restaurant x2, roofing, real estate, daycare, gyms and others), 1.3k-16k views each. Both restaurant videos read in full: QR code "free appetizer" form, contact list in a CRM, SMS blasts at slow times, sold as $399-500/month. Built on a third-party CRM promoted with an affiliate trial link; the pitch relies on clients being unable to leave without losing their list.
 - For us: the guest list idea is sound, but in Europe marketing texts need clear opt-in consent; we would teach owners to keep their own list, not lock them in. Not adopted; no purchase.
+- Hotel concierge video read in full: GoHighLevel voice agent (affiliate trial link), knowledge base filled by crawling the hotel's website, actions = transfer to a manager and send an SMS voucher; claimed price $1,500-5,000/month. In his own live demo the custom FAQ answer was missed and the agent has no room availability. Topic idea: what a hotel voice agent can and cannot do.
 
 ## 2026-12-09: owner resources, Toast-sponsored videos and RestaurantOpsDecoded
 - Second Toast-sponsored creator video (AI agency founder) on the same Toast 2026 Restaurant AI Report: Toast is paying several creators to present one report. Same figures as the earlier Peters video; no new data.
