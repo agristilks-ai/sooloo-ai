@@ -4,6 +4,8 @@ Updated: 2026-11-30. Approved strategic direction; not a claim of implemented fu
 ## Business model
 Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
 
+Owner decision 2026-12-09: the founder-led TilksWeb series (AI for hospitality, first 10 videos trust-building only) launches on LinkedIn first: 4:5 video with burned-in captions, plus single-image and carousel posts. YouTube and TikTok may get the same videos as secondary channels. The four faceless YouTube channels above are unchanged.
+
 ## Canonical YouTube channel registry — owner-approved 2026-11-30
 This registry is authoritative for channel display names, niche mapping and launch priority. The owner-provided YouTube channel-switcher screenshot confirms all seven display names are present. Four faceless brands plus one founder brand are the planned production portfolio; two additional channels are retained outside that portfolio.
 
