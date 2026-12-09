@@ -11,6 +11,11 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09: owner resource, "AI tools for restaurants 2026" (Wilson, transcript only)
+- Lists voice agents, workforce software, menu pricing, inventory and loyalty platforms (says not sponsored), three ChatGPT prompts, and a section on showing up in ChatGPT answers (complete Google and Bing profiles, menu as text not PDF, FAQ on the website, detailed reviews, local blog mentions).
+- New topic for us: "Does your restaurant show up when someone asks ChatGPT?" Testable by asking AI about real local restaurants.
+- Unchecked claims not to repeat: "ChatGPT searches Bing", "+18% revenue", "Reddit cited in most answers", "FAQ boosts visibility 4x".
+
 ## 2026-12-09: owner resources, Hamza Automates (Hexona) licence and "Industry Automations" playlist
 - licensing.hexonasystems.com: $97/month white-label licence to resell Hexona software and automations, sales scripts, Skool; no income data, no refund policy stated; cancelling closes client sub-accounts.
 - Playlist: 18 build walkthroughs, one per industry (solar, plumbing, hotel concierge, dentist, restaurant x2, roofing, real estate, daycare, gyms and others), 1.3k-16k views each. Both restaurant videos read in full: QR code "free appetizer" form, contact list in a CRM, SMS blasts at slow times, sold as $399-500/month. Built on a third-party CRM promoted with an affiliate trial link; the pitch relies on clients being unable to leave without losing their list.
