@@ -11,6 +11,11 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09: owner resource, "3 ways restaurants use ChatGPT" (transcript only)
+- 40-minute video by a founder of a YC-backed AI company who grew up in a family restaurant group; source URL not given. Gives away three custom GPTs (poster and menu design, menu analysis from a POS sales export, 8-week marketing calendar) as free links: a lead-magnet model close to our "teach first" plan.
+- Useful: menu analysis from a sales-by-item export is a concrete, testable topic; weekly campaign with one message.
+- Claims to check, not repeat: "better than 99% of agencies", "McKinsey-level"; price sensitivity read from two price points; AI-made posters need text and price checks.
+
 ## 2026-12-09: owner resource, restaurant AI tools video (transcript only)
 - 18-minute talk by an owner of 12 restaurants who sells a coaching system; source URL not given. Topics: AI for job ads and training documents, tool comparison, review replies, AI videos, phone answering, POS data analysis.
 - Useful for our series: start with your own training documents; voice AI suits fast-casual, not private-event or fine-dining calls; give AI context, not one-line prompts.
