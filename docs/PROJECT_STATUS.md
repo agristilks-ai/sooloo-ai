@@ -11,6 +11,11 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09 (afternoon): video 1 draft v2 accepted as better
+- First full-screen map cut rejected ("suds"). v2 follows the approved test 3 look in 4:5: kitchen b-roll on key words (Pexels 4253352, 4253321), Caveat handwriting, floating map cards over the owner (never full screen), pill captions, big word behind the head at the end. Owner: "shis jau ir labak".
+- Template: `tools/video/linkedin-4x5/` (build.py cuts takes, t.html draws frames, r.py renders). Footage and audio stay outside the repo.
+- Open: re-record hook and allergy line with Linear lens, light from the front and the new microphone. Owner practising speaking daily.
+
 ## 2026-12-09: graphics style approved (dark agent map)
 - Owner shared 8 TikTok references (SkillTree, ReStructure AI, Fredyai, moanwary and others); found with Apify (about $0.15 of free credit). Common pattern: money hook, 3-4 modules, "comment X" ending. Strongest views: broad dark agent maps and real working builds.
 - Owner approved the second sample: a SkillTree-style dark map (header panel with tool pills, coloured groups with agent rows, big spaced label with dot network, camera pan, white spaced captions). Own icons, no brand logos. Template: `tools/graphics/map/` (HTML frame(t) + Playwright/FFmpeg render). Used as 3-5 second inserts between the owner on camera.
