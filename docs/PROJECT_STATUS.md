@@ -211,3 +211,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 ## 2026-12-09 — Resource: "Restro Grow" promo video transcript (owner shared)
 - All-in-one restaurant growth platform (India-style market cues: WhatsApp CRM, zero-commission direct ordering). Front-of-house/marketing: own ordering site, QR menu, loyalty tiers, automated WhatsApp messages (welcome, feedback, birthday, win-back), social post templates with AI captions, AI Google review replies, POS + sales-driven inventory, reports, reservations. Sold via "book a demo".
 - Relevance: competitor category, not a FODRYX competitor (FODRYX = back-of-house costs: invoices, price alerts, stock, recipes). Supports the "AI marketing" video direction (review replies, win-back messages are topic candidates). No pivot; no action without owner decision.
+
+## 2026-12-09 — Fresh content ideas (owner asked for non-hospitality ideas)
+- "AI Town" pilot: 5 AI characters with private goals, one simulated day, story told as a 60 s vertical episode (isometric village, dialogue bubbles, captions, generated music, no voice). Delivered to owner as a pilot file; working files outside repo (/home/claude/aicity). Not approved as a channel; no new niche without owner approval. Local TTS download was blocked, so no narration yet.
+- Owner shared Ethan Chlebowski Shorts as a possible direction: recipes that mix tasty food with less meat. Not reviewed in detail; awaiting owner decision.
