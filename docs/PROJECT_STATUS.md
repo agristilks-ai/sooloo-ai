@@ -11,6 +11,11 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09: owner role model, Dineline (@DinelineInc)
+- Owner: "this is who I want to be like". Restaurant done-for-you marketing agency; 40.1K subscribers, 611 Shorts listed, median about 440 views. Biggest hits are stories about unusual places and brand campaigns (Tokyo robot cafe 899K, cafe that won't let you leave 177K, free coffee for secrets 115K, KFC Japan 70K); tips and client cases mostly get hundreds of views.
+- Format: podcast-style talking head (microphone, warm lamp, plants, bokeh), word captions in the middle, and a split panel: face on top, dark panel below with bold yellow and white words and simple 3D icons. Shorts lead to dineline.co.
+- For us: same mix (stories, cases, principles, news) with the chef and AI angle; volume matters; record at a table with the new microphone and a warm lamp behind.
+
 ## 2026-12-09: owner direction, AI marketing is part of the series
 - Topics now cover three areas: kitchen and operations, marketing and guests, and checking AI claims. Draft order of the first 10 is in the chat reply of 2026-12-09; not yet confirmed by the owner.
 
