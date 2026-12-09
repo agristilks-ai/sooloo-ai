@@ -200,3 +200,10 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - This is a documentation and owner-reported channel setup checkpoint, not an API verification, monetization check, video production or deployment. Exact handles and channel IDs remain unverified. Next channel task: prepare original brand identity for the two launch-priority channels while continuing the existing local video pilot; no additional channel creation or paid tooling is required by this update.
 
 - 2026-11-30: Owner explicitly made cinematic visual quality mandatory for all active channels and public visual assets. Added cross-channel standard to Master Plan, AGENTS.md, CLAUDE.md and final production QC in the SOP. This is a documentation update only; no new assets, software functionality, video quality result, production test or paid usage is claimed. The next local production pilot remains unchanged.
+
+## 2026-12-09 — FODRYX v1 app built (separate repo agristilks-ai/fodryx, branch `app-v1`, commit eae2f40)
+- Owner approved the new FODRYX phone design (design canvas "FODRYX app screens") and a 30-day free trial (no card, 100 AI invoice reads).
+- Built: email/password accounts + kitchen, AI invoice reading (photo or PDF, Workers AI), review screen with "kg or boxes?" questions, saved invoices, price alerts (≥3 % change, newest per product).
+- Verified locally only (wrangler dev, local D1, mocked AI): signup/login, read → review → save, alert +12 % after second invoice, CSRF header and auth checks, UI screenshots at 390 px, no page errors.
+- Not verified: real Workers AI reading quality (needs owner's Cloudflare account), deployment, production D1.
+- Blocked/next: owner must create/allow the D1 database and deploy on his Cloudflare account; then test with 3–5 real invoices. Later modules: voice stock count, recipe cost, waste log, Claude connector. No payments built yet.
