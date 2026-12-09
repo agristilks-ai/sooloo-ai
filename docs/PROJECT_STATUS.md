@@ -11,6 +11,9 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09: owner direction, AI marketing is part of the series
+- Topics now cover three areas: kitchen and operations, marketing and guests, and checking AI claims. Draft order of the first 10 is in the chat reply of 2026-12-09; not yet confirmed by the owner.
+
 ## 2026-12-09: owner resource, "AI tools for restaurants 2026" (Wilson, transcript only)
 - Lists voice agents, workforce software, menu pricing, inventory and loyalty platforms (says not sponsored), three ChatGPT prompts, and a section on showing up in ChatGPT answers (complete Google and Bing profiles, menu as text not PDF, FAQ on the website, detailed reviews, local blog mentions).
 - New topic for us: "Does your restaurant show up when someone asks ChatGPT?" Testable by asking AI about real local restaurants.
