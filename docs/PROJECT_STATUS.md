@@ -207,3 +207,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Verified locally only (wrangler dev, local D1, mocked AI): signup/login, read → review → save, alert +12 % after second invoice, CSRF header and auth checks, UI screenshots at 390 px, no page errors.
 - Not verified: real Workers AI reading quality (needs owner's Cloudflare account), deployment, production D1.
 - Blocked/next: owner must create/allow the D1 database and deploy on his Cloudflare account; then test with 3–5 real invoices. Later modules: voice stock count, recipe cost, waste log, Claude connector. No payments built yet.
+
+## 2026-12-09 — Resource: "Restro Grow" promo video transcript (owner shared)
+- All-in-one restaurant growth platform (India-style market cues: WhatsApp CRM, zero-commission direct ordering). Front-of-house/marketing: own ordering site, QR menu, loyalty tiers, automated WhatsApp messages (welcome, feedback, birthday, win-back), social post templates with AI captions, AI Google review replies, POS + sales-driven inventory, reports, reservations. Sold via "book a demo".
+- Relevance: competitor category, not a FODRYX competitor (FODRYX = back-of-house costs: invoices, price alerts, stock, recipes). Supports the "AI marketing" video direction (review replies, win-back messages are topic candidates). No pivot; no action without owner decision.
