@@ -11,6 +11,11 @@
 ## 2026-12-08: planned Skool community (owner direction)
 - Owner wants to build a tilksweb Skool community for hospitality professionals. Planned, not started. Name, price, language and start date are not decided.
 
+## 2026-12-09: owner resource, restaurant AI tools video (transcript only)
+- 18-minute talk by an owner of 12 restaurants who sells a coaching system; source URL not given. Topics: AI for job ads and training documents, tool comparison, review replies, AI videos, phone answering, POS data analysis.
+- Useful for our series: start with your own training documents; voice AI suits fast-casual, not private-event or fine-dining calls; give AI context, not one-line prompts.
+- Claims to check before repeating: data-privacy statements about specific AI vendors; a review-reply prompt that asks guests for card digits (poor practice). Not to be copied; topic ideas only.
+
 ## 2026-12-09 (afternoon): video 1 draft v2 accepted as better
 - First full-screen map cut rejected ("suds"). v2 follows the approved test 3 look in 4:5: kitchen b-roll on key words (Pexels 4253352, 4253321), Caveat handwriting, floating map cards over the owner (never full screen), pill captions, big word behind the head at the end. Owner: "shis jau ir labak".
 - Template: `tools/video/linkedin-4x5/` (build.py cuts takes, t.html draws frames, r.py renders). Footage and audio stay outside the repo.
