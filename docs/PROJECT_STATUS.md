@@ -215,3 +215,8 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 ## 2026-12-09 — Fresh content ideas (owner asked for non-hospitality ideas)
 - "AI Town" pilot: 5 AI characters with private goals, one simulated day, story told as a 60 s vertical episode (isometric village, dialogue bubbles, captions, generated music, no voice). Delivered to owner as a pilot file; working files outside repo (/home/claude/aicity). Not approved as a channel; no new niche without owner approval. Local TTS download was blocked, so no narration yet.
 - Owner shared Ethan Chlebowski Shorts as a possible direction: recipes that mix tasty food with less meat. Not reviewed in detail; awaiting owner decision.
+
+## 2026-12-11 — Food Ledger 60 s style test (owner asked to try faceless again)
+- Owner said 3D attempts never reached his bar; test uses only graphics that he previously approved in style (count-ups, line chart, text reveals), no 3D, no voice (no TTS available), generated music.
+- Data verified: Statistics Norway table 03024, week-26 export price of fresh farmed salmon (2005 NOK 26.57, 2015 40.94, 2022 93.13, 2025 68.74); Norwegian Seafood Council release 6 Jan 2026 (2025 seafood exports NOK 181.5 bn, 2.8 Mt, US tariffs 15%+).
+- Not approved: Food Ledger is still "deferred" in the Master Plan; owner has not confirmed a priority change. Open: voice solution (local TTS blocked; paid TTS needs owner approval), stock footage (needs per-file download approval).
