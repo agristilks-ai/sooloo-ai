@@ -242,3 +242,12 @@ Status: owner approved the look of a 36 s demo ("shis ir labi"). Not published.
 - Estimated cost for a full 13 min video at 720p: about $10–15 (≈40 AI clips + redraws), rest is free code animation.
 - Limitations: test clips are 480p (soft); Seedance 1.5 is deprecated on Runpod; Wikimedia rate-limits downloads; channel slot in the registry not yet decided (Curious Matter is the closest match) — needs owner decision before any publishing.
 - Next: collect archive images for all script parts, shot list, owner approval of the exact spend, render full video.
+
+## 2026-12-12 (evening) — Krakatoa full video v1 rendered (not published)
+
+- Output: 12:44 min, 1080p master + 720p preview + CMX3600 cut list (123 shots) for DaVinci Resolve. Loudness -14.8 LUFS integrated. Files kept in the cloud workspace and sent to the owner; not in the repo.
+- Assets: 34 AI motion clips (Seedance 1.5 Pro 720p via Runpod), 35 AI drawings (Qwen Image Edit 2511 / Qwen Image t2i), ~40 archive images (see docs/productions/krakatoa-image-sources.md), code-animated globe/clocks/charts.
+- Spend: about $10.40 total on Runpod (owner-approved up to ~$11.50). Owner said the cost is high: next videos target $2-3 (8-10 AI clips, rest archive + code animation).
+- Code: tools/krakatoa/ (engine.py, edit.py, aud.py) — compositor, edit list, soundtrack.
+- Known limits: AI drawings are not historical records (labelled only archive photos as "Real photograph"); some AI scenes show a distant volcano; text cards are simple; channel slot still to be decided by owner before any upload.
+- Next: owner review of the cut; decide channel (Curious Matter fits); thumbnail; publishing only with owner approval.
