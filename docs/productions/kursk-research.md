@@ -15,3 +15,9 @@ Status: owner chose this as the first Last Instinct photoreal video. Facts below
 - Sensitivities: real named victims and officials — do not create photoreal likenesses of real people (no Kolesnikov or politician portraits); depict anonymous crew; quote notes only from published sources.
 Sources: en.wikipedia.org/wiki/Russian_submarine_Kursk_(K-141); en.wikipedia.org/wiki/Kursk_submarine_disaster; bellona.org (2000-11 Kursk accident time line); nonproliferation.org/the-kursk-accident; britannica.com/event/Kursk-submarine-disaster
 Next: 30-min outline for owner approval (see kursk-outline.md).
+
+## Real footage check (2026-12-12)
+- Wikimedia Commons video search "Kursk submarine": one relevant file, RTR/Kremlin interview about the tragedy (politician on camera; licence to verify; not needed for survival angle).
+- US federal (NARA/DVIDS via DPLA): DoD photos of Russian Northern Fleet submarines, public domain in the US; search for Oscar II class images next.
+- Paid only: Reuters/Getty news footage (incl. RTR underwater diver shots), Imperial War Museum Royal Navy LR5 rescue tapes (IWM film record 8336), Journeyman TV documentary.
+- Conclusion: little free real footage of Kursk itself; plan = public-domain submarine photos as moving shots + NOAA/NASA ocean and Arctic footage + AI reconstructions for interior and seabed.
