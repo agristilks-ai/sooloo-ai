@@ -220,3 +220,13 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Owner said 3D attempts never reached his bar; test uses only graphics that he previously approved in style (count-ups, line chart, text reveals), no 3D, no voice (no TTS available), generated music.
 - Data verified: Statistics Norway table 03024, week-26 export price of fresh farmed salmon (2005 NOK 26.57, 2015 40.94, 2022 93.13, 2025 68.74); Norwegian Seafood Council release 6 Jan 2026 (2025 seafood exports NOK 181.5 bn, 2.8 Mt, US tariffs 15%+).
 - Not approved: Food Ledger is still "deferred" in the Master Plan; owner has not confirmed a priority change. Open: voice solution (local TTS blocked; paid TTS needs owner approval), stock footage (needs per-file download approval).
+
+## 2026-12-12 — YouTube niche economics research (owner request: deep, sourced)
+Status: research only; no channel, budget or plan change approved.
+Verified findings (sources: AIR Media-Tech real YouTube Studio RPM study via overseeros.com/onetube.io; YouTube Help monetization policy; YouTube blog YPP 2027 update):
+- Measured median RPM (3,595 monetized channel-months, May 2025–May 2026): Education & Science $10.22; Transport $5.69; all-niche median ~$2.30; Food & Cooking $2.25; Gadgets & Tech $2.33.
+- Implication: registry niches Curious Matter (science) and Motor Thesis (automotive/transport) sit in the two highest measured-RPM categories; Food Ledger is near the median.
+- YouTube "inauthentic content" rule (July 15, 2025): templated, mass-produced, interchangeable videos and generic AI content are ineligible for monetization.
+- From Feb 1, 2027 new YPP applicants need 8,000 qualified watch hours in 365 days (was 4,000) or 20M Shorts views in 90 days. Each new channel must clear this separately, which argues for focusing on one faceless channel until it qualifies.
+Limitations: listicle growth percentages (e.g. "+340% AI tools") are tool-vendor marketing, not used. Per-channel competition analysis for automotive and science sub-niches not yet done.
+Next: owner decision on which single faceless channel to pilot; then sub-niche competition scan (outlier videos from small channels) for that channel.
