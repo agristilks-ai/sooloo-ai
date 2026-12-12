@@ -257,3 +257,12 @@ Status: owner approved the look of a 36 s demo ("shis ir labi"). Not published.
 - v2 uses HyperFrames library graphics (split-flap dates, route map, data charts, kicker lower thirds, part titles); thumbnails A/B/C and channel brand assets in assets/brand/curious-matter.
 - Upload done by the owner (not verified by Claude: URL, settings, schedule). Recommended: not made for kids, altered/synthetic content = yes, Test & compare thumbnails B + C.
 - Next: weekly cadence; candidate topics Mont Pelée 1902, Halifax Explosion 1917, San Francisco 1906, Tunguska 1908. Target cost $2-3 per video (8-10 AI clips). Track first 7-day stats (CTR, average view duration) before the next script.
+
+## 2026-12-12 evening — photoreal AI test on own Runpod pod + niche research
+
+- Pod: 1x L40S, Runpod official ComfyUI 0.46.0 template ($1.11/h), container disk only. Models installed via ComfyUI-Manager v2 API: Wan 2.2 I2V 14B fp8 (high/low) + lightx2v 4-step LoRAs, umt5 fp8, Wan 2.1 VAE; Qwen-Image fp8 + Lightning 8-step LoRA. Pod STOPPED after test (no volume, models must be re-downloaded next time, ~3 min).
+- Measured: Qwen-Image 1664x928 still 12-30 s; Wan 2.2 I2V 1280x720, 81 frames (5 s @16 fps) ~193-209 s => ~$0.06 per clip. Test reel: 5 Johnstown 1889 shots, quality close to Patrick History Remaker. Test cost ~$0.70.
+- Workflow code: tools/photoreal/comfy_client.py (set COMFY_URL; password from env/secret, never committed).
+- Network notes: rest.runpod.io returns 502 through the session proxy; pods were created via the console in the owner's built-in browser. *.runpod.net proxy works for ComfyUI (basic auth).
+- Niche research (YouTube search, top 40 videos >20 min uploaded in the last year, view-ranked): disasters 126M views/29 channels with 100K+; prison escapes 56M/29; wilderness survival 42M/30; heists 40M/31; shipwreck survival 27M/23; mountain tragedies 25M/25; submarine disasters 17M/34; polar expeditions 17M/20; ancient-city AI reconstructions 8M/9; piracy, vikings, megaprojects weak.
+- Proposal to owner (not yet decided): Curious Matter keeps archive+drawn disaster videos; Last Instinct (registry: Animated Survival) starts photoreal 30-min true survival stories (Shackleton, Essex, submarine rescues).
