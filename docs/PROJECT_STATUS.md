@@ -251,3 +251,9 @@ Status: owner approved the look of a 36 s demo ("shis ir labi"). Not published.
 - Code: tools/krakatoa/ (engine.py, edit.py, aud.py) — compositor, edit list, soundtrack.
 - Known limits: AI drawings are not historical records (labelled only archive photos as "Real photograph"); some AI scenes show a distant volcano; text cards are simple; channel slot still to be decided by owner before any upload.
 - Next: owner review of the cut; decide channel (Curious Matter fits); thumbnail; publishing only with owner approval.
+
+## 2026-12-12 18:43 — Krakatoa v2 uploaded to YouTube by the owner (Curious Matter)
+
+- v2 uses HyperFrames library graphics (split-flap dates, route map, data charts, kicker lower thirds, part titles); thumbnails A/B/C and channel brand assets in assets/brand/curious-matter.
+- Upload done by the owner (not verified by Claude: URL, settings, schedule). Recommended: not made for kids, altered/synthetic content = yes, Test & compare thumbnails B + C.
+- Next: weekly cadence; candidate topics Mont Pelée 1902, Halifax Explosion 1917, San Francisco 1906, Tunguska 1908. Target cost $2-3 per video (8-10 AI clips). Track first 7-day stats (CTR, average view duration) before the next script.
