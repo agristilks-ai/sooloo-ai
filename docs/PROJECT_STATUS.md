@@ -230,3 +230,15 @@ Verified findings (sources: AIR Media-Tech real YouTube Studio RPM study via ove
 - From Feb 1, 2027 new YPP applicants need 8,000 qualified watch hours in 365 days (was 4,000) or 20M Shorts views in 90 days. Each new channel must clear this separately, which argues for focusing on one faceless channel until it qualifies.
 Limitations: listicle growth percentages (e.g. "+340% AI tools") are tool-vendor marketing, not used. Per-channel competition analysis for automotive and science sub-niches not yet done.
 Next: owner decision on which single faceless channel to pilot; then sub-niche competition scan (outlier videos from small channels) for that channel.
+
+## 2026-12-12 — Krakatoa documentary format test (YouTube, education/science)
+
+Status: owner approved the look of a 36 s demo ("shis ir labi"). Not published.
+
+- Narration: full approved script "The Loudest Sound in History: Krakatoa, Minute by Minute" (~12.7 min) voiced with open-source Kokoro TTS (voice am_michael, Apache-2.0), run in the cloud workspace, $0.
+- Format chosen by owner (option C): real 1883 archive photo on a desk of torn clippings → ink-bleed transition → AI redraw of the same photo in ink-and-watercolour style → AI motion; fast cuts with Ken Burns moves on further archive photos, date stamps, hand-lettered captions, count-up numbers.
+- Archive sources (Wikimedia Commons, public domain by age): May 1883 eruption photo (KITLV 5888), Royal Society 1888 lithograph, Tropenmuseum aftermath photos (Anjer, Merak, Berouw boiler, coral block), PSM 1884 chart, Houghton twilight plate, LA Herald article (c. 1900, not labelled as 1883).
+- Paid services (owner-approved, Runpod public endpoints): Qwen Image Edit 2511 $0.02/image, Seedance 1.5 Pro I2V 480p $0.12 per 5 s. Test spend: $0.44 of owner's balance. Runpod API key is endpoint-only and stored outside the repo.
+- Estimated cost for a full 13 min video at 720p: about $10–15 (≈40 AI clips + redraws), rest is free code animation.
+- Limitations: test clips are 480p (soft); Seedance 1.5 is deprecated on Runpod; Wikimedia rate-limits downloads; channel slot in the registry not yet decided (Curious Matter is the closest match) — needs owner decision before any publishing.
+- Next: collect archive images for all script parts, shot list, owner approval of the exact spend, render full video.
