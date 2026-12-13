@@ -266,3 +266,10 @@ Status: owner approved the look of a 36 s demo ("shis ir labi"). Not published.
 - Network notes: rest.runpod.io returns 502 through the session proxy; pods were created via the console in the owner's built-in browser. *.runpod.net proxy works for ComfyUI (basic auth).
 - Niche research (YouTube search, top 40 videos >20 min uploaded in the last year, view-ranked): disasters 126M views/29 channels with 100K+; prison escapes 56M/29; wilderness survival 42M/30; heists 40M/31; shipwreck survival 27M/23; mountain tragedies 25M/25; submarine disasters 17M/34; polar expeditions 17M/20; ancient-city AI reconstructions 8M/9; piracy, vikings, megaprojects weak.
 - Proposal to owner (not yet decided): Curious Matter keeps archive+drawn disaster videos; Last Instinct (registry: Animated Survival) starts photoreal 30-min true survival stories (Shackleton, Essex, submarine rescues).
+
+## 2026-12-13 Kursk (Last Instinct) progress
+- Owner decisions: Kursk is the first video; long-form length ~25 min on all channels (Master Plan updated); real archive footage first, AI second (production guide).
+- Voice: tested Chatterbox and Maya1 on own Runpod L40S pod (migrated to gz1u55scbitph9, ~20 min, ~$0.40; Higgs Audio V2 failed: HF tokenizer format changed). Owner chose Kokoro am_michael; pronunciation fixes in tools/tts/kokoro_fix.py.
+- Script: docs/productions/kursk-script.md (parts 0-9, ~3,100 words), rendered narration 21.8 min (tools/tts/render_script.py). Sources in kursk-research.md plus Sidon (Wikipedia/Hansard), salvage (Mammoet, RFE/RL), AS-28 (Wikipedia, Dawn), families (RTE, RFE/RL).
+- Runpod: pod stopped; account showed a low-balance warning (<$5) on 2026-12-12. Visual generation (~$5-14) needs a top-up and owner approval.
+- Next: owner listens to narration draft; shot list; archive footage search (NOAA/NASA/NARA); then AI shots on pod.
