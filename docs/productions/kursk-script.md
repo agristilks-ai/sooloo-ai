@@ -7,7 +7,7 @@ At fifteen fifteen, on the twelfth of August, two thousand, a young officer took
 He was about a hundred metres below the Barents Sea, in the last compartment of a submarine that had lost its power, its light, and its way home.
 It was too dark to see the page. He wrote anyway, by feel.
 Around him, twenty-three men were still alive.
-Above them, the sea was calm. Ships were already searching.
+Above them, the sea was calm. Nobody up there knew yet where they were.
 But help would not reach this compartment for nine days.
 This is the story of those men. Of the hours they spent waiting in the dark. And of everything that happened above them while they waited.
 
