@@ -273,3 +273,4 @@ Status: owner approved the look of a 36 s demo ("shis ir labi"). Not published.
 - Script: docs/productions/kursk-script.md (parts 0-9, ~3,100 words), rendered narration 21.8 min (tools/tts/render_script.py). Sources in kursk-research.md plus Sidon (Wikipedia/Hansard), salvage (Mammoet, RFE/RL), AS-28 (Wikipedia, Dawn), families (RTE, RFE/RL).
 - Runpod: pod stopped; account showed a low-balance warning (<$5) on 2026-12-12. Visual generation (~$5-14) needs a top-up and owner approval.
 - Next: owner listens to narration draft; shot list; archive footage search (NOAA/NASA/NARA); then AI shots on pod.
+- 2026-12-13: Last Instinct graphic style frames (5) made locally at $0: flip clock over NASA MODIS Barents image (public domain), seismograph (oscilloscope block, NORSAR times), Kursk-to-Norway map (land mask from NOAA GLOBE via global-land-mask), compartment diagram, handwritten note line. Scripts in tools/lastinstinct/. Awaiting owner approval.
