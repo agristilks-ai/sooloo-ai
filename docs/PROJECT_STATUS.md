@@ -1,5 +1,11 @@
 # TILKSWEB — shared project status
 
+## 2026-12-14: tilksweb becomes a German AI automation brand (owner direction)
+- Owner direction (overrides earlier restaurant positioning and the "English channels only" line for this brand): TILKSWEB is a German-language, faceless YouTube channel (screen recording + AI voice) about AI automations with n8n, for beginners in Germany. Money: ready n8n templates first; custom builds only in writing by e-mail, no calls; Skool community starts free, paid level later; blog with affiliate links.
+- `public/index.html` replaced with a German cinematic page: animated workflow hero, scroll-driven 4-step section, video series, templates, blog (with affiliate disclosure), free community, founder section (photo, name Agris Tilks, LinkedIn), build-for-you via e-mail, Impressum and Datenschutz (in-page, `#impressum`, `#datenschutz`). Fonts self-hosted in `public/fonts/` (Fontsource, OFL); no Google Fonts, no cookies, no tracking. `noindex` removed.
+- Owner approved the preview and deployment to `main`. Old files (`film/`, `check.html`, `privacy.html`, Studio) left untouched.
+- Open: confirm `info@tilksweb.com` receives mail (Impressum and contact use it); Skool link (button says "bald offen"); first video: German voice samples, OBS setup, n8n + OpenAI accounts.
+
 ## 2026-12-08 (later): positioning changed to AI automations for restaurants
 - Owner direction: the site says tilksweb builds AI automations for restaurants. This replaces the invoice review offer below and the food cost calculator on the home page (`check.html` is no longer linked).
 - Examples on the page: invoices, spoken stock count, supplier orders, guest messages, prep lists, reviews, morning report. They describe what can be built to order, not finished products. Only a spoken stock count test exists (branch `count-tool`).

@@ -1,124 +1,360 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="utf-8">
+<meta name="description" content="Lerne KI-Automationen mit n8n Schritt für Schritt, ohne Code. Videos, Vorlagen, Blog und kostenlose Community. Oder lass die Automation für dich bauen.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>tilksweb, AI automations for restaurants</title>
-<meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://tilksweb.com/"><meta property="og:type" content="website"><meta property="og:url" content="https://tilksweb.com/"><meta property="og:title" content="tilksweb, AI automations for restaurants"><meta property="og:description" content="We build AI automations for restaurants: invoices, stock, orders, messages and reports. Made with a chef who works in a kitchen."><meta property="og:image" content="https://tilksweb.com/film/plate.jpg">
-<meta name="description" content="We build AI automations for restaurants: invoices, stock, orders, messages and reports. Made with a chef who works in a kitchen.">
-<meta name="theme-color" content="#060708">
-<link rel="preload" href="/film/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<title>tilksweb – KI-Automationen ohne Code</title>
+<link rel="icon" href="/favicon.svg">
+<meta name="claude:search" content="Deutschsprachige Website für tilksweb: KI-Automationen mit n8n lernen, ohne Code. Dunkle, kinematografische Seite mit animiertem Workflow, YouTube-Serie, Vorlagen, Blog mit Affiliate-Hinweis, kostenloser Community und Kontakt per E-Mail. Ähnlich einer Landingpage eines Tech-YouTube-Kanals.">
 <style>
-/* VOICE  a chef, quietly, after service
-   IDEA   a short kitchen film; each shot is one job taken off your hands
-   PICTURE real cooks at work, coming out of the dark
-   COLOUR and TYPE the footage is the only colour; Marcellus as film titles, Figtree for reading
-   LAYOUT four shots on one screen, then the check, the tools and the man who makes them */
-@font-face{font-family:Marcellus;src:url(/film/marcellus.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Figtree;src:url(/film/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{color-scheme:dark;--bg:#060708;--ink:#f4eee6;--soft:#c3bbb1;--line:#ffffff24;--fire:#ff8a2b;--pad:max(6vw,22px)}
-*{box-sizing:border-box;min-width:0}html{background:var(--bg);scroll-behavior:smooth;-webkit-tap-highlight-color:#0000}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul{margin:0;padding:0}h1,h2,h3{font-family:Marcellus,"Times New Roman",serif;font-weight:400;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
-p{text-wrap:pretty}a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}::selection{background:var(--fire);color:#140a02}
-:focus-visible{outline:2px solid var(--ink);outline-offset:5px;border-radius:4px}
-.skip{position:absolute;left:12px;top:-80px;z-index:20;background:var(--ink);color:#111;padding:12px 18px}.skip:focus{top:12px}
-.top{position:absolute;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:24px var(--pad)}
-.logo{display:inline-flex;align-items:baseline;font-weight:700;font-size:25px;letter-spacing:-.03em;text-decoration:none}.logo svg{width:.48em;height:.62em;margin-left:.05em}
-.top nav{display:flex;gap:34px;font-size:17px}.top nav a{text-decoration:none;padding:11px 0}.top nav a:hover{text-decoration:underline}
-.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:28px;background:var(--ink);color:#12100d;font-weight:600;text-decoration:none;touch-action:manipulation;transition:background-color .25s}.btn:hover{background:#fff}
-.t2{font-size:clamp(38px,5.4vw,80px)}.soft b{color:var(--ink);font-weight:600}.soft{color:var(--soft);font-size:clamp(18px,1.5vw,21px);max-width:31em}
-/* the film */
-.film{position:relative;height:560vh}.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--bg)}
-.shot{position:absolute;inset:0;opacity:0;visibility:hidden}.shot:first-child{opacity:1;visibility:visible}
-.shot .v{position:absolute;inset:0 0 0 auto;width:var(--vw,66%);overflow:hidden;-webkit-mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%);mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%)}
-.shot video{width:100%;height:100%;object-fit:cover;display:block;object-position:50% var(--dy,50%);will-change:transform}
-.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#060708 0,#060708b8 14%,#06070800 42%),linear-gradient(180deg,#06070899,#06070800 20%)}
-.shot .w{position:absolute;z-index:2;left:var(--pad);bottom:clamp(90px,15vh,170px);width:min(50vw,820px);display:grid;gap:26px;justify-items:start}
-.shot h1{font-size:clamp(42px,5.7vw,92px);line-height:1.04}
-.flip .v{inset:0 auto 0 0;-webkit-mask:linear-gradient(270deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%);mask:linear-gradient(270deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%)}.flip .w{left:auto;right:var(--pad);width:min(42vw,680px)}
-.stop{position:absolute;z-index:6;right:var(--pad);bottom:26px;width:46px;height:46px;border:1px solid #ffffff59;border-radius:50%;background:#06070873;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}.stop:hover{border-color:#fff}.stop svg{width:16px;height:16px}
-.bar{position:absolute;z-index:6;left:var(--pad);bottom:48px;width:150px;height:1px;background:#ffffff40}.bar i{display:block;height:100%;background:var(--ink);transform-origin:0 0;transform:scaleX(0)}
-.grain{position:absolute;inset:-60px;z-index:5;pointer-events:none;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.2 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
-@keyframes up{from{opacity:0;filter:blur(14px);transform:translateY(.35em)}}@keyframes lift{from{opacity:1}to{opacity:0}}
-.shot h1 span{display:inline-block;animation:up 1.3s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(.35s + var(--i)*70ms)}.stage::after{content:"";position:absolute;inset:0;z-index:4;background:var(--bg);pointer-events:none;animation:lift 2s ease-out forwards}
-/* after the film */
-.offer{padding:clamp(90px,12vw,190px) var(--pad);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:54px clamp(30px,7vw,130px);align-items:start}
-.offer>div{display:grid;gap:26px;justify-items:start}.offer .btn{margin-top:8px}.offer .m{font-size:19px;padding:10px 0;overflow-wrap:anywhere}
-.offer ol{list-style:none;margin:0;padding:0}.offer li{padding:28px 0;border-top:1px solid var(--line)}.offer li:last-child{border-bottom:1px solid var(--line)}.offer h3{font-size:clamp(26px,2.4vw,35px)}.offer li p{color:var(--soft);margin-top:10px;max-width:33em}
-.tools{position:relative;min-height:100vh;padding:clamp(90px,10vw,160px) var(--pad);overflow:hidden;display:grid;align-items:center}
-.tools .v{position:absolute;inset:0 0 0 auto;width:56%;-webkit-mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%),linear-gradient(#0000,#000 22%,#000 72%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#0001 12%,#0006 26%,#000c 42%,#000 60%),linear-gradient(#0000,#000 22%,#000 72%,#0000);mask-composite:intersect}
-.tools video{width:100%;height:100%;object-fit:cover;object-position:50% 80%;filter:brightness(.72)}
-.tools ul{position:relative;list-style:none;width:min(100%,680px);margin-top:54px}.tools h2{position:relative;max-width:9.5em}.tools li{padding:30px 0;border-top:1px solid var(--line)}.tools h3{font-size:clamp(27px,2.7vw,39px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 20px}.tools h3 span{font:500 16px/1 Figtree,sans-serif;letter-spacing:0;color:var(--soft)}.tools h3 .on{color:var(--fire)}.tools li p{color:var(--soft);margin-top:10px;max-width:33em}
-.who{position:relative;min-height:100vh;display:grid;align-items:center;padding:clamp(90px,10vw,150px) var(--pad);overflow:hidden}
-.who img{position:absolute;right:-2vw;top:50%;translate:0 -50%;width:min(60vw,104vh);height:auto;-webkit-mask:radial-gradient(circle closest-side at 50% 50%,#000 52%,#000a 72%,#0003 88%,#0000 97%);mask:radial-gradient(circle closest-side at 50% 50%,#000 52%,#000a 72%,#0003 88%,#0000 97%);filter:brightness(.82) contrast(1.06) saturate(.88)}
-.who div{position:relative;width:min(47vw,620px);display:grid;gap:24px}.who .n{font-size:20px}
-footer{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;padding:34px var(--pad) 44px;font-size:17px}footer .logo{margin-right:auto}footer a:not(.logo){padding:11px 0;color:var(--soft)}
-@media(max-width:860px){
-.top nav a+a{display:none}.film{height:500vh}
-.shot .v,.flip .v{inset:0 0 24%;width:100%;-webkit-mask:linear-gradient(#000 68%,#0000);mask:linear-gradient(#000 68%,#0000)}.shot video{object-position:var(--mp,50% 50%)}
-.shot::after{background:linear-gradient(0deg,#060708 0,#060708e0 26%,#0607088c 42%,#06070800 58%),linear-gradient(180deg,#060708a6,#06070800 18%)}
-.shot .w,.flip .w{left:var(--pad);right:var(--pad);width:auto;bottom:96px;gap:20px}
-.offer{grid-template-columns:minmax(0,1fr)}
-.tools{display:block;padding-top:0}.tools .v{position:relative;width:auto;height:74vw;margin:0 calc(var(--pad)*-1) -30px;-webkit-mask:linear-gradient(#0000,#000 25%,#000 60%,#0000);mask:linear-gradient(#0000,#000 25%,#000 60%,#0000)}.tools ul{margin-top:34px}
-.who{display:block;padding-top:0}.who img{position:static;translate:none;display:block;width:112vw;max-width:none;margin:0 calc(-6vw - var(--pad)) -54px}.who div{width:auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.stage::after{display:none}}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(/fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(/fonts/figtree-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Marcellus;font-weight:400;font-display:swap;src:url(/fonts/marcellus-latin-400-normal.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#060708;--bg2:#0d0f11;--ink:#f4eee6;--mut:#a49c92;--fire:#ff8a2b;--glow:#ffb36b;--line:#24262a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,"Times New Roman",serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:28px;background:var(--ink);color:#12100d;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid #3a3d42}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--fire);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#how">Skip to how it works</a>
-<header class="top"><a class="logo" href="#" translate="no">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff8a2b" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a>
-<nav aria-label="Main"><a href="#tools">What we automate</a><a href="#how">How it works</a><a href="#who">Who we are</a></nav></header>
-<main>
-<section class="film" id="film" aria-label="What we automate"><span id="tools" style="position:absolute;top:24.5%"></span><div class="stage">
-  <div class="shot" style="--mp:45% 70%;--vw:52%;--dy:40%"><div class="v"><video src="/film/plate.mp4" poster="/film/plate.jpg" muted loop playsinline autoplay width="900" height="1500" aria-hidden="true"></video></div>
-    <div class="w"><h1 id="h">AI automations for restaurants.</h1><p class="soft">We take the work your team repeats every day and build an automation that does it, so people can get back to the food and the guests.</p><a class="btn" href="#how">Automate my restaurant</a></div></div>
-  <div class="shot flip" style="--mp:38% 50%"><div class="v"><video src="/film/pair.mp4" poster="/film/pair.jpg" muted loop playsinline preload="metadata" width="900" height="1234" aria-hidden="true"></video></div>
-    <div class="w"><h2 class="t2">Invoices that check themselves.</h2><p class="soft">Take a photo. AI reads every line, fills in your sheet and messages you when a price goes up.</p></div></div>
-  <div class="shot" style="--mp:60% 30%;--vw:52%;--dy:14%"><div class="v"><video src="/film/chef.mp4" poster="/film/chef.jpg" muted loop playsinline preload="metadata" width="900" height="1500" aria-hidden="true"></video></div>
-    <div class="w"><h2 class="t2">Stock counted by talking.</h2><p class="soft">Stand in the fridge and say what’s on the shelf. AI turns your words into a finished stock sheet.</p></div></div>
-  <div class="shot" style="--mp:30% 50%"><div class="v"><video src="/film/cut.mp4" poster="/film/cut.jpg" muted loop playsinline preload="metadata" width="900" height="1500" aria-hidden="true"></video></div>
-    <div class="w"><h2 class="t2">Orders written before you ask.</h2><p class="soft">AI looks at your stock and your bookings and drafts the supplier order. You check it and press send.</p></div></div>
-  <div class="grain" aria-hidden="true"></div><div class="bar" aria-hidden="true"><i id="b"></i></div>
-  <button class="stop" id="stop" type="button" aria-label="Pause video"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path id="ic" d="M3 1h3.500v14H3zM9.500 1H13v14H9.500z"/></svg></button>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s}
+nav.solid{background:rgba(6,7,8,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Figtree;font-weight:600;font-size:22px;text-decoration:none;display:flex;align-items:flex-end;gap:1px}
+.logo svg{width:11px;height:14px;margin-bottom:5px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
+@media(max-width:820px){nav ul{display:none}}
+</style>
+<nav id="nav"><div class="wrap">
+<a class="logo" href="#top" aria-label="tilksweb">tilksweb<svg viewBox="0 0 20 26"><path fill="#ff8a2b" d="M10.6 0c.8 4.4 7.9 7.3 7.9 15.3C18.5 21.6 14.7 26 9.7 26 4.8 26 1 22.3 1 17.2c0-3.7 2-6.2 3.6-8.2.3 1.8 1 2.9 2.1 3.5C6.5 8 7.4 3.3 10.6 0z"/></svg></a>
+<ul><li><a href="#lernen">Lernen</a></li><li><a href="#vorlagen">Vorlagen</a></li><li><a href="#blog">Blog</a></li><li><a href="#community">Community</a></li><li><a href="#bauen">Für dich bauen</a></li></ul>
+<a class="btn" style="min-height:40px;padding:0 18px;font-size:15px" href="#community">Kostenlos beitreten</a>
+</div></nav>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
+#embers{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hgrid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px)}
+.hero p{color:#cfc7bc;font-size:clamp(17px,1.6vw,20px);max-width:34em;margin:24px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.screen{position:relative;border:1px solid #2a2c30;border-radius:16px;background:linear-gradient(160deg,#121417,#08090a);box-shadow:0 40px 120px rgba(255,138,43,.12),0 0 0 1px rgba(255,255,255,.02) inset;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid #1f2124}
+.bar i{width:10px;height:10px;border-radius:50%;background:#2c2f33}
+.bar span{margin-left:auto;font-size:12px;color:var(--mut)}
+.screen svg{display:block;width:100%;height:auto}
+.node rect{fill:#16181b;stroke:#34373c}
+.node.on rect{stroke:var(--fire);filter:drop-shadow(0 0 10px rgba(255,138,43,.55))}
+.node text{fill:var(--ink);font:600 13px Figtree}
+.node .s{fill:var(--mut);font:400 11px Figtree}
+.wire{fill:none;stroke:#34373c;stroke-width:2}
+.flow{fill:none;stroke:var(--fire);stroke-width:2;stroke-dasharray:6 10;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+.cursor{animation:cur 9s ease-in-out infinite}
+@keyframes cur{0%,100%{transform:translate(70px,170px)}25%{transform:translate(200px,110px)}50%{transform:translate(330px,200px)}75%{transform:translate(460px,110px)}}
+.live{position:absolute;left:16px;bottom:14px;font-size:12px;color:var(--glow);display:flex;gap:8px;align-items:center}
+.live b{width:8px;height:8px;border-radius:50%;background:var(--fire);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="top">
+<canvas id="embers" aria-hidden="true"></canvas>
+<div class="wrap hgrid">
+<div>
+<h1>KI-Automationen, die für dich arbeiten.</h1>
+<p>Lerne Schritt für Schritt, wie du mit n8n und KI wiederkehrende Arbeit abgibst. Ohne Code, ohne Fachchinesisch. Und wenn du keine Zeit hast, bauen wir die Automation für dich.</p>
+<div class="cta"><a class="btn" href="#lernen">▶ Zur Videoserie</a><a class="btn ghost" href="#community">Kostenlose Community</a></div>
+</div>
+<div class="screen" aria-label="Animierter KI-Workflow: Formular, KI-Agent, Tabelle, Gmail">
+<div class="bar"><i></i><i></i><i></i><span>workflow · kundenanfrage</span></div>
+<svg viewBox="0 0 560 300">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1d1f22"/></pattern></defs>
+<rect width="560" height="300" fill="url(#dots)"/>
+<path id="w1" class="wire" d="M140 150 C175 150,180 110,215 110"/><path class="flow" d="M140 150 C175 150,180 110,215 110"/>
+<path id="w2" class="wire" d="M345 110 C380 110,385 150,420 150"/><path class="flow" d="M345 110 C380 110,385 150,420 150"/>
+<path class="wire" d="M280 140 L280 200"/><path class="flow" d="M280 140 L280 200"/>
+<circle r="4" fill="#ffb36b"><animateMotion dur="2.4s" repeatCount="indefinite" path="M140 150 C175 150,180 110,215 110 L345 110 C380 110,385 150,420 150"/></circle>
+<g class="node" id="n1"><rect x="20" y="122" width="120" height="56" rx="10"/><text x="36" y="146">Formular</text><text class="s" x="36" y="164">neue Anfrage</text></g>
+<g class="node" id="n2"><rect x="215" y="80" width="130" height="60" rx="10"/><text x="231" y="105">KI-Agent</text><text class="s" x="231" y="123">liest &amp; sortiert</text></g>
+<g class="node" id="n3"><rect x="225" y="200" width="110" height="50" rx="10"/><text x="241" y="222">Tabelle</text><text class="s" x="241" y="238">speichert</text></g>
+<g class="node" id="n4"><rect x="420" y="122" width="120" height="56" rx="10"/><text x="436" y="146">Gmail</text><text class="s" x="436" y="164">antwortet</text></g>
+<g class="cursor"><path d="M0 0 L0 16 L4 12 L8 20 L11 18 L7 11 L13 11 Z" fill="#f4eee6" stroke="#060708"/></g>
+</svg>
+<div class="live"><b></b><span id="log">Workflow läuft …</span></div>
+</div>
+</div>
+</header>
+
+<style>
+.film{position:relative;height:300vh}
+.stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden}
+.fgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:50px;align-items:center;width:100%}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
+.steps li{padding:16px 18px;border-left:2px solid var(--line);color:var(--mut);transition:.5s}
+.steps li b{display:block;color:var(--ink);font-weight:600;font-size:18px}
+.steps li.on{border-color:var(--fire);color:#d8d0c5;background:linear-gradient(90deg,rgba(255,138,43,.08),transparent)}
+.stage{aspect-ratio:4/3;border-radius:18px;border:1px solid #23262a;background:radial-gradient(circle at 50% 120%,rgba(255,138,43,.22),transparent 60%),#0b0c0e;position:relative;overflow:hidden}
+.stage .big{position:absolute;inset:0;display:grid;place-items:center;font-family:Marcellus;font-size:clamp(70px,13vw,170px);color:rgba(255,138,43,.1);transition:.6s}
+.stage .card{position:absolute;left:50%;top:50%;width:min(78%,380px);transform:translate(-50%,-40%) scale(.94);opacity:0;transition:.7s cubic-bezier(.2,.7,.2,1);background:#141619;border:1px solid #2f3237;border-radius:14px;padding:22px}
+.stage .card.on{opacity:1;transform:translate(-50%,-50%)}
+.card small{color:var(--fire);font-weight:600}
+.card h3{font-size:26px;margin:6px 0 10px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:var(--fire);width:0}
+@media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}.steps{display:none}.stage{aspect-ratio:1}}
+</style>
+<section class="film" id="film">
+<div class="stick"><div class="wrap fgrid">
+<div>
+<h2>Dein erster Agent in vier Schritten.</h2>
+<ol class="steps" id="steps">
+<li><b>Auslöser</b>Ein Formular startet den Ablauf.</li>
+<li><b>KI-Agent</b>Er liest die Anfrage und versteht sie.</li>
+<li><b>Werkzeug</b>Er trägt alles selbst in die Tabelle ein.</li>
+<li><b>Test</b>Ein Klick, alles grün, fertig.</li>
+</ol>
+</div>
+<div class="stage" id="stage"><div class="big" id="big">1</div>
+<div class="card"><small>Schritt 1</small><h3>On form submission</h3><p>Name, E-Mail und Anfrage. Mehr braucht dein Formular nicht.</p></div>
+<div class="card"><small>Schritt 2</small><h3>„Du bist ein Assistent …“</h3><p>Eine klare Anweisung auf Deutsch ersetzt jede Zeile Code.</p></div>
+<div class="card"><small>Schritt 3</small><h3>Google Sheets · Append Row</h3><p>Der Agent füllt jede Spalte selbst aus.</p></div>
+<div class="card"><small>Schritt 4</small><h3>✓ Kategorie: Angebot</h3><p>Neue Zeile, fertiger Antwortentwurf. Dein Agent läuft.</p></div>
+<div class="prog" id="prog"></div>
+</div>
+</div></div>
+</section>
+
+<style>
+.sec{padding:clamp(80px,11vw,140px) 0}
+.lead{color:var(--mut);max-width:40em;margin:16px 0 44px}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.vid{text-decoration:none}
+.thumb{aspect-ratio:16/9;border-radius:12px;position:relative;overflow:hidden;background:#101214;border:1px solid #23262a;display:flex;align-items:flex-end;padding:16px}
+.thumb::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,138,43,.35),transparent 30%);animation:spin 7s linear infinite}
+.thumb::after{content:"";position:absolute;inset:1px;border-radius:11px;background:radial-gradient(circle at 75% 30%,rgba(255,138,43,.18),transparent 55%),#0e1012}
+@keyframes spin{to{transform:rotate(1turn)}}
+.thumb strong{position:relative;z-index:1;font-family:Marcellus;font-size:30px;line-height:1}
+.thumb em{position:absolute;z-index:1;top:12px;right:12px;font-style:normal;font-size:12px;background:#000a;border:1px solid #333;padding:3px 9px;border-radius:20px;color:var(--glow)}
+.vid h3{font-family:Figtree;font-weight:600;font-size:17px;margin:14px 0 4px;line-height:1.3}
+.vid p{margin:0;color:var(--mut);font-size:14px}
+</style>
+<section class="sec" id="lernen"><div class="wrap">
+<h2 class="reveal">Lernen auf YouTube. Jede Woche ein Schritt.</h2>
+<p class="lead reveal">Eine Serie, die aufeinander aufbaut. Du siehst jeden Klick auf dem Bildschirm und baust direkt mit.</p>
+<div class="vids" id="vids"></div>
+<p style="color:var(--mut);font-size:13px;margin-top:18px">Die Folgen erscheinen nacheinander.</p>
 </div></section>
 
-<section class="tools" aria-labelledby="ht"><div class="v"><video src="/film/hands.mp4" poster="/film/hands.jpg" muted loop playsinline preload="none" width="900" height="1126" aria-hidden="true"></video></div>
-<div><h2 class="t2" id="ht">What else can AI take over?</h2><ul>
-<li><h3>Guest messages</h3><p>Questions about bookings, the menu and opening hours get a drafted reply from your own information.</p></li>
-<li><h3>Prep lists</h3><p>Tomorrow’s bookings become a prep list for each section.</p></li>
-<li><h3>Reviews</h3><p>New reviews are collected in one place, with a reply ready for you to approve.</p></li>
-<li><h3>The morning report</h3><p>Yesterday’s sales, today’s bookings and anything unusual, in one message.</p></li></ul></div></section>
+<style>
+.alt{background:var(--bg2);border-block:1px solid #16181b}
+.tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.tpl{border:1px solid #25282c;border-radius:14px;padding:24px;background:#0a0b0d;position:relative;overflow:hidden}
+.tpl .chain{display:flex;gap:6px;align-items:center;margin-bottom:18px;flex-wrap:wrap}
+.tpl .chain span{font-size:12px;border:1px solid #33363b;border-radius:20px;padding:3px 10px;color:#d6cec3}
+.tpl .chain i{width:14px;height:2px;background:var(--fire);opacity:.7}
+.tpl h3{font-family:Figtree;font-weight:600;font-size:19px;line-height:1.3}
+.tpl p{color:var(--mut);font-size:15px;margin:8px 0 16px}
+.tag{font-size:13px;color:var(--glow);font-weight:600}
+</style>
+<section class="sec alt" id="vorlagen"><div class="wrap">
+<h2 class="reveal">Fertige Vorlagen zum Importieren.</h2>
+<p class="lead reveal">Zu jedem Video gibt es den fertigen n8n-Workflow. Importieren, Zugangsdaten eintragen, loslegen.</p>
+<div class="tpls" id="tpls"></div>
+</div></section>
 
-<section class="offer" id="how" aria-labelledby="ho"><div><h2 class="t2" id="ho">Tell us what eats your time.</h2><p class="soft">Every restaurant works differently, so we build around the way you already work and the programs you already use.</p><a class="btn" href="mailto:rusty@tilksweb.com?subject=Automation%20for%20my%20restaurant">Write to us</a><a class="m" href="mailto:rusty@tilksweb.com?subject=Automation%20for%20my%20restaurant">rusty@tilksweb.com</a></div>
-<ol>
-<li><h3>You describe the job</h3><p>A few lines by email are enough. What gets done again and again, and who does it now?</p></li>
-<li><h3>We suggest one automation</h3><p>You hear what it would do, what it costs and what it can’t do. We start only when you say yes.</p></li>
-<li><h3>We build it and test it with you</h3><p>You try it on real work first. Your team has the last word on anything that gets sent or ordered.</p></li></ol></section>
+<style>
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.post{border-top:1px solid #2a2d31;padding-top:22px}
+.post small{color:var(--fire);font-weight:600;font-size:13px}
+.post h3{font-size:26px;margin:10px 0 10px}
+.post p{color:var(--mut);margin:0;font-size:15px}
+.note{margin-top:44px;padding:18px 20px;border:1px solid #2a2d31;border-radius:12px;color:#c9c1b6;font-size:14px;max-width:760px}
+.note b{color:var(--ink)}
+</style>
+<section class="sec" id="blog"><div class="wrap">
+<h2 class="reveal">Blog: Tools, Vergleiche, Anleitungen.</h2>
+<p class="lead reveal">Ausführliche Artikel zum Nachlesen. Ehrlich, mit eigenen Screenshots und eigenen Schritten.</p>
+<div class="posts" id="posts"></div>
+<p style="color:var(--mut);font-size:13px;margin-top:18px">Geplante Artikel.</p>
+<div class="note"><b>Transparenz:</b> Manche Links im Blog sind Affiliate-Links und mit einem * markiert. Kaufst du darüber etwas, erhalten wir eine kleine Provision. Für dich ändert sich am Preis nichts.</div>
+</div></section>
 
-<section class="who" id="who" aria-labelledby="hw"><img src="/film/rusty.jpg" width="800" height="800" alt="Rusty Flint, a chef with a red beard and a black T-shirt" loading="lazy">
-<div><h2 class="t2" id="hw">I still work in a kitchen.</h2><p class="soft">I’m a chef. I know the purchasing, the counting and what it takes to cook for a lot of people at once.</p><p class="soft">I build automations with AI that I would want in my own kitchen.</p><p class="n">Rusty Flint, chef</p></div></section>
-</main>
-<footer><a class="logo" href="#" translate="no">tilksweb<svg viewBox="0 0 20 26" aria-hidden="true"><path fill="#ff8a2b" d="M10.600 0c.8 4.400 7.900 7.300 7.900 15.300C18.500 21.600 14.700 26 9.700 26 4.800 26 1 22.300 1 17.200c0-3.700 2-6.200 3.600-8.200.3 1.800 1 2.900 2.100 3.500C6.500 8 7.400 3.300 10.600 0z"/></svg></a><a href="mailto:rusty@tilksweb.com">rusty@tilksweb.com</a><a href="/privacy.html">Privacy</a><a href="/editorial.html">Editorial policy</a></footer>
+<style>
+.comm{position:relative;overflow:hidden;text-align:center}
+.comm::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,138,43,.2),transparent 60%);animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{transform:translate(-50%,-50%) scale(1.15);opacity:.6}}
+.comm .wrap{position:relative}
+.comm h2{font-size:clamp(40px,6vw,72px)}
+.comm p{color:#cfc7bc;max-width:36em;margin:20px auto 34px}
+.perks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:34px}
+.perks span{border:1px solid #3a3d42;border-radius:30px;padding:8px 16px;font-size:15px;background:#0b0c0ecc}
+</style>
+<section class="sec comm alt" id="community"><div class="wrap">
+<h2 class="reveal">Die tilksweb Community.<br>Kostenlos.</h2>
+<p class="reveal">Ein Ort für alle, die mit KI ihre Arbeit automatisieren wollen. Fragen stellen, Workflows teilen, gemeinsam weiterkommen.</p>
+<div class="perks"><span>Startkurs „Dein erster KI-Agent“</span><span>Erste Vorlagen gratis</span><span>Fragen &amp; Antworten</span></div>
+<a class="btn" href="#community">Community auf Skool · bald offen</a>
+</div></section>
+
+<style>
+.me{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ph{position:relative;width:clamp(170px,22vw,240px);aspect-ratio:1}
+.ph::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,#ff8a2b,transparent 40%,#ffb36b 60%,transparent 85%,#ff8a2b);animation:spin 9s linear infinite;filter:blur(1px)}
+.ph::after{content:"";position:absolute;inset:-40px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,43,.25),transparent 65%);z-index:-1}
+.ph img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--bg)}
+.me p{color:#cfc7bc;max-width:36em;margin:16px 0 0}
+.me .sig{font-family:Marcellus;color:var(--glow);font-size:22px;margin-top:20px}
+.me .li{display:inline-flex;align-items:center;gap:8px;margin-top:16px;min-height:44px;padding:0 18px;border:1px solid #3a3d42;border-radius:24px;text-decoration:none;color:var(--ink);font-size:15px}.me .li:hover{border-color:var(--fire);color:var(--glow)}
+@media(max-width:700px){.me{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}}
+</style>
+<section class="sec alt" id="ueber"><div class="wrap me">
+<div class="ph reveal"><img src="/img/rusty-flint.jpg" alt="Agris Tilks, der Gründer von tilksweb"></div>
+<div>
+<h2 class="reveal">Wer steckt dahinter?</h2>
+<p class="reveal">Ich bin Agris Tilks. Eigentlich bin ich Koch, kein Programmierer. Mit KI baue ich mir Schritt für Schritt ein eigenes digitales Business auf, öffentlich und ehrlich.</p>
+<p class="reveal">Alles, was ich dabei lerne, zeige ich dir hier: jeden Klick, jeden Fehler, jede Vorlage. Wenn ich das ohne Code schaffe, schaffst du es auch.</p>
+<div class="sig">Agris Tilks · tilksweb</div>
+<a class="li" href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener" aria-label="Agris Tilks auf LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+</div>
+</div></section>
+
+<style>
+.bgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:start}
+.flow3{list-style:none;margin:0;padding:0;counter-reset:s}
+.flow3 li{position:relative;padding:0 0 30px 58px;counter-increment:s}
+.flow3 li::before{content:counter(s);position:absolute;left:0;top:-4px;width:40px;height:40px;border-radius:50%;border:1px solid var(--fire);display:grid;place-items:center;color:var(--fire);font-family:Marcellus;font-size:18px}
+.flow3 li::after{content:"";position:absolute;left:20px;top:40px;bottom:4px;width:1px;background:#2a2d31}
+.flow3 li:last-child::after{display:none}
+.flow3 b{display:block;font-size:19px;margin-bottom:4px}
+.flow3 span{color:var(--mut)}
+.mail{font-size:clamp(22px,3vw,30px);font-family:Marcellus;color:var(--glow);word-break:break-all}
+@media(max-width:820px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="bauen"><div class="wrap bgrid">
+<div>
+<h2 class="reveal">Keine Zeit zum Selberbauen?</h2>
+<p class="lead reveal">Dann bauen wir die Automation für dich. Alles läuft schriftlich per E-Mail, ohne Verkaufsgespräch und ohne Druck.</p>
+<p style="color:var(--mut);margin:0 0 8px;font-size:15px">Schreib uns an</p>
+<a class="mail" href="mailto:info@tilksweb.com?subject=Automation%20f%C3%BCr%20mein%20Business">info@tilksweb.com</a>
+</div>
+<ol class="flow3">
+<li><b>Du beschreibst die Aufgabe</b><span>Ein paar Zeilen reichen: Was wiederholt sich jeden Tag, und wer macht es bisher?</span></li>
+<li><b>Wir schlagen eine Automation vor</b><span>Was sie kann, was sie kostet und was sie nicht kann. Wir starten erst, wenn du zustimmst.</span></li>
+<li><b>Wir bauen und testen mit dir</b><span>Du probierst sie an echter Arbeit aus, bevor sie live geht.</span></li>
+</ol>
+</div></section>
+
+<style>
+.legal{display:none;padding:110px 0 80px;border-top:1px solid #16181b;background:var(--bg2)}
+.legal:target{display:block}
+.legal .wrap{max-width:820px}
+.legal h2{font-size:clamp(32px,4vw,44px);margin-bottom:24px}
+.legal h3{font-family:Figtree;font-weight:600;font-size:18px;margin:28px 0 6px}
+.legal p{color:#cfc7bc;margin:0 0 10px;font-size:16px}
+.legal .x{float:right;font-size:14px;color:var(--mut);text-decoration:none}
+</style>
+<section class="legal" id="impressum"><div class="wrap">
+<a class="x" href="#top">Schließen ✕</a>
+<h2>Impressum</h2>
+<h3>Angaben gemäß § 5 DDG</h3>
+<p>Agris Tilks Engelis<br>Kupravas iela 41-14<br>LV-1073 Riga, Lettland</p>
+<h3>Kontakt</h3>
+<p>E-Mail: info@tilksweb.com</p>
+<h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+<p>Agris Tilks Engelis, Anschrift wie oben</p>
+<h3>Verbraucherstreitbeilegung</h3>
+<p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<h3>Haftung für Links</h3>
+<p>Diese Website enthält Links zu externen Seiten, auf deren Inhalte wir keinen Einfluss haben. Für diese Inhalte ist der jeweilige Anbieter verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.</p>
+</div></section>
+<section class="legal" id="datenschutz"><div class="wrap">
+<a class="x" href="#top">Schließen ✕</a>
+<h2>Datenschutzerklärung</h2>
+<h3>1. Verantwortlicher</h3>
+<p>Agris Tilks Engelis, Kupravas iela 41-14, LV-1073 Riga, Lettland. E-Mail: info@tilksweb.com</p>
+<h3>2. Hosting</h3>
+<p>Diese Website wird bei Cloudflare gehostet. Beim Aufruf verarbeitet der Server technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite und Browsertyp. Das dient der sicheren und stabilen Auslieferung der Seite (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare kann Daten auch in den USA verarbeiten; die Übermittlung stützt sich auf das EU-US Data Privacy Framework bzw. EU-Standardvertragsklauseln.</p>
+<h3>3. Keine Cookies, kein Tracking</h3>
+<p>Wir setzen keine Cookies und keine Analyse- oder Werbetools ein. Schriftarten werden von unserem eigenen Server geladen.</p>
+<h3>4. Kontakt per E-Mail</h3>
+<p>Wenn du uns schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b und f DSGVO). Wir löschen sie, sobald sie dafür nicht mehr nötig sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+<h3>5. Externe Links und Affiliate-Links</h3>
+<p>Auf dieser Seite gibt es Links zu YouTube, Skool und anderen Anbietern. Erst wenn du einen Link anklickst, gelangst du auf deren Seiten; dort gelten deren Datenschutzbestimmungen. Affiliate-Links sind mit * markiert. Klickst du darauf, kann der Partner erfassen, dass du von unserer Seite kommst, um uns eine Provision zuzuordnen.</p>
+<h3>6. Deine Rechte</h3>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib uns dazu an info@tilksweb.com. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der lettischen Datu valsts inspekcija oder der Behörde in deinem Land.</p>
+<p style="color:var(--mut);font-size:14px">Stand: Dezember 2026</p>
+</div></section>
+
+<style>
+footer{border-top:1px solid #16181b;padding:40px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center}
+footer nav{position:static;display:flex;gap:22px}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+<footer><div class="wrap">
+<span>© 2026 tilksweb</span>
+<div style="display:flex;gap:22px;flex-wrap:wrap"><a href="#lernen">YouTube</a><a href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener">LinkedIn</a><a href="#community">Community</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div>
+</div></footer>
+
 <script>
 {
-const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const h=$('h');h.setAttribute('aria-label',h.textContent);h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span aria-hidden="true" style="--i:${i}">${w}</span>`).join(' ');
-const film=$('film'),S=[...film.querySelectorAll('.shot')],V=S.map(s=>s.querySelector('video')),W=S.map(s=>s.querySelector('.w')),N=S.length,last=document.querySelector('.tools video');
-let off=still,tools=false;const run=(v,on)=>{if(on&&!off){if(v.paused)v.play().catch(()=>{})}else if(!v.paused)v.pause()};
-const c01=x=>Math.min(1,Math.max(0,x)),sm=x=>x*x*(3-2*x);
-// each shot holds, then dissolves into the next; words leave before the picture does
-function draw(){const r=film.getBoundingClientRect(),vh=innerHeight,p=c01(-r.top/(r.height-vh))*N,seen=r.bottom>0;
- S.forEach((s,i)=>{const a=i?sm(c01((p-i+.22)/.34)):1,gone=i<N-1?c01((p-i-1-.12)):0,o=gone>0?0:a;
-  s.style.opacity=o;s.style.visibility=o>0?'visible':'hidden';
-  const ti=i?sm(c01((p-i-.02)/.18)):1,to=i<N-1?sm(c01((p-i-.68)/.14)):0,t=ti*(1-to);W[i].style.opacity=t;W[i].style.visibility=t>.02?'visible':'hidden';
-  if(!still){W[i].style.transform=`translateY(${(1-ti)*34-to*34}px)`;V[i].style.transform=`scale(${1.02+c01((p-i+.22)/1.4)*.12})`}
-  run(V[i],seen&&o>0&&!(i<N-1&&p-i-1>.12))});
- $('b').style.transform=`scaleX(${p/N})`;run(last,tools)}
-let q=0;const ask=()=>{if(!q)q=requestAnimationFrame(()=>{q=0;draw()})};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
-new IntersectionObserver(e=>{tools=e[0].isIntersecting;ask()}).observe(last);
-const icon=()=>{$('stop').setAttribute('aria-label',off?'Play video':'Pause video');$('ic').setAttribute('d',off?'M3 1l11 7-11 7z':'M3 1h3.500v14H3zM9.500 1H13v14H9.500z')};$('stop').onclick=()=>{off=!off;icon();draw()};icon();if(off)V[0].pause();draw();
+const vids=[["1. AGENT","Teil 1","n8n für Anfänger: Dein erster KI-Agent in 8 Minuten","Formular, KI, Tabelle. Ohne Code."],
+["GMAIL","Teil 2","n8n + Gmail: Dein Agent beantwortet E-Mails","Der Agent aus Teil 1 schickt echte Antworten."],
+["GRATIS","Teil 3","Google AI Studio: Kostenlos mit Gemini starten","Ein Gehirn für deinen Agenten, ohne Kreditkarte."],
+["5 SÄTZE","Teil 4","Prompten auf Deutsch: 5 Sätze für bessere Antworten","Formeln zum Kopieren statt Theorie."]];
+document.getElementById('vids').innerHTML=vids.map(v=>`<a class="vid reveal" href="#lernen"><div class="thumb"><em>${v[1]} · bald</em><strong>${v[0]}</strong></div><h3>${v[2]}</h3><p>${v[3]}</p></a>`).join('');
+const tpls=[[["Formular","KI-Agent","Sheets"],"Kundenanfragen-Agent","Sortiert jede Anfrage und schreibt einen Antwortentwurf.","Kostenlos in der Community"],
+[["Gmail","KI-Agent","Gmail"],"E-Mail-Assistent","Liest neue Mails, schlägt Antworten vor und schickt sie auf Wunsch ab.","Bald"],
+[["Zeitplan","KI","E-Mail"],"Tagesbericht am Morgen","Fasst jeden Morgen das Wichtigste aus deinen Tools in einer Nachricht zusammen.","Bald"]];
+document.getElementById('tpls').innerHTML=tpls.map(t=>`<div class="tpl reveal"><div class="chain">${t[0].map(c=>`<span>${c}</span>`).join('<i></i>')}</div><h3>${t[1]}</h3><p>${t[2]}</p><span class="tag">${t[3]}</span></div>`).join('');
+const posts=[["Einstieg","n8n Cloud oder selbst hosten?","Was sich für Einsteiger wirklich lohnt, und wann sich der Wechsel auszahlt."],
+["Vergleich","OpenAI oder Gemini als Gehirn für deinen Agenten?","Kosten, Qualität und Datenschutz im direkten Vergleich."],
+["Werkzeuge","Diese Tools brauchst du für deine erste Automation","Eine kurze Liste ohne Ballast. Nur, was du wirklich benutzt."]];
+document.getElementById('posts').innerHTML=posts.map(p=>`<article class="post reveal"><small>${p[0]}</small><h3>${p[1]}</h3><p>${p[2]}</p></article>`).join('');
+
+const nav=document.getElementById('nav');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const nodes=['n1','n2','n3','n4'].map(id=>document.getElementById(id));
+const logs=['Neue Anfrage eingegangen','KI-Agent liest die Anfrage','In Tabelle gespeichert','Antwort per Gmail gesendet'];
+const logEl=document.getElementById('log');let ni=0;
+setInterval(()=>{nodes.forEach((n,i)=>n.classList.toggle('on',i===ni));logEl.textContent=logs[ni];ni=(ni+1)%4},1500);
+
+const film=document.getElementById('film'),cards=[...document.querySelectorAll('.stage .card')],lis=[...document.querySelectorAll('#steps li')],big=document.getElementById('big'),prog=document.getElementById('prog');
+function onScroll(){nav.classList.toggle('solid',scrollY>40);
+const r=film.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+const k=Math.min(3,Math.floor(t*4));cards.forEach((c,i)=>c.classList.toggle('on',i===k));lis.forEach((l,i)=>l.classList.toggle('on',i<=k));big.textContent=k+1;prog.style.width=(t*100)+'%'}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const cv=document.getElementById('embers'),cx=cv.getContext('2d');let W,H,ps=[];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){W=cv.width=cv.offsetWidth*devicePixelRatio;H=cv.height=cv.offsetHeight*devicePixelRatio}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+for(let i=0;i<90;i++)ps.push({x:Math.random(),y:Math.random(),r:Math.random()*2+.5,v:Math.random()*.0012+.0004,d:Math.random()*6});
+function draw(tm){cx.clearRect(0,0,W,H);
+const g=cx.createRadialGradient(W*.75,H*1.05,0,W*.75,H*1.05,H*.9);g.addColorStop(0,'rgba(255,120,30,.28)');g.addColorStop(1,'rgba(255,120,30,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+for(const p of ps){if(!still){p.y-=p.v;if(p.y<-.02){p.y=1.02;p.x=Math.random()}}
+const x=(p.x+Math.sin(tm/1600+p.d)*.01)*W,y=p.y*H,a=Math.min(1,p.y*1.4)*.9;
+cx.beginPath();cx.arc(x,y,p.r*devicePixelRatio,0,7);cx.fillStyle=`rgba(255,${140+p.r*30|0},60,${a})`;cx.shadowColor='#ff8a2b';cx.shadowBlur=12;cx.fill()}
+cx.shadowBlur=0;if(!still)requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
 }
 </script>
 </body>
