@@ -9,6 +9,7 @@
 - Verified: n8n runs locally in the cloud workspace (Node 24 from npm, native modules rebuilt) and screen recordings can be made by Claude with Playwright; current UI uses "n8n Form" and "Publish" (script wording to be updated).
 - Blocked: free German TTS voices need owner to allow huggingface.co and us.aws.cdn.hf.co in Claude settings.
 - Voice decided (owner, 2026-12-14): vidIQ voice "Ben - Effortless and Casual" (native German, male), calm conversational tone, no laughs/excited tags; script wording still to be tuned. Free Piper/Chatterbox voices rejected as robotic. vidIQ voiceover cost observed: ~14 credits per ~250 characters.
+- EP01 script draft v1 done (docs/tilksweb-de/EP01_n8n_ki_agent_script.md). Next session: tune script text with owner, then voiceover (~196 vidIQ credits, needs approval), Claude-made screen recordings in local n8n, white-style edit.
 - Open: confirm `info@tilksweb.com` receives mail (Impressum and contact use it); Skool link (button says "bald offen"); first video: German voice samples, OBS setup, n8n + OpenAI accounts.
 
 ## 2026-12-08 (later): positioning changed to AI automations for restaurants
