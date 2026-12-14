@@ -8,6 +8,7 @@
 - Owner reference: Goretska AI (fully AI-made, 17.5k subs in 3 weeks; one 22-min video 1.06M views). Owner chose the white/yellow look for the channel (karaoke captions, zooms on clicks, yellow highlights); site stays dark. Shorts cut from each long video for YouTube, TikTok, Instagram, Facebook. AI clone of the owner postponed until after 5-10 videos.
 - Verified: n8n runs locally in the cloud workspace (Node 24 from npm, native modules rebuilt) and screen recordings can be made by Claude with Playwright; current UI uses "n8n Form" and "Publish" (script wording to be updated).
 - Blocked: free German TTS voices need owner to allow huggingface.co and us.aws.cdn.hf.co in Claude settings.
+- Voice decided (owner, 2026-12-14): vidIQ voice "Ben - Effortless and Casual" (native German, male), calm conversational tone, no laughs/excited tags; script wording still to be tuned. Free Piper/Chatterbox voices rejected as robotic. vidIQ voiceover cost observed: ~14 credits per ~250 characters.
 - Open: confirm `info@tilksweb.com` receives mail (Impressum and contact use it); Skool link (button says "bald offen"); first video: German voice samples, OBS setup, n8n + OpenAI accounts.
 
 ## 2026-12-08 (later): positioning changed to AI automations for restaurants
