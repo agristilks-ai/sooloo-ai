@@ -15,7 +15,13 @@ Never publish without the owner's explicit "yes" for that post.
 3. **Hook** = brand name big first, then one concrete change (vidIQ outlier finding). No clickbait.
 4. **Images**: the post's own image (pbs.twimg.com is allowlisted), credited on the slide ("Image: @account on X").
    Keep downloaded images in /tmp, never in this public repo.
-5. **Build** with `tools/carousel/carousel.py` (6–7 slides: cover → 3–4 text/list → end "Save this for later").
+5. **Build** with `tools/carousel/carousel.py` (6–7 slides: cover → middle → end "Save this for later").
+   **Show the real thing (owner feedback 2026-12-15):** every carousel must use at least 3 different slide types, and at least 2 slides with real visuals:
+   - `browser()` / `phone()`: a real screenshot of the product (from the official post, or taken in the built-in browser from the official page);
+   - `prompt()`: the exact prompt from the source, in a chat box;
+   - `compare()`: before vs now; `stat()`: one big verified number.
+   Text-only `text()`/`lst()` slides: at most 2 per carousel. Never repeat the same layout on consecutive slides.
+   Company logos: never draw or recreate them; only show them as they appear inside the company's own published images.
    Look at a contact sheet of the JPEGs before uploading (QC: legible, no overflow, correct facts).
 6. **Upload** each JPEG with `vidiq_upload_image` (no image → uploadUrl+transferId; `curl -X PUT --data-binary @file`; call again with transferId). Max 5 open links at once.
 7. **Draft** with `vidiq_social_post_draft_create`, Instagram accountId `30107495295521590`, caption:

@@ -66,3 +66,25 @@ def build(name, slides):
         b.close()
     print(out, len(slides), 'slides')
     return out
+
+# ---- v2 slide types: show the real thing, not just text ----
+def prompt(kick, h, msg, who='You'):
+    """A chat box with the exact prompt someone types (use the real prompt from the source)."""
+    return f'<div class="slide"><div class="kick">{kick}</div><h2 class="sm">{h}</h2><div class="chatbox"><div class="who"><span class="av"></span>{who}</div><div class="msg">{msg}<span class="caret"></span></div><div class="send"><span>Send</span></div></div>{FOOT()}</div>'
+
+def browser(kick, h, image, url, credit):
+    """A real screenshot of the product page / UI in a browser frame."""
+    return f'<div class="slide"><div class="kick">{kick}</div><h2 class="sm">{h}</h2><div class="browser"><div class="bar"><i></i><i></i><i></i><u>{url}</u></div><div class="img" style="background-image:url({u(image)})"></div></div><div class="credit in">{credit}</div>{FOOT()}</div>'
+
+def phone(kick, h, image, credit):
+    """A real mobile screenshot inside a phone frame."""
+    return f'<div class="slide"><div class="kick">{kick}</div><h2 class="sm">{h}</h2><div class="phonef" style="background-image:url({u(image)})"></div><div class="credit in">{credit}</div>{FOOT()}</div>'
+
+def compare(h, before_title, before, after_title, after):
+    """Before vs after (old way vs new way). before/after = lists of short lines."""
+    a = ''.join(f'<p>{x}</p>' for x in before); b = ''.join(f'<p>{x}</p>' for x in after)
+    return f'<div class="slide"><h2 class="sm">{h}</h2><div class="vs"><div class="a"><h3>{before_title}</h3>{a}</div><div class="b"><h3>{after_title}</h3>{b}</div></div>{FOOT()}</div>'
+
+def stat(kick, number, line, src=''):
+    s = f'<p class="src">{src}</p>' if src else ''
+    return f'<div class="slide"><div class="kick">{kick}</div><div class="stat">{number}</div><h2 class="sm">{line}</h2>{s}{FOOT()}</div>'
