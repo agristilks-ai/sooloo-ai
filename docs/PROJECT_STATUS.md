@@ -187,7 +187,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Not verified: Cloudflare preview and live deploy (after PR merge); a real end-to-end test booking (owner).
 - Owner confirmed (2026-12-15): Thursday shared by client and learner slots and no Friday slots is intended.
 
-## 2026-12-15 — Homepage layout v2 (branch `home-layout-v2`, not merged)
+## 2026-12-15 — Homepage layout v2 (PR #12, merged)
 
 **Owner direction:** rebuild the homepage with the section layout of the reference site shiney.ai. Keep all tilksweb colours, images and the logo unchanged; change only the layout.
 
@@ -210,7 +210,9 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 
 **Reference recorded:** shiney.ai is a US SaaS for "lead reactivation". An AI texts and then calls old or lost leads over SMS and voice, and books meetings. It targets home services and e-commerce and is priced on results. The idea is noted only as an idea. Building it as a client service would conflict with "no client agency pivot / no new niche without owner approval" and needs an explicit owner decision.
 
-**Next:** owner approved the preview ("der"). PR #12 opened; owner merges it to go live. Note: PR #11 commits are already in `main`, and tilksweb.com/call returned 200 on 2026-12-15.
+**Merged and live (2026-12-15):** owner said "merge". Before merging I merged `main` into the branch and resolved conflicts. I ported the concurrent homepage audit fixes into the new layout: selection colour, scrollbar colour, nav and footer tap targets, video cards as `<article>`, ember canvas paused off-screen, and the hero and CTA copy. PR #12 was merged by Claude in the owner's browser at the owner's request. tilksweb.com served the new homepage about 45 s later (checked for "hidden hours"), and /call returned 200.
+**Open (design-system rule):** the 13 section icons on the homepage are hand-drawn SVGs. The tilksweb-design-system skill requires Phosphor icons only. The owner chose to merge first and swap the icons in a follow-up (`homepage-phosphor-icons`). The swap needs the owner's OK to download `@phosphor-icons/core` (npm, MIT, about 6.5 MB) to a temp folder.
+**Also open:** the h1 size and the removed sticky "film" section differ from the design-system skill, but match the owner-approved shiney-style layout. The skill file should be updated to match.
 
 **Idea parked (owner decision 2026-12-15): referral programme.** Reference: shiney.ai/referral, which pays partners 10–20% recurring on every appointment or sale from a referred company. Its income figures are unverified marketing claims. Owner chose not to add a referral programme now. Revisit once "Done for you" has real clients and a known project price. Preferred shape at that point: "refer a business, get X% of the first project", with sign-up by email or form and no income promises.
 
@@ -236,3 +238,12 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Drafts in vidIQ (awaiting owner yes): Skydive (15 Dec 21:00), Vite CVE (16 Dec 09:00), Anthropic 6x (16 Dec 18:00), Trainer app (17 Dec 09:00).
 - Owner instruction: check X every day, ≥2 carousels/day. Runbook: docs/content/DAILY_CAROUSELS.md; builder: tools/carousel/carousel.py (tested, renders 1080x1350 JPEG).
 - Posted / drafted topics: claude-widgets, chatgpt-skydive, vite-cve-2026-140097, anthropic-agent-hours, trainer-zero-code-app.
+
+## 2026-12-15 — New logo mark: ember on the "i" (branch `homepage-phosphor-icons`)
+- **Owner direction:** the flame mark looked like the Tinder logo. The owner saw 6 options (private artifact "tilksweb logo options") and chose **B**: the wordmark `tilksweb`, with the dot of the "i" replaced by an orange ember (`--fire`, soft glow).
+- **Implementation:**
+  - Pure CSS on `.logo .i` in `public/index.html` and `public/call/index.html`. The glyph's own dot is hidden by clipping the top 34% with `background-clip:text`, and the ember is drawn with `::after` in em units, so it scales with font size.
+  - New `public/favicon.svg`: a dark tile with "ti" drawn as shapes plus an orange dot. It uses no font, so it is safe as a favicon.
+  - The floating "Book a call" button lost its flame; it is now an orange circle with a dark centre.
+- **Verified:** checked locally at 22 px (nav) and 88 px on the homepage and /call. There is no white i-dot showing and no overlap with the "t".
+- **Follow-up:** update the tilksweb-design-system skill. It still says "flame mark after the wordmark" and should say "ember dot on the i". The Phosphor icon swap is still open on this branch.
