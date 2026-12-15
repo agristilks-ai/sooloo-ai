@@ -36,7 +36,8 @@ The owner trains Claude through skills; not using them wastes his work. Skills o
 | Blender scenes and camera moves | `blockout-to-ai-video`, `blender-camera-moves` |
 | Vertical Shorts/Reels | `tilksweb-short-video` |
 | Scripts, titles, thumbnails, hooks | `vidIQ:vidiq-packaging-studio`; keywords: `vidIQ:vidiq-youtube-seo` |
-| Websites and pages | `impeccable` or `frontend-design`, then `web-design-guidelines` |
+| Websites and pages | `tilksweb-design-system`, then `impeccable` or `frontend-design`, then `web-design-guidelines` |
+| Any TilksWeb visual (PDF, thumbnail, graphic, 3D) | `tilksweb-design-system` first |
 | A new skill or a change to one | `skill-creator` |
 
 Two duties every time:
