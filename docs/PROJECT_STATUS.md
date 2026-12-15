@@ -190,3 +190,10 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 ## 2026-12-15 — Edit skill proposed: tilksweb-screen-share-edit
 - Owner asked that shared third-party skills actually get used. Proposed one owner skill (account-level, SKILL.md only) combining the useful rules of youtube-premium-edit (screen card + face card layout, last-take-wins cut, zoom/mark speed limits, 4 s pace gate, privacy frosting, sound ducking/loudness, render colour tags) with the approved TilksWeb look and our free local pipeline. Status: shown to owner for saving; not verified as saved.
 - Rule agreed for future incoming material: each item is classified as (1) into an owner skill, (2) ideas/notes, or (3) not suitable, with the reason.
+
+## 2026-12-15 — Homepage audit + fixes (impeccable audit, design-system skill, competitor copy study)
+- Noted concurrent owner work: `/call` booking page with Cal.com (commit 6afca9b) — kept intact.
+- Audit findings fixed in `public/index.html`: nav primary button "Join free" pointed to a not-yet-open community → now "Book a call" (/call); duplicate nav link removed. Hero CTAs were two dead ends (unreleased series, unopened community) → "Book a free 15-min call" + "Watch the series"; ▶ text glyph replaced by an SVG icon. Hero gains honest credibility line (built in public by a chef who doesn't code). Done-for-you lead rewritten problem-first. Nav and footer links had touch targets 18–22 px tall → padded to ≥44/46 px. Video cards were links to their own section → plain articles. Themed text selection and scrollbar. Ember canvas animation pauses when the hero is off screen.
+- Verified locally (Playwright, 390 px and 1440 px): no JS errors, no horizontal overflow, no tap target under 24 px; screenshots checked.
+- New owner skill proposed: `tilksweb-design-system` (web look + video-graphics look + copy rules from a study of nicksaraev.com, liamottley.com, nateherk.com, morningside.ai, RoboNuggets Skool page). AGENTS.md routing updated.
+- Open: tone-of-voice skill needs 5 real owner scripts/recordings; mobile nav has no menu (only the Book a call button) — acceptable for now.
