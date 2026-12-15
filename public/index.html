@@ -34,6 +34,8 @@ a{color:inherit}
 .sub{text-align:center;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(13px,1.4vw,16px);color:#d8d0c5;margin:16px auto 0;max-width:60em}
 .lead{color:var(--mut);max-width:40em;margin:16px auto 0;text-align:center}
 .go{text-align:center;margin-top:clamp(40px,6vw,60px)}
+::selection{background:rgba(255,138,43,.35);color:var(--ink)}
+html{scrollbar-color:#3a3d42 var(--bg)}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
@@ -48,7 +50,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .logo{font-family:Figtree;font-weight:600;font-size:22px;text-decoration:none;display:flex;align-items:flex-end;gap:1px}
 .logo svg{width:11px;height:14px;margin-bottom:5px}
 nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
-nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
+nav ul a{text-decoration:none;color:var(--mut);display:inline-block;padding:12px 2px}nav ul a:hover{color:var(--ink)}
 nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 @media(max-width:860px){nav ul{display:none}}
 </style>
@@ -79,7 +81,7 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 <div class="wrap">
 <h1>AI that <em>works</em><br>for you</h1>
 <p class="tag2">Hand your <em>repetitive work</em> to AI. No code needed.</p>
-<p>Learn step by step with Claude, n8n and AI agents on real projects. Or, if you have no time, we build the automation for you.</p>
+<p>Learn step by step with Claude, n8n and AI agents on real projects, built in public by a chef who doesn’t code. Or, if you have no time, we build the automation for you.</p>
 <div class="cta"><a class="pill" href="/call">Book a free 15-min call</a><a class="btn ghost" href="#learn">▶ Watch the series</a></div>
 </div>
 <a class="scroll" href="#what" aria-label="Scroll down"></a>
@@ -347,7 +349,7 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 </style>
 <section class="sec final" id="build"><div class="wrap">
 <h2 class="reveal">Start with a<br><em>free</em> call</h2>
-<p class="reveal">15 minutes on Google Meet. Tell me what repeats every day, and I’ll tell you honestly whether an automation makes sense. No obligation, no pressure.</p>
+<p class="reveal">15 minutes on Google Meet. Doing the same task every day? Tell me what it is, and I’ll tell you honestly whether an automation makes sense. Clear price, honest limits. No obligation, no pressure.</p>
 <a class="pill" href="/call">Book a free 15-min call</a>
 <div><a class="mail" href="mailto:info@tilksweb.com?subject=Automation%20for%20my%20business">or write to info@tilksweb.com</a></div>
 </div></section>
@@ -412,7 +414,7 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 footer{border-top:1px solid #16181b;padding:40px 0;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center}
 footer nav{position:static;display:flex;gap:22px}
-footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+footer a{text-decoration:none;display:inline-block;padding:12px 0}footer a:hover{color:var(--ink)}
 </style>
 <footer><div class="wrap">
 <span>© 2026 tilksweb</span>
@@ -425,7 +427,7 @@ const vids=[["5 SKILLS","Episode 1","5 Claude Code Skills Worth Installing First
 ["WEBSITE","Episode 2","Build a Website with Claude Code","From empty folder to a live site, step by step."],
 ["1st AGENT","Episode 3","n8n for Beginners: Your First AI Agent","Form, AI, sheet. No code."],
 ["GMAIL","Episode 4","An AI Agent That Answers Your Emails","The agent from episode 3 sends real replies."]];
-document.getElementById('vids').innerHTML=vids.map(v=>`<a class="vid reveal" href="#learn"><div class="thumb"><em>${v[1]} · soon</em><strong>${v[0]}</strong></div><h3>${v[2]}</h3><p>${v[3]}</p></a>`).join('');
+document.getElementById('vids').innerHTML=vids.map(v=>`<article class="vid reveal"><div class="thumb"><em>${v[1]} · soon</em><strong>${v[0]}</strong></div><h3>${v[2]}</h3><p>${v[3]}</p></article>`).join('');
 const tpls=[[["Form","AI agent","Sheets"],"Customer inquiry agent","Sorts every inquiry and drafts a reply.","Free in the community"],
 [["Claude","Skills","Project"],"Claude Code skills cheat sheet","The 5 skills from episode 1: what they do and how to install them.","Soon"],
 [["Gmail","AI agent","Gmail"],"Email assistant","Reads new emails, suggests replies and sends them when you say so.","Soon"]];
@@ -478,7 +480,8 @@ const g=cx.createRadialGradient(W*.5,H*1.05,0,W*.5,H*1.05,H*.9);g.addColorStop(0
 for(const p of ps){if(!still){p.y-=p.v;if(p.y<-.02){p.y=1.02;p.x=Math.random()}}
 const x=(p.x+Math.sin(tm/1600+p.d)*.01)*W,y=p.y*H,a=Math.min(1,p.y*1.4)*.9;
 cx.beginPath();cx.arc(x,y,p.r*devicePixelRatio,0,7);cx.fillStyle=`rgba(255,${140+p.r*30|0},60,${a})`;cx.shadowColor='#ff8a2b';cx.shadowBlur=12;cx.fill()}
-cx.shadowBlur=0;if(!still)requestAnimationFrame(draw)}
+cx.shadowBlur=0;if(!still&&heroOn)requestAnimationFrame(draw)}
+let heroOn=true;new IntersectionObserver(([e])=>{const was=heroOn;heroOn=e.isIntersecting;if(heroOn&&!was&&!still)requestAnimationFrame(draw)}).observe(cv);
 requestAnimationFrame(draw);
 }
 </script>

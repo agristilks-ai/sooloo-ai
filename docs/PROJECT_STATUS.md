@@ -213,3 +213,26 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 **Next:** owner approved the preview ("der"). PR #12 opened; owner merges it to go live. Note: PR #11 commits are already in `main`, and tilksweb.com/call returned 200 on 2026-12-15.
 
 **Idea parked (owner decision 2026-12-15): referral programme.** Reference: shiney.ai/referral, which pays partners 10–20% recurring on every appointment or sale from a referred company. Its income figures are unverified marketing claims. Owner chose not to add a referral programme now. Revisit once "Done for you" has real clients and a known project price. Preferred shape at that point: "refer a business, get X% of the first project", with sign-up by email or form and no income promises.
+
+## 2026-12-15 — Edit skill proposed: tilksweb-screen-share-edit
+- Owner asked that shared third-party skills actually get used. Proposed one owner skill (account-level, SKILL.md only) combining the useful rules of youtube-premium-edit (screen card + face card layout, last-take-wins cut, zoom/mark speed limits, 4 s pace gate, privacy frosting, sound ducking/loudness, render colour tags) with the approved TilksWeb look and our free local pipeline. Status: shown to owner for saving; not verified as saved.
+- Rule agreed for future incoming material: each item is classified as (1) into an owner skill, (2) ideas/notes, or (3) not suitable, with the reason.
+
+## 2026-12-15 — Homepage audit + fixes (impeccable audit, design-system skill, competitor copy study)
+- Noted concurrent owner work: `/call` booking page with Cal.com (commit 6afca9b) — kept intact.
+- Audit findings fixed in `public/index.html`: nav primary button "Join free" pointed to a not-yet-open community → now "Book a call" (/call); duplicate nav link removed. Hero CTAs were two dead ends (unreleased series, unopened community) → "Book a free 15-min call" + "Watch the series"; ▶ text glyph replaced by an SVG icon. Hero gains honest credibility line (built in public by a chef who doesn't code). Done-for-you lead rewritten problem-first. Nav and footer links had touch targets 18–22 px tall → padded to ≥44/46 px. Video cards were links to their own section → plain articles. Themed text selection and scrollbar. Ember canvas animation pauses when the hero is off screen.
+- Verified locally (Playwright, 390 px and 1440 px): no JS errors, no horizontal overflow, no tap target under 24 px; screenshots checked.
+- New owner skill proposed: `tilksweb-design-system` (web look + video-graphics look + copy rules from a study of nicksaraev.com, liamottley.com, nateherk.com, morningside.ai, RoboNuggets Skool page). AGENTS.md routing updated.
+- Open: tone-of-voice skill needs 5 real owner scripts/recordings; mobile nav has no menu (only the Book a call button) — acceptable for now.
+
+## 2026-12-15 — TilksWeb Instagram carousel pipeline (following the owner-supplied Albert transcript, free tools)
+- Instagram @tilksweb created by owner (Creator) and connected to vidIQ (oauth, canPublish true). Owner allowed pbs.twimg.com and mcp.vidiq.com for the workspace.
+- Steps done: (1) X research in owner's signed-in built-in browser, 10 → 5 topics; (2) 5 carousel scripts from original sources, facts checked (unconfirmed "43,000 agents" replaced by Anthropic's official 6× agent-hours figure); (3) hooks rewritten from a vidIQ Instagram outlier study (~5 credits; outliers were Reels, not carousels); (4) images from source posts on X with credit; (5) 5 carousels (34 slides, 1080×1350, dark + orange) rendered locally with HTML/Playwright. Poppy (used in the transcript) not adopted: annual plan only.
+- (6) Claude widgets carousel (7 slides) drafted via vidIQ and published on owner's explicit "yes" (postId d78dc08c-…); status still "submitted" in vidIQ's queue at last check — confirm the live link next session.
+- Next: owner reviews remaining 4 carousels; then steps 7–8 of the transcript (turn the workflow into a skill, daily scheduled run with owner approval before each post). Private working files stay outside the repo.
+
+## 2026-12-15 — Instagram daily carousels
+- First carousel LIVE: Claude widgets — https://www.instagram.com/p/Dg-o0UhCQKt/
+- Drafts in vidIQ (awaiting owner yes): Skydive (15 Dec 21:00), Vite CVE (16 Dec 09:00), Anthropic 6x (16 Dec 18:00), Trainer app (17 Dec 09:00).
+- Owner instruction: check X every day, ≥2 carousels/day. Runbook: docs/content/DAILY_CAROUSELS.md; builder: tools/carousel/carousel.py (tested, renders 1080x1350 JPEG).
+- Posted / drafted topics: claude-widgets, chatgpt-skydive, vite-cve-2026-140097, anthropic-agent-hours, trainer-zero-code-app.

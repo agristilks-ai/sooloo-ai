@@ -22,3 +22,33 @@ Read docs/VISUAL_ROADMAP.md for the high-level execution map. Keep the roadmap a
 
 ## Mandatory video production SOP
 Read docs/VIDEO_PRODUCTION_GUIDE.md before any video-production work. Follow step IDs in order; never silently skip setup, dependencies, actual file creation, testing, rights checks or approval gates. Explain each manual step in Latvian with exact action, expected result, verification and recovery. Record actual evidence for PASS; optional steps require explicit N/A reason. Keep job state and private assets outside the public repository. Do not claim implementation from documentation.
+
+## Mandatory skill routing (owner instruction, 2026-12-15)
+The owner trains Claude through skills; not using them wastes his work. Skills only trigger on a description match, so do not rely on that. Before starting any task below, load the listed skills (Skill tool) and follow them. If a listed skill is not available in the session, say so instead of silently working without it.
+
+| Task | Load these skills |
+|---|---|
+| TilksWeb long-form edit (screen recording + face + voice) | `tilksweb-screen-share-edit`, then `cc-visual-quality-gate`, `cc-sound-design`, `cinematic-motion-language` |
+| Teleprompter, reading on camera, transcript-based cuts | `eyeline-video-editing` |
+| Any episode on any channel, start to finish | `cc-episode-pipeline` |
+| Graphics, 3D scenes, titles, charts, maps | `cinematic-motion-language`, `cc-visual-quality-gate`; three.js work: the relevant `threejs-*` skill |
+| Shot planning, AI video prompts, "cinematic" | `shot-director`; stills → film: `still-to-film` |
+| Blender scenes and camera moves | `blockout-to-ai-video`, `blender-camera-moves` |
+| Vertical Shorts/Reels | `tilksweb-short-video` |
+| Scripts, titles, thumbnails, hooks | `vidIQ:vidiq-packaging-studio`; keywords: `vidIQ:vidiq-youtube-seo` |
+| Websites and pages | `tilksweb-design-system`, then `impeccable` or `frontend-design`, then `web-design-guidelines` |
+| Any TilksWeb visual (PDF, thumbnail, graphic, 3D) | `tilksweb-design-system` first |
+| A new skill or a change to one | `skill-creator` |
+
+Two duties every time:
+1. **At the start**, tell the owner in one line which skills you are using.
+2. **At delivery**, list the skills that were actually applied. If one was skipped, say why.
+Third-party material the owner shares is classified (1) into an owner skill, (2) ideas in `docs/LEARNING_LIBRARY.md`, or (3) not suitable — check that file before similar work.
+
+## Generated media rules (owner-adopted from the RoboNuggets /generate guide, 2026-12-15)
+Applies to any image, video, voice, music or SFX made with an AI service (Higgsfield, ElevenLabs, vidIQ, Suno or others).
+- Quote model, length/resolution and expected credits or price first; wait for the owner's explicit yes. One yes = one run.
+- Draft on the cheapest capable option; rerun on a premium model only for the version the owner picks.
+- Never describe a logo, face or product in words when the real file exists: pass the real reference file. Missing → ask.
+- Save every output flat into one generations folder per project (outside this public repo), named `{project}_{description}_{YYYYMMDD-HHMM}.{ext}`, with reference files in `generations/refs/`.
+- Next to every output write a sidecar `.json` with the same base name: service, model, full prompt, refs used, settings, credits, date. So any file can be remade or explained later.
