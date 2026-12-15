@@ -247,3 +247,4 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
   - The floating "Book a call" button lost its flame; it is now an orange circle with a dark centre.
 - **Verified:** checked locally at 22 px (nav) and 88 px on the homepage and /call. There is no white i-dot showing and no overlap with the "t".
 - **Follow-up:** update the tilksweb-design-system skill. It still says "flame mark after the wordmark" and should say "ember dot on the i". The Phosphor icon swap is still open on this branch.
+- **Owner decision (2026-12-15):** no Pexels photos or video strips on the homepage. The contrast-images idea is dropped; do not add stock imagery unless the owner asks again.
