@@ -248,3 +248,20 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - **Verified:** checked locally at 22 px (nav) and 88 px on the homepage and /call. There is no white i-dot showing and no overlap with the "t".
 - **Follow-up:** update the tilksweb-design-system skill. It still says "flame mark after the wordmark" and should say "ember dot on the i". The Phosphor icon swap is still open on this branch.
 - **Owner decision (2026-12-15):** no Pexels photos or video strips on the homepage. The contrast-images idea is dropped; do not add stock imagery unless the owner asks again.
+
+## 2026-12-15 — Phosphor icons + design-system skill update (branch `homepage-followups`)
+- Owner said "dari" (do it), which covered the icon swap and its download and the skill update.
+- `@phosphor-icons/core@2.1.1` (MIT) was installed into a temp folder outside the repo; only the SVG paths are in the page.
+- **Homepage icons:** all 13 hand-drawn section icons replaced by Phosphor Light:
+  - How it works: notepad, tree-structure, check-circle.
+  - Tasks grid: envelope-simple, chat-text, receipt, calendar-check, chart-bar, table, phone-call, megaphone, cooking-pot, dots-three.
+  - The checklist bullet (check-circle fill) and the accordion caret (caret-down bold) are now Phosphor SVGs used as base64 CSS masks.
+- **Verified locally:** the accordion, steps, task grid and checklist all render in fire colour, with no square fallbacks.
+- **Skill update:** the `tilksweb-design-system` skill (account-synced copy at `~/.claude/skills/synced/.../tilksweb-design-system/SKILL.md`) now records:
+  - the ember-on-i logo (never a flame);
+  - the new homepage layout and the dashed pill CTA;
+  - no stock imagery on the homepage;
+  - how Phosphor is used on the site;
+  - the new hero size.
+- The synced copy may be overwritten by the claude.ai sync. If so, the same text must be saved in claude.ai.
+- **Still open for the owner:** one real test booking on /call to confirm the Meet link.
