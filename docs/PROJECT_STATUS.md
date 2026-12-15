@@ -173,3 +173,16 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Rule agreed: no new channel/topic until one video is published. Focus: TilksWeb EP01 "5 Claude Code Skills".
 - Idea parking (not approved for production): occult/mystery channel — research after EP01 is published.
 - Filming constraint: no proper lighting until ring light / home next week. Plan: record screen (OBS) + voice now; face-cam clips later (face cam is ~5% of screen time in the reference style).
+
+## 2026-12-15 — /call booking page (branch `call-booking-page`)
+- Owner direction (interview with Claude Code, supersedes the "Google Calendar appointment schedule, Mon–Thu 13–18" note and the "no sales calls" line above): free 15-minute calls for **both** clients and learners, booked through **Cal.com** (free plan; Google Calendar appointment schedules allow only one booking page on a personal account). Google Meet for both. English only.
+- Cal.com account `cal.com/tilksweb` (calendar connected through the Google Workspace mailbox, Meet default, dark booking theme; custom brand colour needs the paid Teams plan, so the embed sets the orange instead):
+  - `tilksweb/build` "Get something built": schedule "Clients" Mon–Thu 14:00–18:00 Europe/Berlin (= Oslo time), 10 min buffer after, 12 h minimum notice. Questions: "What would you like automated?" (required), "Company or website" (optional), "Budget range" (optional: Under €500 / €500–2,000 / €2,000+ / Not sure yet).
+  - `tilksweb/learn` "Get help learning": schedule "Learners" Thu 14:00–18:00, same buffer and notice, max 3 bookings per week. Question: "What are you stuck on?" (required).
+  - Default 15/30 min and Secret event types hidden.
+- `public/call/index.html`: new page (dark site style, founder photo, two cards, "what happens next", privacy note). Cal.com popup embed is loaded only on the first click (no third-party code before that); without JS or if cal.com fails, buttons open the booking page in a new tab.
+- `public/index.html`: "Book a call" in the nav (desktop), "Book a free 15-min call" button in #build, privacy section 3 mentions the call page, new section 6 "Booking a call" (Cal.com + Google Calendar/Meet, Art. 6(1)(b), US transfers, booking data deleted 12 months after the call unless a project starts), later sections renumbered.
+- `public/privacy.html` (old restaurant-era policy with rusty@) now redirects to `/#privacy`; contact address everywhere is info@tilksweb.com (owner choice).
+- Verified locally (python http.server): /call desktop and 375 px layout, both popups open with correct event, slots and Meet; no console errors; homepage #build button at 375 px.
+- Not verified: Cloudflare preview and live deploy (after PR merge); a real end-to-end test booking (owner).
+- Open: Thursday is shared by client and learner slots and Friday has no slots, as set by the owner; check this is intended.
