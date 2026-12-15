@@ -149,3 +149,8 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Files: public/guides/tilksweb-guide-01-ki-agent.pdf (6 pages), public/guides/tilksweb-ki-agent-vorlage.json (import-tested in local n8n).
 - Datenschutz section 5 added (consent, confirmation mail before any newsletter, withdrawal). Open: no email sending/double opt-in yet — do not send marketing mail until a confirmation + unsubscribe flow exists.
 - Pattern for next videos: add an entry to GUIDES in functions/api/guide.js + /<slug>/ page + PDF.
+
+## 2026-12-15 — TILKSWEB EP01 v2 polish (owner: "looks cheap" → fix everything)
+- Video v2: Phosphor icon set (MIT) instead of emoji, warm animated background + grain/vignette, browser-frame with 3D tilt for n8n screens, blur motion on entrances, dark caption bar. Audio: ElevenLabs music (120 s instrumental, loop-crossfaded, ducked under voice) + 6 SFX (whoosh, click, pop, impact, typing, ding) — 948 credits, owner-approved; reusable for all videos (kept outside repo).
+- Owner verdict on v2: "ok for the first video".
+- /agent page redesigned (gradient/glow, icon list, floating PDF cover, gradient CTA, trust line, mobile layout checked at 390 px); PDF cover redesigned (tilted n8n screenshot). Live form submission still to be tested by owner.
