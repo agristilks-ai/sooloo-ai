@@ -185,4 +185,4 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - `public/privacy.html` (old restaurant-era policy with rusty@) now redirects to `/#privacy`; contact address everywhere is info@tilksweb.com (owner choice).
 - Verified locally (python http.server): /call desktop and 375 px layout, both popups open with correct event, slots and Meet; no console errors; homepage #build button at 375 px.
 - Not verified: Cloudflare preview and live deploy (after PR merge); a real end-to-end test booking (owner).
-- Open: Thursday is shared by client and learner slots and Friday has no slots, as set by the owner; check this is intended.
+- Owner confirmed (2026-12-15): Thursday shared by client and learner slots and no Friday slots is intended.
