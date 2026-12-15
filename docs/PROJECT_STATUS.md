@@ -186,3 +186,28 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Verified locally (python http.server): /call desktop and 375 px layout, both popups open with correct event, slots and Meet; no console errors; homepage #build button at 375 px.
 - Not verified: Cloudflare preview and live deploy (after PR merge); a real end-to-end test booking (owner).
 - Owner confirmed (2026-12-15): Thursday shared by client and learner slots and no Friday slots is intended.
+
+## 2026-12-15 — Homepage layout v2 (branch `home-layout-v2`, not merged)
+
+**Owner direction:** rebuild the homepage with the section layout of the reference site shiney.ai. Keep all tilksweb colours, images and the logo unchanged; change only the layout.
+
+**What changed (`public/index.html`):**
+- Hero is now centred, with an all-caps headline and a dashed "Book a free 15-min call" pill.
+- New "AI can take work off your plate" section: the animated workflow plus an accordion.
+- New time calculator: sliders for times/day, minutes and people, giving hours per month. It is the visitor's own estimate and makes no performance claims.
+- "How it works": 3 numbered steps.
+- Full-width orange community band.
+- "Tasks people hand to AI first" icon grid.
+- YouTube, templates and blog are kept, restyled.
+- "Why work with tilksweb" checklist.
+- About (photo kept), final call CTA, and a floating "Book a call" button.
+- The sticky 4-step scroll film was removed; its content is covered by the workflow and the steps.
+- Legal notice and privacy text are unchanged.
+
+**Branch base:** built on top of `call-booking-page` (PR #11), so the /call links stay intact.
+
+**Verified:** checked locally on desktop at 1536px and mobile at 375px. All sections render, there is no horizontal overflow, and the calculator updates.
+
+**Reference recorded:** shiney.ai is a US SaaS for "lead reactivation". An AI texts and then calls old or lost leads over SMS and voice, and books meetings. It targets home services and e-commerce and is priced on results. The idea is noted only as an idea. Building it as a client service would conflict with "no client agency pivot / no new niche without owner approval" and needs an explicit owner decision.
+
+**Next:** owner reviews the preview; merge PR #11 first, then this branch.
