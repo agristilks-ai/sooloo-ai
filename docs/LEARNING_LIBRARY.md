@@ -39,3 +39,10 @@ Owner-supplied curriculum, 2026-11-29. 25 resources; source estimates 20–30 ho
 - [Do Things That Don't Scale — Paul Graham](https://paulgraham.com/ds.html)
 
 Priority reading: AI Harness, How I Use LLMs, Deep Dive, AI Fluency, prompt tutorial and Do Things That Don't Scale. Consulting is background learning, not an approved business pivot.
+
+## Third-party Claude skills received (owner-shared 2026-12-15)
+Inspected only; no scripts run, nothing installed. Originals stay outside this public repo. Duplicate uploads (2 identical copies each of the outlier-script references and premium-website-factory) deduplicated.
+- **poppy-outlier-script** (SKILL.md + references: research, teardown, writing). Finds short-form posts at 10x+ their creator's baseline, tears down hook/structure/format, writes 5 script variations, blind-judges and picks one. Requires the paid Poppy MCP (not connected here; about 500–800 credits per run per the skill itself) and is written for another creator's setup. Reusable idea: the 10x-outlier → teardown → 5 variations → blind judge method can run on vidIQ (already connected) for TilksWeb scripts.
+- **claude-client-finder** (SKILL.md + 4 scripts). Scrapes Google Maps for local businesses with weak websites and outputs a CSV lead list. Its installer is macOS-only (Ego Lite browser download); owner uses Windows. It is an outbound-prospecting tool, which conflicts with the owner's stated no-cold-outreach / inbound-only direction — not adopted.
+- **premium-website-factory** (SKILL.md, prebuilt React/GSAP shell, presets, references). Turns a lead CSV into one demo site per lead and auto-hosts them on Hostinger through a Hostinger MCP tied to the original author's account. Same outreach use case as above — not adopted. Possibly reusable: its 9-section premium site structure and animation notes as design reference for TilksWeb/agency pages.
+Status: documented; owner decision pending on whether to adapt the outlier-script method to vidIQ.
