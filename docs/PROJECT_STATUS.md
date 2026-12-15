@@ -197,3 +197,9 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Verified locally (Playwright, 390 px and 1440 px): no JS errors, no horizontal overflow, no tap target under 24 px; screenshots checked.
 - New owner skill proposed: `tilksweb-design-system` (web look + video-graphics look + copy rules from a study of nicksaraev.com, liamottley.com, nateherk.com, morningside.ai, RoboNuggets Skool page). AGENTS.md routing updated.
 - Open: tone-of-voice skill needs 5 real owner scripts/recordings; mobile nav has no menu (only the Book a call button) — acceptable for now.
+
+## 2026-12-15 — TilksWeb Instagram carousel pipeline (following the owner-supplied Albert transcript, free tools)
+- Instagram @tilksweb created by owner (Creator) and connected to vidIQ (oauth, canPublish true). Owner allowed pbs.twimg.com and mcp.vidiq.com for the workspace.
+- Steps done: (1) X research in owner's signed-in built-in browser, 10 → 5 topics; (2) 5 carousel scripts from original sources, facts checked (unconfirmed "43,000 agents" replaced by Anthropic's official 6× agent-hours figure); (3) hooks rewritten from a vidIQ Instagram outlier study (~5 credits; outliers were Reels, not carousels); (4) images from source posts on X with credit; (5) 5 carousels (34 slides, 1080×1350, dark + orange) rendered locally with HTML/Playwright. Poppy (used in the transcript) not adopted: annual plan only.
+- (6) Claude widgets carousel (7 slides) drafted via vidIQ and published on owner's explicit "yes" (postId d78dc08c-…); status still "submitted" in vidIQ's queue at last check — confirm the live link next session.
+- Next: owner reviews remaining 4 carousels; then steps 7–8 of the transcript (turn the workflow into a skill, daily scheduled run with owner approval before each post). Private working files stay outside the repo.
