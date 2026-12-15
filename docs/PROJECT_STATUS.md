@@ -135,3 +135,10 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - This is a documentation and owner-reported channel setup checkpoint, not an API verification, monetization check, video production or deployment. Exact handles and channel IDs remain unverified. Next channel task: prepare original brand identity for the two launch-priority channels while continuing the existing local video pilot; no additional channel creation or paid tooling is required by this update.
 
 - 2026-11-30: Owner explicitly made cinematic visual quality mandatory for all active channels and public visual assets. Added cross-channel standard to Master Plan, AGENTS.md, CLAUDE.md and final production QC in the SOP. This is a documentation update only; no new assets, software functionality, video quality result, production test or paid usage is claimed. The next local production pilot remains unchanged.
+
+## 2026-12-15 — TILKSWEB DE EP01 (n8n KI-Agent) full draft cut
+- Script v2 rewritten for pacing after studying two top German AI tutorials (demo-first hook, open loop, 4-step roadmap, mini-payoffs, live test, CTA). ~700 words.
+- Voiceover: ElevenLabs "TILKSWEB Stimme" (eleven_v4, de), 4:48, 2,226 credits (owner-approved).
+- Edit: HTML motion-graphics + real local n8n screenshots (canvas, node panels, real published form + real submissions), camera moves, highlights, cursor, karaoke captions, synthetic SFX; 1080p25, 4:48. Resolve bundle (FCPXML + media) delivered to owner.
+- Limitation: the agent's answers/sheet row in the test section are visualised, not a live run (no OpenAI/Google credentials connected). Red credential warnings visible on two nodes. No background music yet.
+- Status: draft delivered, awaiting owner review. Next: owner feedback; real run once owner connects OpenAI key; music; Skool + template before publishing (CTA).
