@@ -210,6 +210,6 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 
 **Reference recorded:** shiney.ai is a US SaaS for "lead reactivation". An AI texts and then calls old or lost leads over SMS and voice, and books meetings. It targets home services and e-commerce and is priced on results. The idea is noted only as an idea. Building it as a client service would conflict with "no client agency pivot / no new niche without owner approval" and needs an explicit owner decision.
 
-**Next:** owner reviews the preview; merge PR #11 first, then this branch.
+**Next:** owner approved the preview ("der"). PR #12 opened; owner merges it to go live. Note: PR #11 commits are already in `main`, and tilksweb.com/call returned 200 on 2026-12-15.
 
 **Idea parked (owner decision 2026-12-15): referral programme.** Reference: shiney.ai/referral, which pays partners 10–20% recurring on every appointment or sale from a referred company. Its income figures are unverified marketing claims. Owner chose not to add a referral programme now. Revisit once "Done for you" has real clients and a known project price. Preferred shape at that point: "refer a business, get X% of the first project", with sign-up by email or form and no income promises.
