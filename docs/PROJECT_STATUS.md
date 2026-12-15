@@ -187,6 +187,33 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Not verified: Cloudflare preview and live deploy (after PR merge); a real end-to-end test booking (owner).
 - Owner confirmed (2026-12-15): Thursday shared by client and learner slots and no Friday slots is intended.
 
+## 2026-12-15 — Homepage layout v2 (branch `home-layout-v2`, not merged)
+
+**Owner direction:** rebuild the homepage with the section layout of the reference site shiney.ai. Keep all tilksweb colours, images and the logo unchanged; change only the layout.
+
+**What changed (`public/index.html`):**
+- Hero is now centred, with an all-caps headline and a dashed "Book a free 15-min call" pill.
+- New "AI can take work off your plate" section: the animated workflow plus an accordion.
+- New time calculator: sliders for times/day, minutes and people, giving hours per month. It is the visitor's own estimate and makes no performance claims.
+- "How it works": 3 numbered steps.
+- Full-width orange community band.
+- "Tasks people hand to AI first" icon grid.
+- YouTube, templates and blog are kept, restyled.
+- "Why work with tilksweb" checklist.
+- About (photo kept), final call CTA, and a floating "Book a call" button.
+- The sticky 4-step scroll film was removed; its content is covered by the workflow and the steps.
+- Legal notice and privacy text are unchanged.
+
+**Branch base:** built on top of `call-booking-page` (PR #11), so the /call links stay intact.
+
+**Verified:** checked locally on desktop at 1536px and mobile at 375px. All sections render, there is no horizontal overflow, and the calculator updates.
+
+**Reference recorded:** shiney.ai is a US SaaS for "lead reactivation". An AI texts and then calls old or lost leads over SMS and voice, and books meetings. It targets home services and e-commerce and is priced on results. The idea is noted only as an idea. Building it as a client service would conflict with "no client agency pivot / no new niche without owner approval" and needs an explicit owner decision.
+
+**Next:** owner approved the preview ("der"). PR #12 opened; owner merges it to go live. Note: PR #11 commits are already in `main`, and tilksweb.com/call returned 200 on 2026-12-15.
+
+**Idea parked (owner decision 2026-12-15): referral programme.** Reference: shiney.ai/referral, which pays partners 10–20% recurring on every appointment or sale from a referred company. Its income figures are unverified marketing claims. Owner chose not to add a referral programme now. Revisit once "Done for you" has real clients and a known project price. Preferred shape at that point: "refer a business, get X% of the first project", with sign-up by email or form and no income promises.
+
 ## 2026-12-15 — Edit skill proposed: tilksweb-screen-share-edit
 - Owner asked that shared third-party skills actually get used. Proposed one owner skill (account-level, SKILL.md only) combining the useful rules of youtube-premium-edit (screen card + face card layout, last-take-wins cut, zoom/mark speed limits, 4 s pace gate, privacy frosting, sound ducking/loudness, render colour tags) with the approved TilksWeb look and our free local pipeline. Status: shown to owner for saving; not verified as saved.
 - Rule agreed for future incoming material: each item is classified as (1) into an owner skill, (2) ideas/notes, or (3) not suitable, with the reason.
