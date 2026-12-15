@@ -154,3 +154,8 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Video v2: Phosphor icon set (MIT) instead of emoji, warm animated background + grain/vignette, browser-frame with 3D tilt for n8n screens, blur motion on entrances, dark caption bar. Audio: ElevenLabs music (120 s instrumental, loop-crossfaded, ducked under voice) + 6 SFX (whoosh, click, pop, impact, typing, ding) — 948 credits, owner-approved; reusable for all videos (kept outside repo).
 - Owner verdict on v2: "ok for the first video".
 - /agent page redesigned (gradient/glow, icon list, floating PDF cover, gradient CTA, trust line, mobile layout checked at 390 px); PDF cover redesigned (tilted n8n screenshot). Live form submission still to be tested by owner.
+
+## 2026-12-15 07:28 — OWNER DIRECTION CHANGE (TILKSWEB YouTube)
+- Latest explicit owner direction (overrides the German faceless plan from 2026-12-14/15): channel content in **English**, **owner narrates with his own voice**, **face cam in a corner** over screen/graphics, **expert-style tutorials**, topic widened to **everything AI** (tools, agents, automations).
+- German EP01 assets (script, ElevenLabs voice, v2 edit, /agent German lead page + PDF) are kept as reference; reusable: edit pipeline, icon set, music + SFX pack, n8n demo workflow/screens, lead-magnet mechanism (D1 guide_leads).
+- Next: English EP01 script written for the owner to read (teleprompter-friendly), owner records face + voice, Claude builds screen/graphics edit with face-cam corner; then English lead page + PDF.
