@@ -168,3 +168,8 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - `public/agent/index.html`: only links updated to the new anchors; page itself is still the German guide (needs an English guide/cheat sheet before translating).
 - Verified locally: no German strings left, no JS errors, desktop hero screenshot OK.
 - Not done yet: "Book a free 15-min call" button (waiting for owner's Google Calendar booking link); English lead page + PDF.
+
+## 2026-12-15 — Owner decision: finish TilksWeb EP01 first
+- Rule agreed: no new channel/topic until one video is published. Focus: TilksWeb EP01 "5 Claude Code Skills".
+- Idea parking (not approved for production): occult/mystery channel — research after EP01 is published.
+- Filming constraint: no proper lighting until ring light / home next week. Plan: record screen (OBS) + voice now; face-cam clips later (face cam is ~5% of screen time in the reference style).
