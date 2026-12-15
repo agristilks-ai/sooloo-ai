@@ -1,0 +1,68 @@
+"""TilksWeb Instagram carousel builder (1080x1350, dark + fire).
+
+Usage in a deck script:
+    import sys; sys.path.insert(0, 'tools/carousel'); from carousel import *
+    build('2026-12-16-topic', [cover('BRAND','hook',img_path,'Image: @x on X'), text(...), lst(...), end(...)])
+Writes WORK/<name>/01.jpg..NN.jpg (WORK defaults to /tmp/carousel, outside the public repo).
+Needs: pip install playwright && playwright install chromium; npm i @phosphor-icons/core in ICON_ROOT.
+"""
+import os, subprocess
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
+FONTDIR = os.path.join(REPO, 'public', 'fonts')
+WORK = os.environ.get('CAROUSEL_WORK', '/tmp/carousel')
+ICON_ROOT = os.environ.get('ICON_ROOT', '/tmp/icons')
+A = f'{ICON_ROOT}/node_modules/@phosphor-icons/core/assets'
+
+def _icons():
+    if not os.path.isdir(A):
+        os.makedirs(ICON_ROOT, exist_ok=True)
+        subprocess.run(['npm', 'i', '--silent', '@phosphor-icons/core'], cwd=ICON_ROOT, check=True)
+
+def ic(n, size=48, color='#ff8a2b'):
+    _icons()
+    s = open(f'{A}/fill/{n}-fill.svg').read()
+    return s.replace('<svg ', f'<svg width="{size}" height="{size}" fill="{color}" style="flex:none" ', 1)
+
+def FOOT():
+    return '<div class="foot"><span>@tilksweb</span><span class="save">' + ic('bookmark-simple', 30, '#a49c92') + 'save for later</span></div>'
+
+def u(path):  # image path -> file URL
+    return 'file://' + os.path.abspath(path)
+
+def cover(brand, hook, image, credit):
+    return f'<div class="slide cover"><div class="cimg" style="background-image:url({u(image)})"></div><div class="shade"></div><div class="ctext"><div class="brand">{brand}</div><h1>{hook}</h1></div><div class="credit">{credit}</div>{FOOT()}</div>'
+
+def coverNum(brand, big, hook):
+    return f'<div class="slide cover"><div class="glow"></div><div class="ctext top"><div class="brand">{brand}</div><div class="bignum">{big}</div><h1>{hook}</h1></div>{FOOT()}</div>'
+
+def text(h, body, icon=None):
+    i = f'<div class="ticon">{ic(icon, 72)}</div>' if icon else ''
+    return f'<div class="slide">{i}<h2>{h}</h2><p class="body">{body}</p>{FOOT()}</div>'
+
+def pics(h, images, cap, credit):
+    p = ''.join(f'<div class="ph" style="background-image:url({u(x)})"></div>' for x in images)
+    return f'<div class="slide"><h2 class="sm">{h}</h2><div class="phs">{p}</div><p class="cap">{cap}</p><div class="credit in">{credit}</div>{FOOT()}</div>'
+
+def lst(h, items, src=''):
+    r = ''.join(f'<div class="li">{ic(a, 48)}<span>{t}</span></div>' for a, t in items)
+    s = f'<p class="src">{src}</p>' if src else ''
+    return f'<div class="slide"><h2>{h}</h2><div class="lis">{r}</div>{s}{FOOT()}</div>'
+
+def end(h, sub):
+    return f'<div class="slide end"><div class="glow"></div><h2>{h}</h2><p class="endp">{sub}</p><div class="bm">{ic("bookmark-simple", 110)}<span>Save this for later</span></div>{FOOT()}</div>'
+
+def build(name, slides):
+    out = os.path.join(WORK, name); os.makedirs(out, exist_ok=True)
+    css = open(os.path.join(HERE, 'style.css')).read().replace('FONTDIR', 'file://' + FONTDIR)
+    html = os.path.join(out, 'index.html')
+    open(html, 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(slides)}</body></html>')
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1350})
+        pg.goto('file://' + html); pg.wait_for_timeout(500)
+        for i, el in enumerate(pg.query_selector_all('.slide'), 1):
+            el.screenshot(path=os.path.join(out, f'{i:02d}.jpg'), type='jpeg', quality=92)
+        b.close()
+    print(out, len(slides), 'slides')
+    return out

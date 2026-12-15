@@ -203,3 +203,9 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Steps done: (1) X research in owner's signed-in built-in browser, 10 → 5 topics; (2) 5 carousel scripts from original sources, facts checked (unconfirmed "43,000 agents" replaced by Anthropic's official 6× agent-hours figure); (3) hooks rewritten from a vidIQ Instagram outlier study (~5 credits; outliers were Reels, not carousels); (4) images from source posts on X with credit; (5) 5 carousels (34 slides, 1080×1350, dark + orange) rendered locally with HTML/Playwright. Poppy (used in the transcript) not adopted: annual plan only.
 - (6) Claude widgets carousel (7 slides) drafted via vidIQ and published on owner's explicit "yes" (postId d78dc08c-…); status still "submitted" in vidIQ's queue at last check — confirm the live link next session.
 - Next: owner reviews remaining 4 carousels; then steps 7–8 of the transcript (turn the workflow into a skill, daily scheduled run with owner approval before each post). Private working files stay outside the repo.
+
+## 2026-12-15 — Instagram daily carousels
+- First carousel LIVE: Claude widgets — https://www.instagram.com/p/Dg-o0UhCQKt/
+- Drafts in vidIQ (awaiting owner yes): Skydive (15 Dec 21:00), Vite CVE (16 Dec 09:00), Anthropic 6x (16 Dec 18:00), Trainer app (17 Dec 09:00).
+- Owner instruction: check X every day, ≥2 carousels/day. Runbook: docs/content/DAILY_CAROUSELS.md; builder: tools/carousel/carousel.py (tested, renders 1080x1350 JPEG).
+- Posted / drafted topics: claude-widgets, chatgpt-skydive, vite-cve-2026-140097, anthropic-agent-hours, trainer-zero-code-app.
