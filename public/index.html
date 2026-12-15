@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="description" content="Lerne KI-Automationen mit n8n Schritt für Schritt, ohne Code. Videos, Vorlagen, Blog und kostenlose Community. Oder lass die Automation für dich bauen.">
+<meta name="description" content="Learn AI step by step, even if you can't code: Claude, n8n and AI agents explained on real projects. Videos, templates, free guides. Or let us build the automation for you.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>tilksweb – KI-Automationen ohne Code</title>
+<title>tilksweb – AI automation, even if you can't code</title>
 <link rel="icon" href="/favicon.svg">
-<meta name="claude:search" content="Deutschsprachige Website für tilksweb: KI-Automationen mit n8n lernen, ohne Code. Dunkle, kinematografische Seite mit animiertem Workflow, YouTube-Serie, Vorlagen, Blog mit Affiliate-Hinweis, kostenloser Community und Kontakt per E-Mail. Ähnlich einer Landingpage eines Tech-YouTube-Kanals.">
+<meta name="claude:search" content="English website for tilksweb: learn AI tools like Claude and n8n without coding. Dark cinematic page with animated workflow, YouTube series, templates, blog with affiliate notice, free community and email contact.">
 <style>
 @font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(/fonts/figtree-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2')}
@@ -42,8 +42,8 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 </style>
 <nav id="nav"><div class="wrap">
 <a class="logo" href="#top" aria-label="tilksweb">tilksweb<svg viewBox="0 0 20 26"><path fill="#ff8a2b" d="M10.6 0c.8 4.4 7.9 7.3 7.9 15.3C18.5 21.6 14.7 26 9.7 26 4.8 26 1 22.3 1 17.2c0-3.7 2-6.2 3.6-8.2.3 1.8 1 2.9 2.1 3.5C6.5 8 7.4 3.3 10.6 0z"/></svg></a>
-<ul><li><a href="#lernen">Lernen</a></li><li><a href="#vorlagen">Vorlagen</a></li><li><a href="#blog">Blog</a></li><li><a href="#community">Community</a></li><li><a href="#bauen">Für dich bauen</a></li></ul>
-<a class="btn" style="min-height:40px;padding:0 18px;font-size:15px" href="#community">Kostenlos beitreten</a>
+<ul><li><a href="#learn">Learn</a></li><li><a href="#templates">Templates</a></li><li><a href="#blog">Blog</a></li><li><a href="#community">Community</a></li><li><a href="#build">Done for you</a></li></ul>
+<a class="btn" style="min-height:40px;padding:0 18px;font-size:15px" href="#community">Join free</a>
 </div></nav>
 
 <style>
@@ -77,12 +77,12 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 <canvas id="embers" aria-hidden="true"></canvas>
 <div class="wrap hgrid">
 <div>
-<h1>KI-Automationen, die für dich arbeiten.</h1>
-<p>Lerne Schritt für Schritt, wie du mit n8n und KI wiederkehrende Arbeit abgibst. Ohne Code, ohne Fachchinesisch. Und wenn du keine Zeit hast, bauen wir die Automation für dich.</p>
-<div class="cta"><a class="btn" href="#lernen">▶ Zur Videoserie</a><a class="btn ghost" href="#community">Kostenlose Community</a></div>
+<h1>AI that works for you.</h1>
+<p>Learn step by step how to hand repetitive work to AI with Claude, n8n and agents. No code, no jargon, real projects. And if you have no time, we build it for you.</p>
+<div class="cta"><a class="btn" href="#learn">▶ Watch the series</a><a class="btn ghost" href="#community">Free community</a></div>
 </div>
-<div class="screen" aria-label="Animierter KI-Workflow: Formular, KI-Agent, Tabelle, Gmail">
-<div class="bar"><i></i><i></i><i></i><span>workflow · kundenanfrage</span></div>
+<div class="screen" aria-label="Animated AI workflow: form, AI agent, sheet, Gmail">
+<div class="bar"><i></i><i></i><i></i><span>workflow · customer inquiry</span></div>
 <svg viewBox="0 0 560 300">
 <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1d1f22"/></pattern></defs>
 <rect width="560" height="300" fill="url(#dots)"/>
@@ -90,13 +90,13 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 <path id="w2" class="wire" d="M345 110 C380 110,385 150,420 150"/><path class="flow" d="M345 110 C380 110,385 150,420 150"/>
 <path class="wire" d="M280 140 L280 200"/><path class="flow" d="M280 140 L280 200"/>
 <circle r="4" fill="#ffb36b"><animateMotion dur="2.4s" repeatCount="indefinite" path="M140 150 C175 150,180 110,215 110 L345 110 C380 110,385 150,420 150"/></circle>
-<g class="node" id="n1"><rect x="20" y="122" width="120" height="56" rx="10"/><text x="36" y="146">Formular</text><text class="s" x="36" y="164">neue Anfrage</text></g>
-<g class="node" id="n2"><rect x="215" y="80" width="130" height="60" rx="10"/><text x="231" y="105">KI-Agent</text><text class="s" x="231" y="123">liest &amp; sortiert</text></g>
-<g class="node" id="n3"><rect x="225" y="200" width="110" height="50" rx="10"/><text x="241" y="222">Tabelle</text><text class="s" x="241" y="238">speichert</text></g>
-<g class="node" id="n4"><rect x="420" y="122" width="120" height="56" rx="10"/><text x="436" y="146">Gmail</text><text class="s" x="436" y="164">antwortet</text></g>
+<g class="node" id="n1"><rect x="20" y="122" width="120" height="56" rx="10"/><text x="36" y="146">Form</text><text class="s" x="36" y="164">new inquiry</text></g>
+<g class="node" id="n2"><rect x="215" y="80" width="130" height="60" rx="10"/><text x="231" y="105">AI agent</text><text class="s" x="231" y="123">reads &amp; sorts</text></g>
+<g class="node" id="n3"><rect x="225" y="200" width="110" height="50" rx="10"/><text x="241" y="222">Sheet</text><text class="s" x="241" y="238">saves</text></g>
+<g class="node" id="n4"><rect x="420" y="122" width="120" height="56" rx="10"/><text x="436" y="146">Gmail</text><text class="s" x="436" y="164">replies</text></g>
 <g class="cursor"><path d="M0 0 L0 16 L4 12 L8 20 L11 18 L7 11 L13 11 Z" fill="#f4eee6" stroke="#060708"/></g>
 </svg>
-<div class="live"><b></b><span id="log">Workflow läuft …</span></div>
+<div class="live"><b></b><span id="log">Workflow running …</span></div>
 </div>
 </div>
 </header>
@@ -122,19 +122,19 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 <section class="film" id="film">
 <div class="stick"><div class="wrap fgrid">
 <div>
-<h2>Dein erster Agent in vier Schritten.</h2>
+<h2>Your first agent in four steps.</h2>
 <ol class="steps" id="steps">
-<li><b>Auslöser</b>Ein Formular startet den Ablauf.</li>
-<li><b>KI-Agent</b>Er liest die Anfrage und versteht sie.</li>
-<li><b>Werkzeug</b>Er trägt alles selbst in die Tabelle ein.</li>
-<li><b>Test</b>Ein Klick, alles grün, fertig.</li>
+<li><b>Trigger</b>A form starts the flow.</li>
+<li><b>AI agent</b>It reads the request and understands it.</li>
+<li><b>Tool</b>It fills in the sheet by itself.</li>
+<li><b>Test</b>One click, all green, done.</li>
 </ol>
 </div>
 <div class="stage" id="stage"><div class="big" id="big">1</div>
-<div class="card"><small>Schritt 1</small><h3>On form submission</h3><p>Name, E-Mail und Anfrage. Mehr braucht dein Formular nicht.</p></div>
-<div class="card"><small>Schritt 2</small><h3>„Du bist ein Assistent …“</h3><p>Eine klare Anweisung auf Deutsch ersetzt jede Zeile Code.</p></div>
-<div class="card"><small>Schritt 3</small><h3>Google Sheets · Append Row</h3><p>Der Agent füllt jede Spalte selbst aus.</p></div>
-<div class="card"><small>Schritt 4</small><h3>✓ Kategorie: Angebot</h3><p>Neue Zeile, fertiger Antwortentwurf. Dein Agent läuft.</p></div>
+<div class="card"><small>Step 1</small><h3>On form submission</h3><p>Name, email and message. That's all your form needs.</p></div>
+<div class="card"><small>Step 2</small><h3>“You are an assistant …”</h3><p>One clear instruction in plain English replaces every line of code.</p></div>
+<div class="card"><small>Step 3</small><h3>Google Sheets · Append Row</h3><p>The agent fills in every column itself.</p></div>
+<div class="card"><small>Step 4</small><h3>✓ Category: Quote</h3><p>New row, reply draft ready. Your agent is live.</p></div>
 <div class="prog" id="prog"></div>
 </div>
 </div></div>
@@ -154,11 +154,11 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 .vid h3{font-family:Figtree;font-weight:600;font-size:17px;margin:14px 0 4px;line-height:1.3}
 .vid p{margin:0;color:var(--mut);font-size:14px}
 </style>
-<section class="sec" id="lernen"><div class="wrap">
-<h2 class="reveal">Lernen auf YouTube. Jede Woche ein Schritt.</h2>
-<p class="lead reveal">Eine Serie, die aufeinander aufbaut. Du siehst jeden Klick auf dem Bildschirm und baust direkt mit.</p>
+<section class="sec" id="learn"><div class="wrap">
+<h2 class="reveal">Learn on YouTube. One step a week.</h2>
+<p class="lead reveal">A series that builds on itself. I test every tool on a real project, so you see every click, every result and every mistake.</p>
 <div class="vids" id="vids"></div>
-<p style="color:var(--mut);font-size:13px;margin-top:18px">Die Folgen erscheinen nacheinander.</p>
+<p style="color:var(--mut);font-size:13px;margin-top:18px">Episodes are released one by one.</p>
 </div></section>
 
 <style>
@@ -172,9 +172,9 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 .tpl p{color:var(--mut);font-size:15px;margin:8px 0 16px}
 .tag{font-size:13px;color:var(--glow);font-weight:600}
 </style>
-<section class="sec alt" id="vorlagen"><div class="wrap">
-<h2 class="reveal">Fertige Vorlagen zum Importieren.</h2>
-<p class="lead reveal">Zu jedem Video gibt es den fertigen n8n-Workflow. Importieren, Zugangsdaten eintragen, loslegen.</p>
+<section class="sec alt" id="templates"><div class="wrap">
+<h2 class="reveal">Ready-made templates.</h2>
+<p class="lead reveal">Every video comes with a free guide or a ready workflow. Import it, add your credentials, done.</p>
 <div class="tpls" id="tpls"></div>
 </div></section>
 
@@ -188,11 +188,11 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 .note b{color:var(--ink)}
 </style>
 <section class="sec" id="blog"><div class="wrap">
-<h2 class="reveal">Blog: Tools, Vergleiche, Anleitungen.</h2>
-<p class="lead reveal">Ausführliche Artikel zum Nachlesen. Ehrlich, mit eigenen Screenshots und eigenen Schritten.</p>
+<h2 class="reveal">Blog: tools, comparisons, how-tos.</h2>
+<p class="lead reveal">In-depth articles to read at your own pace. Honest, with my own screenshots and my own steps.</p>
 <div class="posts" id="posts"></div>
-<p style="color:var(--mut);font-size:13px;margin-top:18px">Geplante Artikel.</p>
-<div class="note"><b>Transparenz:</b> Manche Links im Blog sind Affiliate-Links und mit einem * markiert. Kaufst du darüber etwas, erhalten wir eine kleine Provision. Für dich ändert sich am Preis nichts.</div>
+<p style="color:var(--mut);font-size:13px;margin-top:18px">Planned articles.</p>
+<div class="note"><b>Transparency:</b> Some links in the blog are affiliate links and are marked with *. If you buy through them, we get a small commission. Your price stays the same.</div>
 </div></section>
 
 <style>
@@ -206,10 +206,10 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 .perks span{border:1px solid #3a3d42;border-radius:30px;padding:8px 16px;font-size:15px;background:#0b0c0ecc}
 </style>
 <section class="sec comm alt" id="community"><div class="wrap">
-<h2 class="reveal">Die tilksweb Community.<br>Kostenlos.</h2>
-<p class="reveal">Ein Ort für alle, die mit KI ihre Arbeit automatisieren wollen. Fragen stellen, Workflows teilen, gemeinsam weiterkommen.</p>
-<div class="perks"><span>Startkurs „Dein erster KI-Agent“</span><span>Erste Vorlagen gratis</span><span>Fragen &amp; Antworten</span></div>
-<a class="btn" href="#community">Community auf Skool · bald offen</a>
+<h2 class="reveal">The tilksweb community.<br>Free.</h2>
+<p class="reveal">A place for everyone who wants AI to take work off their plate. Ask questions, share workflows, grow together.</p>
+<div class="perks"><span>Starter course “Your first AI agent”</span><span>First templates free</span><span>Q&amp;A</span></div>
+<a class="btn" href="#community">Community on Skool · opening soon</a>
 </div></section>
 
 <style>
@@ -223,14 +223,14 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 .me .li{display:inline-flex;align-items:center;gap:8px;margin-top:16px;min-height:44px;padding:0 18px;border:1px solid #3a3d42;border-radius:24px;text-decoration:none;color:var(--ink);font-size:15px}.me .li:hover{border-color:var(--fire);color:var(--glow)}
 @media(max-width:700px){.me{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}}
 </style>
-<section class="sec alt" id="ueber"><div class="wrap me">
-<div class="ph reveal"><img src="/img/rusty-flint.jpg" alt="Agris Tilks, der Gründer von tilksweb"></div>
+<section class="sec alt" id="about"><div class="wrap me">
+<div class="ph reveal"><img src="/img/rusty-flint.jpg" alt="Agris Tilks, founder of tilksweb"></div>
 <div>
-<h2 class="reveal">Wer steckt dahinter?</h2>
-<p class="reveal">Ich bin Agris Tilks. Eigentlich bin ich Koch, kein Programmierer. Mit KI baue ich mir Schritt für Schritt ein eigenes digitales Business auf, öffentlich und ehrlich.</p>
-<p class="reveal">Alles, was ich dabei lerne, zeige ich dir hier: jeden Klick, jeden Fehler, jede Vorlage. Wenn ich das ohne Code schaffe, schaffst du es auch.</p>
+<h2 class="reveal">Who’s behind this?</h2>
+<p class="reveal">I’m Agris Tilks. I’m a chef, not a programmer. With AI I’m building my own digital business step by step, in public and honestly.</p>
+<p class="reveal">Everything I learn, I show you here: every click, every mistake, every template. If I can do it without code, so can you.</p>
 <div class="sig">Agris Tilks · tilksweb</div>
-<a class="li" href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener" aria-label="Agris Tilks auf LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+<a class="li" href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener" aria-label="Agris Tilks on LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
 </div>
 </div></section>
 
@@ -246,17 +246,17 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 .mail{font-size:clamp(22px,3vw,30px);font-family:Marcellus;color:var(--glow);word-break:break-all}
 @media(max-width:820px){.bgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec" id="bauen"><div class="wrap bgrid">
+<section class="sec" id="build"><div class="wrap bgrid">
 <div>
-<h2 class="reveal">Keine Zeit zum Selberbauen?</h2>
-<p class="lead reveal">Dann bauen wir die Automation für dich. Alles läuft schriftlich per E-Mail, ohne Verkaufsgespräch und ohne Druck.</p>
-<p style="color:var(--mut);margin:0 0 8px;font-size:15px">Schreib uns an</p>
-<a class="mail" href="mailto:info@tilksweb.com?subject=Automation%20f%C3%BCr%20mein%20Business">info@tilksweb.com</a>
+<h2 class="reveal">No time to build it yourself?</h2>
+<p class="lead reveal">Then we build the automation for you. Clear, honest, no pressure.</p>
+<p style="color:var(--mut);margin:0 0 8px;font-size:15px">Write to us at</p>
+<a class="mail" href="mailto:info@tilksweb.com?subject=Automation%20for%20my%20business">info@tilksweb.com</a>
 </div>
 <ol class="flow3">
-<li><b>Du beschreibst die Aufgabe</b><span>Ein paar Zeilen reichen: Was wiederholt sich jeden Tag, und wer macht es bisher?</span></li>
-<li><b>Wir schlagen eine Automation vor</b><span>Was sie kann, was sie kostet und was sie nicht kann. Wir starten erst, wenn du zustimmst.</span></li>
-<li><b>Wir bauen und testen mit dir</b><span>Du probierst sie an echter Arbeit aus, bevor sie live geht.</span></li>
+<li><b>You describe the task</b><span>A few lines are enough: what repeats every day, and who does it now?</span></li>
+<li><b>We propose an automation</b><span>What it can do, what it costs and what it can’t do. We only start when you agree.</span></li>
+<li><b>We build and test it with you</b><span>You try it on real work before it goes live.</span></li>
 </ol>
 </div></section>
 
@@ -269,38 +269,38 @@ nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--ink)}
 .legal p{color:#cfc7bc;margin:0 0 10px;font-size:16px}
 .legal .x{float:right;font-size:14px;color:var(--mut);text-decoration:none}
 </style>
-<section class="legal" id="impressum"><div class="wrap">
-<a class="x" href="#top">Schließen ✕</a>
-<h2>Impressum</h2>
-<h3>Angaben gemäß § 5 DDG</h3>
-<p>Agris Tilks Engelis<br>Kupravas iela 41-14<br>LV-1073 Riga, Lettland</p>
-<h3>Kontakt</h3>
-<p>E-Mail: info@tilksweb.com</p>
-<h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
-<p>Agris Tilks Engelis, Anschrift wie oben</p>
-<h3>Verbraucherstreitbeilegung</h3>
-<p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
-<h3>Haftung für Links</h3>
-<p>Diese Website enthält Links zu externen Seiten, auf deren Inhalte wir keinen Einfluss haben. Für diese Inhalte ist der jeweilige Anbieter verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.</p>
+<section class="legal" id="legal"><div class="wrap">
+<a class="x" href="#top">Close ✕</a>
+<h2>Legal notice</h2>
+<h3>Responsible for this website</h3>
+<p>Agris Tilks Engelis<br>Kupravas iela 41-14<br>LV-1073 Riga, Latvia</p>
+<h3>Contact</h3>
+<p>Email: info@tilksweb.com</p>
+<h3>Responsible for content</h3>
+<p>Agris Tilks Engelis, address as above</p>
+<h3>Consumer dispute resolution</h3>
+<p>We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.</p>
+<h3>Liability for links</h3>
+<p>This website contains links to external sites whose content we do not control. The respective provider is responsible for that content. If we become aware of any legal violation, we will remove such links immediately.</p>
 </div></section>
-<section class="legal" id="datenschutz"><div class="wrap">
-<a class="x" href="#top">Schließen ✕</a>
-<h2>Datenschutzerklärung</h2>
-<h3>1. Verantwortlicher</h3>
-<p>Agris Tilks Engelis, Kupravas iela 41-14, LV-1073 Riga, Lettland. E-Mail: info@tilksweb.com</p>
+<section class="legal" id="privacy"><div class="wrap">
+<a class="x" href="#top">Close ✕</a>
+<h2>Privacy policy</h2>
+<h3>1. Controller</h3>
+<p>Agris Tilks Engelis, Kupravas iela 41-14, LV-1073 Riga, Latvia. Email: info@tilksweb.com</p>
 <h3>2. Hosting</h3>
-<p>Diese Website wird bei Cloudflare gehostet. Beim Aufruf verarbeitet der Server technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite und Browsertyp. Das dient der sicheren und stabilen Auslieferung der Seite (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare kann Daten auch in den USA verarbeiten; die Übermittlung stützt sich auf das EU-US Data Privacy Framework bzw. EU-Standardvertragsklauseln.</p>
-<h3>3. Keine Cookies, kein Tracking</h3>
-<p>Wir setzen keine Cookies und keine Analyse- oder Werbetools ein. Schriftarten werden von unserem eigenen Server geladen.</p>
-<h3>4. Kontakt per E-Mail</h3>
-<p>Wenn du uns schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b und f DSGVO). Wir löschen sie, sobald sie dafür nicht mehr nötig sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
-<h3>5. Gratis-Guides und Vorlagen (E-Mail)</h3>
-<p>Wenn du einen Guide anforderst, speichern wir deine E-Mail-Adresse, den angeforderten Guide und den Zeitpunkt deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen die Adresse, um dir gelegentlich E-Mails zu neuen Guides und Videos zu schicken. Bevor wir dir solche E-Mails senden, bitten wir dich per E-Mail um eine Bestätigung. Du kannst deine Einwilligung jederzeit widerrufen – ein Klick auf den Abmeldelink oder eine kurze Nachricht an info@tilksweb.com genügt. Danach löschen wir deine Adresse. Gespeichert werden die Daten bei Cloudflare (siehe Hosting).</p>
-<h3>6. Externe Links und Affiliate-Links</h3>
-<p>Auf dieser Seite gibt es Links zu YouTube, Skool und anderen Anbietern. Erst wenn du einen Link anklickst, gelangst du auf deren Seiten; dort gelten deren Datenschutzbestimmungen. Affiliate-Links sind mit * markiert. Klickst du darauf, kann der Partner erfassen, dass du von unserer Seite kommst, um uns eine Provision zuzuordnen.</p>
-<h3>7. Deine Rechte</h3>
-<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib uns dazu an info@tilksweb.com. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der lettischen Datu valsts inspekcija oder der Behörde in deinem Land.</p>
-<p style="color:var(--mut);font-size:14px">Stand: Dezember 2026</p>
+<p>This website is hosted by Cloudflare. When you visit it, the server processes technically necessary data such as IP address, date and time, the page requested and browser type. This is needed to deliver the site securely and reliably (Art. 6(1)(f) GDPR). Cloudflare may also process data in the USA; such transfers rely on the EU-US Data Privacy Framework or EU Standard Contractual Clauses.</p>
+<h3>3. No cookies, no tracking</h3>
+<p>We use no cookies and no analytics or advertising tools. Fonts are loaded from our own server.</p>
+<h3>4. Contact by email</h3>
+<p>If you write to us, we process your details to answer your request (Art. 6(1)(b) and (f) GDPR). We delete them once they are no longer needed for that purpose and no legal retention obligations apply.</p>
+<h3>5. Free guides and templates (email)</h3>
+<p>If you request a guide, we store your email address, the guide requested and the time of your consent (Art. 6(1)(a) GDPR). We use the address to occasionally send you emails about new guides and videos. Before we send you such emails, we ask you to confirm by email. You can withdraw your consent at any time: one click on the unsubscribe link or a short message to info@tilksweb.com is enough. We then delete your address. The data is stored with Cloudflare (see Hosting).</p>
+<h3>6. External links and affiliate links</h3>
+<p>This site links to YouTube, Skool and other providers. Only when you click a link do you reach their sites, where their privacy policies apply. Affiliate links are marked with *. If you click one, the partner may record that you came from our site in order to credit us with a commission.</p>
+<h3>7. Your rights</h3>
+<p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). Write to us at info@tilksweb.com. You can also complain to a data protection authority, for example the Latvian Data State Inspectorate (Datu valsts inspekcija) or the authority in your country.</p>
+<p style="color:var(--mut);font-size:14px">Last updated: December 2026</p>
 </div></section>
 
 <style>
@@ -311,23 +311,23 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 </style>
 <footer><div class="wrap">
 <span>© 2026 tilksweb</span>
-<div style="display:flex;gap:22px;flex-wrap:wrap"><a href="#lernen">YouTube</a><a href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener">LinkedIn</a><a href="#community">Community</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div>
+<div style="display:flex;gap:22px;flex-wrap:wrap"><a href="#learn">YouTube</a><a href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener">LinkedIn</a><a href="#community">Community</a><a href="#legal">Legal notice</a><a href="#privacy">Privacy</a></div>
 </div></footer>
 
 <script>
 {
-const vids=[["1. AGENT","Teil 1","n8n für Anfänger: Dein erster KI-Agent in 8 Minuten","Formular, KI, Tabelle. Ohne Code."],
-["GMAIL","Teil 2","n8n + Gmail: Dein Agent beantwortet E-Mails","Der Agent aus Teil 1 schickt echte Antworten."],
-["GRATIS","Teil 3","Google AI Studio: Kostenlos mit Gemini starten","Ein Gehirn für deinen Agenten, ohne Kreditkarte."],
-["5 SÄTZE","Teil 4","Prompten auf Deutsch: 5 Sätze für bessere Antworten","Formeln zum Kopieren statt Theorie."]];
-document.getElementById('vids').innerHTML=vids.map(v=>`<a class="vid reveal" href="#lernen"><div class="thumb"><em>${v[1]} · bald</em><strong>${v[0]}</strong></div><h3>${v[2]}</h3><p>${v[3]}</p></a>`).join('');
-const tpls=[[["Formular","KI-Agent","Sheets"],"Kundenanfragen-Agent","Sortiert jede Anfrage und schreibt einen Antwortentwurf.","Kostenlos in der Community"],
-[["Gmail","KI-Agent","Gmail"],"E-Mail-Assistent","Liest neue Mails, schlägt Antworten vor und schickt sie auf Wunsch ab.","Bald"],
-[["Zeitplan","KI","E-Mail"],"Tagesbericht am Morgen","Fasst jeden Morgen das Wichtigste aus deinen Tools in einer Nachricht zusammen.","Bald"]];
+const vids=[["5 SKILLS","Episode 1","5 Claude Code Skills Worth Installing First (Even If You Can't Code)","I test each one on a real project and give an honest verdict."],
+["WEBSITE","Episode 2","Build a Website with Claude Code","From empty folder to a live site, step by step."],
+["1st AGENT","Episode 3","n8n for Beginners: Your First AI Agent","Form, AI, sheet. No code."],
+["GMAIL","Episode 4","An AI Agent That Answers Your Emails","The agent from episode 3 sends real replies."]];
+document.getElementById('vids').innerHTML=vids.map(v=>`<a class="vid reveal" href="#learn"><div class="thumb"><em>${v[1]} · soon</em><strong>${v[0]}</strong></div><h3>${v[2]}</h3><p>${v[3]}</p></a>`).join('');
+const tpls=[[["Form","AI agent","Sheets"],"Customer inquiry agent","Sorts every inquiry and drafts a reply.","Free in the community"],
+[["Claude","Skills","Project"],"Claude Code skills cheat sheet","The 5 skills from episode 1: what they do and how to install them.","Soon"],
+[["Gmail","AI agent","Gmail"],"Email assistant","Reads new emails, suggests replies and sends them when you say so.","Soon"]];
 document.getElementById('tpls').innerHTML=tpls.map(t=>`<div class="tpl reveal"><div class="chain">${t[0].map(c=>`<span>${c}</span>`).join('<i></i>')}</div><h3>${t[1]}</h3><p>${t[2]}</p><span class="tag">${t[3]}</span></div>`).join('');
-const posts=[["Einstieg","n8n Cloud oder selbst hosten?","Was sich für Einsteiger wirklich lohnt, und wann sich der Wechsel auszahlt."],
-["Vergleich","OpenAI oder Gemini als Gehirn für deinen Agenten?","Kosten, Qualität und Datenschutz im direkten Vergleich."],
-["Werkzeuge","Diese Tools brauchst du für deine erste Automation","Eine kurze Liste ohne Ballast. Nur, was du wirklich benutzt."]];
+const posts=[["Getting started","Claude Code for non-coders: where to begin","What it is, what it costs and what you can build in your first week."],
+["Comparison","n8n Cloud or self-hosted?","What really makes sense for beginners, and when switching pays off."],
+["Tools","The tools you need for your first automation","A short list without clutter. Only what you will actually use."]];
 document.getElementById('posts').innerHTML=posts.map(p=>`<article class="post reveal"><small>${p[0]}</small><h3>${p[1]}</h3><p>${p[2]}</p></article>`).join('');
 
 const nav=document.getElementById('nav');
@@ -335,7 +335,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 const nodes=['n1','n2','n3','n4'].map(id=>document.getElementById(id));
-const logs=['Neue Anfrage eingegangen','KI-Agent liest die Anfrage','In Tabelle gespeichert','Antwort per Gmail gesendet'];
+const logs=['New inquiry received','AI agent reads the inquiry','Saved to sheet','Reply sent via Gmail'];
 const logEl=document.getElementById('log');let ni=0;
 setInterval(()=>{nodes.forEach((n,i)=>n.classList.toggle('on',i===ni));logEl.textContent=logs[ni];ni=(ni+1)%4},1500);
 
@@ -344,6 +344,7 @@ function onScroll(){nav.classList.toggle('solid',scrollY>40);
 const r=film.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
 const k=Math.min(3,Math.floor(t*4));cards.forEach((c,i)=>c.classList.toggle('on',i===k));lis.forEach((l,i)=>l.classList.toggle('on',i<=k));big.textContent=k+1;prog.style.width=(t*100)+'%'}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+const old={'#impressum':'#legal','#datenschutz':'#privacy','#lernen':'#learn','#vorlagen':'#templates','#bauen':'#build','#ueber':'#about'};const go=()=>{if(old[location.hash])location.replace(old[location.hash])};go();addEventListener('hashchange',go);
 
 const cv=document.getElementById('embers'),cx=cv.getContext('2d');let W,H,ps=[];
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
