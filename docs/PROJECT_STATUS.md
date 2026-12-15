@@ -186,3 +186,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Verified locally (python http.server): /call desktop and 375 px layout, both popups open with correct event, slots and Meet; no console errors; homepage #build button at 375 px.
 - Not verified: Cloudflare preview and live deploy (after PR merge); a real end-to-end test booking (owner).
 - Owner confirmed (2026-12-15): Thursday shared by client and learner slots and no Friday slots is intended.
+
+## 2026-12-15 — Edit skill proposed: tilksweb-screen-share-edit
+- Owner asked that shared third-party skills actually get used. Proposed one owner skill (account-level, SKILL.md only) combining the useful rules of youtube-premium-edit (screen card + face card layout, last-take-wins cut, zoom/mark speed limits, 4 s pace gate, privacy frosting, sound ducking/loudness, render colour tags) with the approved TilksWeb look and our free local pipeline. Status: shown to owner for saving; not verified as saved.
+- Rule agreed for future incoming material: each item is classified as (1) into an owner skill, (2) ideas/notes, or (3) not suitable, with the reason.
