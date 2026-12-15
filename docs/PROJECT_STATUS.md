@@ -238,3 +238,12 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Drafts in vidIQ (awaiting owner yes): Skydive (15 Dec 21:00), Vite CVE (16 Dec 09:00), Anthropic 6x (16 Dec 18:00), Trainer app (17 Dec 09:00).
 - Owner instruction: check X every day, ≥2 carousels/day. Runbook: docs/content/DAILY_CAROUSELS.md; builder: tools/carousel/carousel.py (tested, renders 1080x1350 JPEG).
 - Posted / drafted topics: claude-widgets, chatgpt-skydive, vite-cve-2026-140097, anthropic-agent-hours, trainer-zero-code-app.
+
+## 2026-12-15 — New logo mark: ember on the "i" (branch `homepage-phosphor-icons`)
+- **Owner direction:** the flame mark looked like the Tinder logo. The owner saw 6 options (private artifact "tilksweb logo options") and chose **B**: the wordmark `tilksweb`, with the dot of the "i" replaced by an orange ember (`--fire`, soft glow).
+- **Implementation:**
+  - Pure CSS on `.logo .i` in `public/index.html` and `public/call/index.html`. The glyph's own dot is hidden by clipping the top 34% with `background-clip:text`, and the ember is drawn with `::after` in em units, so it scales with font size.
+  - New `public/favicon.svg`: a dark tile with "ti" drawn as shapes plus an orange dot. It uses no font, so it is safe as a favicon.
+  - The floating "Book a call" button lost its flame; it is now an orange circle with a dark centre.
+- **Verified:** checked locally at 22 px (nav) and 88 px on the homepage and /call. There is no white i-dot showing and no overlap with the "t".
+- **Follow-up:** update the tilksweb-design-system skill. It still says "flame mark after the wordmark" and should say "ember dot on the i". The Phosphor icon swap is still open on this branch.
