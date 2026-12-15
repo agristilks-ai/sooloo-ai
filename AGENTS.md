@@ -44,3 +44,11 @@ Two duties every time:
 1. **At the start**, tell the owner in one line which skills you are using.
 2. **At delivery**, list the skills that were actually applied. If one was skipped, say why.
 Third-party material the owner shares is classified (1) into an owner skill, (2) ideas in `docs/LEARNING_LIBRARY.md`, or (3) not suitable — check that file before similar work.
+
+## Generated media rules (owner-adopted from the RoboNuggets /generate guide, 2026-12-15)
+Applies to any image, video, voice, music or SFX made with an AI service (Higgsfield, ElevenLabs, vidIQ, Suno or others).
+- Quote model, length/resolution and expected credits or price first; wait for the owner's explicit yes. One yes = one run.
+- Draft on the cheapest capable option; rerun on a premium model only for the version the owner picks.
+- Never describe a logo, face or product in words when the real file exists: pass the real reference file. Missing → ask.
+- Save every output flat into one generations folder per project (outside this public repo), named `{project}_{description}_{YYYYMMDD-HHMM}.{ext}`, with reference files in `generations/refs/`.
+- Next to every output write a sidecar `.json` with the same base name: service, model, full prompt, refs used, settings, credits, date. So any file can be remade or explained later.
