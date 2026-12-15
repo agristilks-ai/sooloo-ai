@@ -142,3 +142,10 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Edit: HTML motion-graphics + real local n8n screenshots (canvas, node panels, real published form + real submissions), camera moves, highlights, cursor, karaoke captions, synthetic SFX; 1080p25, 4:48. Resolve bundle (FCPXML + media) delivered to owner.
 - Limitation: the agent's answers/sheet row in the test section are visualised, not a live run (no OpenAI/Google credentials connected). Red credential warnings visible on two nodes. No background music yet.
 - Status: draft delivered, awaiting owner review. Next: owner feedback; real run once owner connects OpenAI key; music; Skool + template before publishing (CTA).
+
+## 2026-12-15 — TILKSWEB DE lead magnet per video (owner direction: "PDF guide under every video, collect emails")
+- Added /agent landing page (German, white/yellow) with email + explicit consent checkbox + honeypot; on submit shows PDF guide + n8n template download.
+- functions/api/guide.js stores (email, guide, consented_at) in D1 table guide_leads (migration 0002; table created in sooloo-db via Cloudflare D1). Unit-checked locally (valid/invalid email, missing consent, unknown guide, honeypot).
+- Files: public/guides/tilksweb-guide-01-ki-agent.pdf (6 pages), public/guides/tilksweb-ki-agent-vorlage.json (import-tested in local n8n).
+- Datenschutz section 5 added (consent, confirmation mail before any newsletter, withdrawal). Open: no email sending/double opt-in yet — do not send marketing mail until a confirmation + unsubscribe flow exists.
+- Pattern for next videos: add an entry to GUIDES in functions/api/guide.js + /<slug>/ page + PDF.

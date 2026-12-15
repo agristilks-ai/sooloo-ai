@@ -1,0 +1,156 @@
+{
+ "name": "TILKSWEB – Kundenanfragen-Agent",
+ "nodes": [
+  {
+   "id": "Anleitung",
+   "name": "Anleitung",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -420,
+    -260
+   ],
+   "parameters": {
+    "content": "## TILKSWEB – KI-Agent Vorlage\n\n**So richtest du ihn ein:**\n1. *OpenAI Chat Model* öffnen → eigenen API-Schlüssel verbinden.\n2. *Google Sheets* öffnen → Google-Konto verbinden → Tabelle wählen.\n3. Tabelle mit Spalten anlegen: **Datum, Name, E-Mail, Kategorie, Antwortentwurf**.\n4. Oben rechts **Publish** klicken.\n5. Im Formular den **Production URL** benutzen – nicht den Test-Link!\n\nVideo: YouTube-Kanal TILKSWEB",
+    "width": 360,
+    "height": 520,
+    "color": 3
+   }
+  },
+  {
+   "id": "a1",
+   "name": "Kontaktformular",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {
+    "formTitle": "Kontakt",
+    "formDescription": "Wir melden uns schnell bei dir.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "Name",
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "E-Mail",
+       "fieldType": "email",
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "Nachricht",
+       "fieldType": "textarea",
+       "requiredField": true
+      }
+     ]
+    },
+    "options": {}
+   },
+   "webhookId": "tilksweb-kontakt"
+  },
+  {
+   "id": "a2",
+   "name": "KI-Agent",
+   "type": "@n8n/n8n-nodes-langchain.agent",
+   "typeVersion": 1.7,
+   "position": [
+    300,
+    0
+   ],
+   "parameters": {
+    "promptType": "define",
+    "text": "=Datum: {{ $now.toFormat('dd.MM.yyyy HH:mm') }}\nName: {{ $json.Name }}\nE-Mail: {{ $json['E-Mail'] }}\nNachricht: {{ $json.Nachricht }}",
+    "options": {
+     "systemMessage": "Du bist der Assistent für Kundenanfragen.\n\nLies jede Anfrage.\nOrdne sie ein: Angebot, Support oder Sonstiges.\nNutze NUR diese drei Kategorien.\nSchreib eine kurze, freundliche Antwort auf Deutsch (Du-Form).\nSpeichere danach alles mit dem Werkzeug „Google Sheets“ in der Tabelle: Datum, Name, E-Mail, Kategorie, Antwortentwurf."
+    }
+   }
+  },
+  {
+   "id": "a3",
+   "name": "OpenAI Chat Model",
+   "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+   "typeVersion": 1.2,
+   "position": [
+    200,
+    240
+   ],
+   "parameters": {
+    "model": {
+     "__rl": true,
+     "mode": "list",
+     "value": "gpt-4o-mini"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "a4",
+   "name": "Google Sheets",
+   "type": "n8n-nodes-base.googleSheetsTool",
+   "typeVersion": 4.5,
+   "position": [
+    440,
+    240
+   ],
+   "parameters": {
+    "operation": "append",
+    "documentId": {
+     "__rl": true,
+     "mode": "list",
+     "value": ""
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "list",
+     "value": ""
+    },
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {}
+    },
+    "options": {}
+   }
+  }
+ ],
+ "connections": {
+  "Kontaktformular": {
+   "main": [
+    [
+     {
+      "node": "KI-Agent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "OpenAI Chat Model": {
+   "ai_languageModel": [
+    [
+     {
+      "node": "KI-Agent",
+      "type": "ai_languageModel",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Google Sheets": {
+   "ai_tool": [
+    [
+     {
+      "node": "KI-Agent",
+      "type": "ai_tool",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ }
+}
