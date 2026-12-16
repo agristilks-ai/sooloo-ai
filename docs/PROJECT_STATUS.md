@@ -238,7 +238,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Drafts in vidIQ (awaiting owner yes): Skydive (15 Dec 21:00), Vite CVE (16 Dec 09:00), Anthropic 6x (16 Dec 18:00), Trainer app (17 Dec 09:00).
 - Owner instruction: check X every day, ≥2 carousels/day. Runbook: docs/content/DAILY_CAROUSELS.md; builder: tools/carousel/carousel.py (tested, renders 1080x1350 JPEG).
 - Posted / drafted topics: claude-widgets, chatgpt-skydive, vite-cve-2026-140097, anthropic-agent-hours, trainer-zero-code-app, claude-code-voice, passenger-csharp-ide.
-- 2026-12-16 run (scheduled task fired late, 11:55 UTC, so 12:00 Berlin had passed): drafts in vidIQ, NOT published, waiting for owner "jā".
+- 2026-12-16 run (scheduled task fired late, 11:55 UTC, so 12:00 Berlin had passed): owner approved in chat; both scheduled in vidIQ (Instagram) for 16:00 and 19:00 Europe/Berlin, status "scheduled", 0 credits.
   - claude-code-voice (7 slides, dark): source @ClaudeDevs on X 2026-12-15, vidIQ postId 1e4db490-3249-461c-a9db-2ffe24ad30a0, planned 16:00 Europe/Berlin.
   - passenger-csharp-ide (6 slides, light free-on-GitHub style): source github.com/Zaneris/passenger (MIT, README claims), GitHub Trending daily ~1.6K stars, no $ comparison used; vidIQ postId 093f96d4-df39-464c-ab29-d175aa89083e, planned 19:00 Europe/Berlin.
   - Skill vidIQ:vidiq-packaging-studio was not available in the session; hooks written by the runbook rule. github.com/*/raw is blocked from the container: get README images via sparse git clone.
