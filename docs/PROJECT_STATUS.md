@@ -252,4 +252,5 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - New: tilksweb.com/learn/ — 4 levels (Beginner → Builder), 4 guides live: claude-for-beginners, prompt-rules, make-your-limit-last, website-without-coding. Generator: tools/learn/build.py (edit GUIDES, rerun). Reference studied: claude101.com (structure only, no copied text).
 - Homepage nav: added "Guides" → /learn/. Checked at 390 px and 1440 px: no overflow, no JS errors.
 - 2026-12-16 (later): expanded to 25 guides (9 / 5 / 5 / 6) covering the same topic path as claude101.com, all original text. Facts checked: Anthropic Academy (free, certificates), memory import (claude.ai/import-memory), Claude Explore (beta, Ultra profiles, not public in EU/UK). Skipped on purpose: guides on bypassing AI detectors.
+- SEO added: canonical URLs, Article + Breadcrumb structured data, og:image (public/learn/og.jpg), Read next links, public/sitemap.xml (29 URLs), public/robots.txt. Owner still to do: submit sitemap in Google Search Console (needs his Google login).
 - Next: link carousels/videos to the guides.

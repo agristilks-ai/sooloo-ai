@@ -5,10 +5,12 @@ NAV='''<nav><div class="wrap"><a class="logo" href="/" aria-label="tilksweb home
 <div class="links"><a href="/learn/" {cur}>Free guides</a><a href="/#about">About</a><a class="pill" href="/call">Book a call</a></div></div></nav>'''
 FOOT='''<footer><div class="wrap"><span>© 2026 tilksweb · built in public by a chef who doesn't code</span>
 <div style="display:flex;gap:22px;flex-wrap:wrap"><a href="/">Home</a><a href="/learn/">Free guides</a><a href="/privacy.html">Privacy</a></div></div></footer>'''
-def page(title,desc,body,cur=False):
+SITE='https://tilksweb.com'
+def page(title,desc,body,cur=False,path='/learn/',ld=''):
+    url=SITE+path
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/learn/learn.css">
-<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"></head><body>
+<title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{url}"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/learn/learn.css">
+<meta property="og:type" content="{'article' if ld else 'website'}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="tilksweb"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:image" content="{SITE}/learn/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">{ld}</head><body>
 {NAV.format(cur='aria-current="page"' if cur else '')}<main>{body}</main>{FOOT}</body></html>'''
 LEVELS=[(1,'Beginner','Start here if you have never used Claude.'),(2,'Intermediate','You use Claude every week and want more from it.'),
         (3,'Advanced','Bigger projects, longer chats, real workflows.'),(4,'Builder','Build real things without being a programmer.')]
@@ -99,7 +101,15 @@ for g in GUIDES:
     lv=[l for l in LEVELS if l[0]==g['level']][0]
     body=f'''<article><a class="back" href="/learn/">← All free guides</a><p class="eyebrow" style="margin-top:28px">Level {lv[0]} · {lv[1]} · {g['mins']} min read</p><h1>{g['title']}</h1><p class="lead" style="margin-bottom:34px">{g['desc']}</p>{g['body']}</article>
 <section class="cta"><div class="wrap"><h2>More guides are on the way</h2><p>Free and in plain language.</p><a class="pill" href="/learn/">See all guides</a></div></section>'''
-    open(os.path.join(d,'index.html'),'w').write(page(g['title']+' · tilksweb',g['desc'],body))
+    import json
+    same=[x for x in GUIDES if x['level']==g['level'] and x is not g][:2]
+    i=GUIDES.index(g);nxt=GUIDES[(i+1)%len(GUIDES)]
+    rel=[nxt]+[x for x in same if x is not nxt][:2]
+    cards=''.join(f'<a class="card" href="/learn/{x["slug"]}/"><div class="meta"><span>Level {x["level"]}</span><span>{x["mins"]} min</span></div><h3>{x["title"]}</h3><p>{x["desc"]}</p></a>' for x in rel)
+    body=body.replace('<section class="cta">',f'<section class="level"><div class="wrap"><header><span class="n">READ NEXT</span></header><div class="grid">{cards}</div></div></section><section class="cta">',1)
+    path=f"/learn/{g['slug']}/"
+    ld='<script type="application/ld+json">'+json.dumps([{"@context":"https://schema.org","@type":"Article","headline":g['title'],"description":g['desc'],"inLanguage":"en","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":SITE+path,"image":SITE+"/learn/og.jpg","author":{"@type":"Organization","name":"tilksweb","url":SITE},"publisher":{"@type":"Organization","name":"tilksweb","url":SITE}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},{"@type":"ListItem","position":2,"name":"Free guides","item":SITE+"/learn/"},{"@type":"ListItem","position":3,"name":g['title'],"item":SITE+path}]}])+'</script>'
+    open(os.path.join(d,'index.html'),'w').write(page(g['title']+' · tilksweb',g['desc'],body,path=path,ld=ld))
 # index
 secs=''
 for n,name,note in LEVELS:
@@ -110,4 +120,9 @@ for n,name,note in LEVELS:
 body=f'''<section class="hero"><div class="wrap"><p class="eyebrow">Free guides</p><h1>Learn Claude, <em>step by step.</em></h1><p class="lead">Plain-language guides from beginner to builder. No jargon, no paywall. Written by a chef who builds his business with AI.</p></div></section>{secs}
 <section class="cta"><div class="wrap"><h2>More guides are on the way</h2><p>Daily AI news and free tools on Instagram.</p><a class="pill" href="https://www.instagram.com/tilksweb/" rel="noopener">Follow @tilksweb</a></div></section>'''
 open(os.path.join(ROOT,'index.html'),'w').write(page('Free Claude guides · tilksweb','Free plain-language guides to Claude, from beginner to builder.',body,cur=True))
-print('built',len(GUIDES),'guides')
+# sitemap + robots
+pub=os.path.dirname(ROOT)
+urls=['/','/learn/']+[f"/learn/{g['slug']}/" for g in GUIDES]+[u for u in ['/call/','/agent/'] if os.path.isdir(os.path.join(pub,u.strip('/')))]
+open(os.path.join(pub,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{SITE}{u}</loc><lastmod>2026-12-16</lastmod></url>\n' for u in urls)+'</urlset>\n')
+open(os.path.join(pub,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+print('built',len(GUIDES),'guides,',len(urls),'urls in sitemap')
