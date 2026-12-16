@@ -74,7 +74,7 @@ def prompt(kick, h, msg, who='You'):
 
 def browser(kick, h, image, url, credit):
     """A real screenshot of the product page / UI in a browser frame."""
-    return f'<div class="slide"><div class="kick">{kick}</div><h2 class="sm">{h}</h2><div class="browser"><div class="bar"><i></i><i></i><i></i><u>{url}</u></div><div class="img" style="background-image:url({u(image)})"></div></div><div class="credit in">{credit}</div>{FOOT()}</div>'
+    return f'<div class="slide"><div class="kick">{kick}</div><h2 class="sm">{h}</h2><div class="browser"><div class="bar"><i></i><i></i><i></i><u>{url}</u></div><img src="{u(image)}" style="width:100%;display:block;max-height:720px;object-fit:cover;object-position:top"></div><div class="credit in">{credit}</div>{FOOT()}</div>'
 
 def phone(kick, h, image, credit):
     """A real mobile screenshot inside a phone frame."""
