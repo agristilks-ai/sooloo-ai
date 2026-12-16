@@ -247,3 +247,8 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
   - The floating "Book a call" button lost its flame; it is now an orange circle with a dark centre.
 - **Verified:** checked locally at 22 px (nav) and 88 px on the homepage and /call. There is no white i-dot showing and no overlap with the "t".
 - **Follow-up:** update the tilksweb-design-system skill. It still says "flame mark after the wordmark" and should say "ember dot on the i". The Phosphor icon swap is still open on this branch.
+
+## 2026-12-16 — Free guides section /learn (owner yes)
+- New: tilksweb.com/learn/ — 4 levels (Beginner → Builder), 4 guides live: claude-for-beginners, prompt-rules, make-your-limit-last, website-without-coding. Generator: tools/learn/build.py (edit GUIDES, rerun). Reference studied: claude101.com (structure only, no copied text).
+- Homepage nav: added "Guides" → /learn/. Checked at 390 px and 1440 px: no overflow, no JS errors.
+- Next: more guides per level; link carousels/videos to the guides.
