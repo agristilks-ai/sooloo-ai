@@ -111,9 +111,9 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 .acc details{border-bottom:1px solid var(--line);padding:6px 0}
 .acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;font:600 clamp(17px,1.8vw,20px)/1.3 Figtree,sans-serif;text-transform:uppercase;letter-spacing:.04em}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid var(--fire);border-bottom:2px solid var(--fire);transform:rotate(45deg) translateY(-3px);transition:transform .3s}
+.acc summary::after{content:"";flex:none;width:18px;height:18px;background:var(--fire);-webkit-mask:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJibGFjayI+PHBhdGggZD0iTTIxNi40OSwxMDQuNDlsLTgwLDgwYTEyLDEyLDAsMCwxLTE3LDBsLTgwLTgwYTEyLDEyLDAsMCwxLDE3LTE3TDEyOCwxNTlsNzEuNTEtNzEuNTJhMTIsMTIsMCwwLDEsMTcsMTdaIi8+PC9zdmc+) center/contain no-repeat;mask:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJibGFjayI+PHBhdGggZD0iTTIxNi40OSwxMDQuNDlsLTgwLDgwYTEyLDEyLDAsMCwxLTE3LDBsLTgwLTgwYTEyLDEyLDAsMCwxLDE3LTE3TDEyOCwxNTlsNzEuNTEtNzEuNTJhMTIsMTIsMCwwLDEsMTcsMTdaIi8+PC9zdmc+) center/contain no-repeat;transition:transform .3s}
 .acc details[open] summary{color:var(--fire)}
-.acc details[open] summary::after{transform:rotate(225deg) translateY(-3px)}
+.acc details[open] summary::after{transform:rotate(180deg)}
 .acc p{margin:0 0 16px;color:#cfc7bc;font-size:16px}
 .acc p b{color:var(--ink)}
 .acc .pill{margin-top:28px}
@@ -181,7 +181,7 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 .steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,50px);margin-top:clamp(44px,7vw,70px);text-align:center}
 .steps3 .n{width:44px;height:44px;margin:0 auto;border-radius:50%;background:var(--fire);color:#160c03;display:grid;place-items:center;font:600 20px Figtree,sans-serif;box-shadow:0 0 30px rgba(255,138,43,.35)}
 .steps3 h3{font-family:Figtree;font-weight:600;font-size:15px;letter-spacing:.12em;text-transform:uppercase;margin:20px 0 26px;line-height:1.4}
-.steps3 svg{width:84px;height:84px;stroke:var(--fire);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.steps3 svg{width:84px;height:84px;color:var(--fire)}
 .steps3 p{color:var(--mut);font-size:15px;margin:20px auto 0;max-width:20em}
 @media(max-width:760px){.steps3{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -189,13 +189,13 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 <h2 class="ttl reveal">Here is <em>how it works</em>…</h2>
 <div class="steps3">
 <div class="reveal"><div class="n">1</div><h3>You describe<br>the task</h3>
-<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="8" width="44" height="48" rx="5"/><path d="M20 22h24M20 32h24M20 42h14"/></svg>
+<svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M166,128a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,128Zm-6,26H96a6,6,0,0,0,0,12h64a6,6,0,0,0,0-12ZM214,40V200a30,30,0,0,1-30,30H72a30,30,0,0,1-30-30V40a6,6,0,0,1,6-6H74V24a6,6,0,0,1,12,0V34h36V24a6,6,0,0,1,12,0V34h36V24a6,6,0,0,1,12,0V34h26A6,6,0,0,1,214,40Zm-12,6H182V56a6,6,0,0,1-12,0V46H134V56a6,6,0,0,1-12,0V46H86V56a6,6,0,0,1-12,0V46H54V200a18,18,0,0,0,18,18H184a18,18,0,0,0,18-18Z"/></svg>
 <p>A few lines are enough: what repeats every day, and who does it now?</p></div>
 <div class="reveal"><div class="n">2</div><h3>We propose<br>an automation</h3>
-<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="14" cy="32" r="7"/><circle cx="50" cy="16" r="7"/><circle cx="50" cy="48" r="7"/><path d="M21 29l22-10M21 35l22 10"/></svg>
+<svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M160,110h48a14,14,0,0,0,14-14V48a14,14,0,0,0-14-14H160a14,14,0,0,0-14,14V66H128a22,22,0,0,0-22,22v34H70V112A14,14,0,0,0,56,98H24a14,14,0,0,0-14,14v32a14,14,0,0,0,14,14H56a14,14,0,0,0,14-14V134h36v34a22,22,0,0,0,22,22h18v18a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V160a14,14,0,0,0-14-14H160a14,14,0,0,0-14,14v18H128a10,10,0,0,1-10-10V88a10,10,0,0,1,10-10h18V96A14,14,0,0,0,160,110ZM58,144a2,2,0,0,1-2,2H24a2,2,0,0,1-2-2V112a2,2,0,0,1,2-2H56a2,2,0,0,1,2,2Zm100,16a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2v48a2,2,0,0,1-2,2H160a2,2,0,0,1-2-2Zm0-112a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2V96a2,2,0,0,1-2,2H160a2,2,0,0,1-2-2Z"/></svg>
 <p>What it can do, what it costs and what it can’t do. We only start when you agree.</p></div>
 <div class="reveal"><div class="n">3</div><h3>We build and test<br>it with you</h3>
-<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M21 33l8 8 15-17"/></svg>
+<svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76ZM230,128A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></svg>
 <p>You try it on real work before it goes live. You own it.</p></div>
 </div>
 <div class="go"><a class="pill" href="/call">Book a free 15-min call</a></div>
@@ -221,7 +221,7 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 <style>
 .uses{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(30px,5vw,56px) 20px;margin-top:clamp(44px,7vw,70px);text-align:center}
 .uses div{display:flex;flex-direction:column;align-items:center;gap:16px}
-.uses svg{width:64px;height:64px;stroke:var(--fire);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s,filter .3s}
+.uses svg{width:64px;height:64px;color:var(--fire);transition:transform .3s,filter .3s}
 .uses div:hover svg{transform:translateY(-4px);filter:drop-shadow(0 0 12px rgba(255,138,43,.5))}
 .uses span{text-transform:uppercase;letter-spacing:.12em;font-size:14px;line-height:1.5}
 @media(max-width:860px){.uses{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -230,16 +230,16 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 <section class="sec" id="uses"><div class="wrap">
 <h2 class="ttl reveal">Tasks people hand<br>to <em>AI first</em>…</h2>
 <div class="uses">
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="48" height="36" rx="4"/><path d="M8 18l24 18 24-18"/></svg><span>Email<br>replies</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14h44v28H30l-12 10V42h-8z"/><path d="M20 26h24M20 33h16"/></svg><span>Customer<br>inquiries</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 8h24l10 10v38H16z"/><path d="M40 8v10h10M24 32h18M24 40h18M24 48h10"/></svg><span>Invoices &amp;<br>receipts</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="14" width="44" height="40" rx="4"/><path d="M10 26h44M22 8v12M42 8v12M22 38h6M36 38h6M22 46h6"/></svg><span>Bookings</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 54h44M16 46V32M28 46V22M40 46V28M52 46V14"/></svg><span>Weekly<br>reports</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="3"/><path d="M8 24h48M8 36h48M24 12v40M40 12v40"/></svg><span>Data<br>entry</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 10h-6a4 4 0 0 0-4 4c0 22 18 40 40 40a4 4 0 0 0 4-4v-6l-12-5-5 5c-7-3-13-9-16-16l5-5z"/></svg><span>Lead<br>follow-up</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="10" width="44" height="44" rx="6"/><path d="M22 40l8-10 6 6 8-12"/><circle cx="22" cy="22" r="3"/></svg><span>Social<br>posts</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 30h40v6a14 14 0 0 1-14 14H26a14 14 0 0 1-14-14z"/><path d="M8 30h48M26 22c0-4 4-4 4-8M36 22c0-4 4-4 4-8"/></svg><span>Kitchen &amp;<br>orders</span></div>
-<div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="16" cy="32" r="4"/><circle cx="32" cy="32" r="4"/><circle cx="48" cy="32" r="4"/></svg><span>And<br>more</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM208.58,62,128,135.86,47.42,62ZM216,194H40a2,2,0,0,1-2-2V69.64l86,78.78a6,6,0,0,0,8.1,0L218,69.64V192A2,2,0,0,1,216,194Z"/></svg><span>Email<br>replies</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M216,50H40A14,14,0,0,0,26,64V224a13.88,13.88,0,0,0,8.09,12.69A14.11,14.11,0,0,0,40,238a13.87,13.87,0,0,0,9-3.31l.06-.05L82.23,206H216a14,14,0,0,0,14-14V64A14,14,0,0,0,216,50Zm2,142a2,2,0,0,1-2,2H80a6,6,0,0,0-3.92,1.46L41.26,225.53A2,2,0,0,1,38,224V64a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2Zm-52-80a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,112Zm0,32a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h64A6,6,0,0,1,166,144Z"/></svg><span>Customer<br>inquiries</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M182,104a6,6,0,0,1-6,6H80a6,6,0,0,1,0-12h96A6,6,0,0,1,182,104Zm-6,26H80a6,6,0,0,0,0,12h96a6,6,0,0,0,0-12Zm54-74V208a6,6,0,0,1-2.85,5.1,5.93,5.93,0,0,1-3.15.9,6,6,0,0,1-2.68-.63L192,198.71l-29.32,14.66a6,6,0,0,1-5.36,0L128,198.71,98.68,213.37a6,6,0,0,1-5.36,0L64,198.71,34.68,213.37A6,6,0,0,1,26,208V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V198.29l23.32-11.66a6,6,0,0,1,5.36,0L96,201.29l29.32-14.66a6,6,0,0,1,5.36,0L160,201.29l29.32-14.66a6,6,0,0,1,5.36,0L218,198.29Z"/></svg><span>Invoices &amp;<br>receipts</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M208,34H182V24a6,6,0,0,0-12,0V34H86V24a6,6,0,0,0-12,0V34H48A14,14,0,0,0,34,48V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V48A14,14,0,0,0,208,34ZM48,46H74V56a6,6,0,0,0,12,0V46h84V56a6,6,0,0,0,12,0V46h26a2,2,0,0,1,2,2V82H46V48A2,2,0,0,1,48,46ZM208,210H48a2,2,0,0,1-2-2V94H210V208A2,2,0,0,1,208,210Zm-39.76-86.24a6,6,0,0,1,0,8.48l-48,48a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L116,167.51l43.76-43.75A6,6,0,0,1,168.24,123.76Z"/></svg><span>Bookings</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M224,202H214V40a6,6,0,0,0-6-6H152a6,6,0,0,0-6,6V82H96a6,6,0,0,0-6,6v42H48a6,6,0,0,0-6,6v66H32a6,6,0,0,0,0,12H224a6,6,0,0,0,0-12ZM158,46h44V202H158ZM102,94h44V202H102ZM54,142H90v60H54Z"/></svg><span>Weekly<br>reports</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM38,110H82v36H38Zm56,0H218v36H94ZM218,62V98H38V62ZM38,192V158H82v36H40A2,2,0,0,1,38,192Zm178,2H94V158H218v34A2,2,0,0,1,216,194Z"/></svg><span>Data<br>entry</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M146.2,46.45a6,6,0,0,1,7.35-4.25,84.24,84.24,0,0,1,60.25,60.25,6,6,0,0,1-4.25,7.35,5.94,5.94,0,0,1-1.55.2,6,6,0,0,1-5.8-4.45A72.34,72.34,0,0,0,150.45,53.8,6,6,0,0,1,146.2,46.45ZM142.45,85.8C157,89.68,166.32,99,170.2,113.55A6,6,0,0,0,176,118a5.94,5.94,0,0,0,1.55-.2,6,6,0,0,0,4.25-7.35c-5-18.71-17.54-31.25-36.25-36.25a6,6,0,1,0-3.1,11.6Zm79.44,97A54.25,54.25,0,0,1,168,230C89.7,230,26,166.3,26,88A54.25,54.25,0,0,1,73.17,34.11,14,14,0,0,1,87.73,42.5l21.1,47.1a14,14,0,0,1-1.12,13.28,6,6,0,0,1-.42.57L86.22,128.51a1.89,1.89,0,0,0,0,1.67c7.66,15.68,24.1,32,40,39.65a1.88,1.88,0,0,0,1.68-.06l24.69-21a4.81,4.81,0,0,1,.56-.42,14,14,0,0,1,13.28-1.22l47.24,21.17A14,14,0,0,1,221.89,182.83ZM210,181.32a2,2,0,0,0-1.21-2l-47.25-21.17a1.92,1.92,0,0,0-1.6.1l-24.68,21c-.18.15-.37.29-.56.42a14,14,0,0,1-13.77,1c-18.36-8.87-36.66-27-45.53-45.19a14,14,0,0,1,.91-13.73,4.73,4.73,0,0,1,.43-.57L97.79,96.09a2,2,0,0,0,0-1.67L76.74,47.31A2,2,0,0,0,74.9,46h-.23A42.24,42.24,0,0,0,38,88c0,71.68,58.32,130,130,130A42.24,42.24,0,0,0,210,181.32Z"/></svg><span>Lead<br>follow-up</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M246,120a46.05,46.05,0,0,0-46-46H160.15c-2.58-.15-54.1-3.57-103.15-44.71A14,14,0,0,0,34,40V200a13.85,13.85,0,0,0,8.07,12.68A14.16,14.16,0,0,0,48,214a13.9,13.9,0,0,0,9-3.3c40-33.52,81.57-42,97-44.07v34a14,14,0,0,0,6.23,11.65l11,7.33a14,14,0,0,0,21.32-8.17l12.13-45.71A46.07,46.07,0,0,0,246,120ZM49.29,201.52A2,2,0,0,1,46,200V40a1.9,1.9,0,0,1,1.15-1.8A2.08,2.08,0,0,1,48,38a1.91,1.91,0,0,1,1.26.48c44,36.92,89,45.19,104.71,47v69C138.29,156.33,93.3,164.61,49.29,201.52Zm131.64,7a2,2,0,0,1-3.05,1.18l-11-7.33a2,2,0,0,1-.89-1.67V166h26.2ZM200,154H166V86h34a34,34,0,1,1,0,68Z"/></svg><span>Social<br>posts</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M90,48V16a6,6,0,0,1,12,0V48a6,6,0,0,1-12,0Zm38,6a6,6,0,0,0,6-6V16a6,6,0,0,0-12,0V48A6,6,0,0,0,128,54Zm32,0a6,6,0,0,0,6-6V16a6,6,0,0,0-12,0V48A6,6,0,0,0,160,54Zm91.6,46.8L222,123v61a30,30,0,0,1-30,30H64a30,30,0,0,1-30-30V123L4.4,100.8a6,6,0,0,1,7.2-9.6L34,108V80a6,6,0,0,1,6-6H216a6,6,0,0,1,6,6v28l22.4-16.8a6,6,0,0,1,7.2,9.6ZM210,86H46v98a18,18,0,0,0,18,18H192a18,18,0,0,0,18-18Z"/></svg><span>Kitchen &amp;<br>orders</span></div>
+<div><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M138,128a10,10,0,1,1-10-10A10,10,0,0,1,138,128ZM60,118a10,10,0,1,0,10,10A10,10,0,0,0,60,118Zm136,0a10,10,0,1,0,10,10A10,10,0,0,0,196,118Z"/></svg><span>And<br>more</span></div>
 </div>
 <div class="go"><a class="pill" href="/call">Ask about your task</a></div>
 </div></section>
@@ -299,7 +299,7 @@ nav .pill{min-height:42px;padding:0 20px;font-size:13px}
 <style>
 .checks{list-style:none;padding:0;margin:clamp(40px,6vw,60px) auto 0;max-width:900px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px}
 .checks li{display:flex;gap:14px;align-items:flex-start;font-size:17px}
-.checks li::before{content:"";flex:none;width:24px;height:24px;margin-top:2px;border-radius:50%;background:var(--fire) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23160c03' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.checks li::before{content:"";flex:none;width:26px;height:26px;margin-top:1px;background:var(--fire);-webkit-mask:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJibGFjayI+PHBhdGggZD0iTTEyOCwyNEExMDQsMTA0LDAsMSwwLDIzMiwxMjgsMTA0LjExLDEwNC4xMSwwLDAsMCwxMjgsMjRabTQ1LjY2LDg1LjY2LTU2LDU2YTgsOCwwLDAsMS0xMS4zMiwwbC0yNC0yNGE4LDgsMCwwLDEsMTEuMzItMTEuMzJMMTEyLDE0OC42OWw1MC4zNC01MC4zNWE4LDgsMCwwLDEsMTEuMzIsMTEuMzJaIi8+PC9zdmc+) center/contain no-repeat;mask:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJibGFjayI+PHBhdGggZD0iTTEyOCwyNEExMDQsMTA0LDAsMSwwLDIzMiwxMjgsMTA0LjExLDEwNC4xMSwwLDAsMCwxMjgsMjRabTQ1LjY2LDg1LjY2LTU2LDU2YTgsOCwwLDAsMS0xMS4zMiwwbC0yNC0yNGE4LDgsMCwwLDEsMTEuMzItMTEuMzJMMTEyLDE0OC42OWw1MC4zNC01MC4zNWE4LDgsMCwwLDEsMTEuMzIsMTEuMzJaIi8+PC9zdmc+) center/contain no-repeat}
 .checks b{display:block;font-weight:600}
 .checks span{color:var(--mut);font-size:15px}
 @media(max-width:700px){.checks{grid-template-columns:minmax(0,1fr)}}
