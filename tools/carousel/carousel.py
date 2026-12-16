@@ -74,7 +74,7 @@ def prompt(kick, h, msg, who='You'):
 
 def browser(kick, h, image, url, credit):
     """A real screenshot of the product page / UI in a browser frame."""
-    return f'<div class="slide"><div class="kick">{kick}</div><h2 class="sm">{h}</h2><div class="browser"><div class="bar"><i></i><i></i><i></i><u>{url}</u></div><div class="img" style="background-image:url({u(image)})"></div></div><div class="credit in">{credit}</div>{FOOT()}</div>'
+    return f'<div class="slide"><div class="kick">{kick}</div><h2 class="sm">{h}</h2><div class="browser"><div class="bar"><i></i><i></i><i></i><u>{url}</u></div><img src="{u(image)}" style="width:100%;display:block;max-height:720px;object-fit:cover;object-position:top"></div><div class="credit in">{credit}</div>{FOOT()}</div>'
 
 def phone(kick, h, image, credit):
     """A real mobile screenshot inside a phone frame."""
@@ -88,3 +88,30 @@ def compare(h, before_title, before, after_title, after):
 def stat(kick, number, line, src=''):
     s = f'<p class="src">{src}</p>' if src else ''
     return f'<div class="slide"><div class="kick">{kick}</div><div class="stat">{number}</div><h2 class="sm">{line}</h2>{s}{FOOT()}</div>'
+
+# ---- light "AI for builders" style (owner reference: @theopenstack, Dec 2026) ----
+SERIF = os.path.join(HERE, 'fonts', 'InstrumentSerif-Italic.ttf')
+def L_head(n, total):
+    return f'<div class="top"><span class="kick">AI FOR BUILDERS</span><span class="badge">FREE ON GITHUB</span></div><div class="num">{n:02d}<small> /{total:02d}</small></div>'
+def L_cover(line1, italic, desc, items):
+    li = ''.join(f'<div><i>{i+1}</i>{t}</div>' for i, t in enumerate(items))
+    return f'<div class="slide cover"><div class="top"><span class="kick">AI FOR BUILDERS</span><span class="badge">FREE ON GITHUB</span></div><h1>{line1}<em>{italic}</em></h1><p class="desc">{desc}</p><div class="list">{li}</div><div class="handle">@tilksweb</div><div class="swipe">Swipe ▸</div></div>'
+def L_tool(n, total, line1, italic, chip_kind, name, note, desc, image, stars, extra, repo):
+    img = f'<img src="{u(image)}">' if image else '<div class="ph">screenshot</div>'
+    return f'<div class="slide">{L_head(n,total)}<h1>{line1}<em>{italic}</em></h1><div class="chip"><b>{chip_kind}</b><span>{name}</span><i>· {note}</i></div><p class="desc">{desc}</p><div class="frame">{img}<div class="stars">★ GITHUB STARS <em>{stars}</em>· {extra}</div></div><div class="repo">🔗 {repo}</div><div class="swipe">Swipe ▸</div></div>'
+def L_end(line1, italic, desc):
+    return f'<div class="slide cover"><h1>{line1}<em>{italic}</em></h1><p class="desc">{desc}</p><div class="handle">@tilksweb · save for later</div></div>'
+def build_light(name, slides):
+    global WORK
+    out = os.path.join(WORK, name); os.makedirs(out, exist_ok=True)
+    css = open(os.path.join(HERE, 'light.css')).read().replace('FONTDIR', 'file://' + FONTDIR).replace('SERIF', 'file://' + SERIF)
+    html = os.path.join(out, 'index.html')
+    open(html, 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(slides)}</body></html>')
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1350})
+        pg.goto('file://' + html); pg.wait_for_timeout(500)
+        for i, el in enumerate(pg.query_selector_all('.slide'), 1):
+            el.screenshot(path=os.path.join(out, f'{i:02d}.jpg'), type='jpeg', quality=92)
+        b.close()
+    print(out, len(slides)); return out

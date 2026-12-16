@@ -10,7 +10,9 @@ Never publish without the owner's explicit "yes" for that post.
      plus official accounts: @claudeai @AnthropicAI @OpenAI @GoogleDeepMind.
    - X blocks eval: inline any harvest JS per call.
    - Skip topics already posted (see "Posted" list in docs/PROJECT_STATUS.md and drafts in vidIQ).
-2. **Pick the 2 best** (new + useful + visual + verifiable). Verify every fact from the original post or a news source.
+1b. **Check GitHub Trending** (owner decision 2026-12-16): https://github.com/trending (daily + weekly), also Show HN and r/selfhosted when time allows.
+   Look for free/open-source tools that replace something people pay for.
+2. **Pick the 2 best**: one news topic from X + one "free tool vs the paid thing" topic from GitHub when a good one exists (new + useful + visual + verifiable). Verify every fact from the original post or a news source.
    Only facts from sources; no invented claims, no offers/CTAs the owner did not state.
 3. **Hook** = brand name big first, then one concrete change (vidIQ outlier finding). No clickbait.
 4. **Images**: the post's own image (pbs.twimg.com is allowlisted), credited on the slide ("Image: @account on X").
@@ -29,6 +31,12 @@ Never publish without the owner's explicit "yes" for that post.
 8. **Ask the owner** (SendUserMessage, Latvian, short): show the 2 covers + captions + times and ask for "jā".
    Publish (`vidiq_social_post_publish`) only after his yes for those exact drafts.
 9. Note the topics in docs/PROJECT_STATUS.md (Posted list) and commit.
+
+## "Free tool vs paid" format (reference: @theopenstack carousel, 1,022 shares)
+- One tool per slide: headline "The $X <thing>." (the paid thing it replaces, price verified on the official pricing page), category chip, 1–2 line plain explanation, real README/GitHub screenshot in a frame, GitHub stars chip, repo path.
+- Verify before posting: licence, truly free (no paid API hidden behind it, e.g. "Powered by" a paid service), last update, star count on the day.
+- Never invent or round up prices; if the comparison is a stretch, say "alternative to" instead of a $ figure.
+- Never recommend installing code we have not checked; describe it, don't tell people it is safe.
 
 ## Limits
 - X research needs the owner's computer awake with the Claude desktop app open. If unreachable: say so, do not invent topics.
