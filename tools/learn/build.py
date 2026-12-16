@@ -54,7 +54,7 @@ guide('prompt-rules',1,'5 prompt rules that fix most bad answers','Simple habits
 <p>You answer, and the result fits your situation instead of an average one.</p>
 <div class="tip"><p>Bonus: when an answer is close but not right, don't rewrite your whole question. Reply with one change at a time: "shorter", "more direct", "add a price".</p></div>''')
 
-guide('make-your-limit-last',2,'Make your Claude limit last longer','Why you hit the usage limit so fast, and simple ways to get more out of every day.',7,'''
+guide('make-your-limit-last',3,'Make your Claude limit last longer','Why you hit the usage limit so fast, and simple ways to get more out of every day.',7,'''
 <p>Every Claude plan has a usage limit. When you reach it, you wait until it resets. The good news: how you work changes how fast you get there.</p>
 <h2>Why long chats cost more</h2>
 <p>Each time you send a message, Claude reads the whole conversation again, from the first message. A chat with 80 messages and three pasted documents is heavy, even if your new question is one line.</p>
@@ -89,6 +89,9 @@ guide('website-without-coding',4,'How I built tilksweb.com without coding','The 
 <li><strong>Small steps.</strong> One page or one change at a time is faster than one giant request.</li></ul>
 <div class="tip"><p>This page you are reading was made exactly this way.</p></div>''')
 
+import sys;sys.path.insert(0,os.path.dirname(__file__));import guides2;guides2.add(guide)
+ORDER=['claude-for-beginners','set-up-claude','small-habits','prompt-rules','ask-for-more','skimmable-answers','claude-app-tour','teach-someone','free-certificate']
+GUIDES.sort(key=lambda g:(g['level'],ORDER.index(g['slug']) if g['slug'] in ORDER else 99))
 os.makedirs(ROOT,exist_ok=True)
 # guide pages
 for g in GUIDES:
