@@ -237,10 +237,14 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - First carousel LIVE: Claude widgets — https://www.instagram.com/p/Dg-o0UhCQKt/
 - Drafts in vidIQ (awaiting owner yes): Skydive (15 Dec 21:00), Vite CVE (16 Dec 09:00), Anthropic 6x (16 Dec 18:00), Trainer app (17 Dec 09:00).
 - Owner instruction: check X every day, ≥2 carousels/day. Runbook: docs/content/DAILY_CAROUSELS.md; builder: tools/carousel/carousel.py (tested, renders 1080x1350 JPEG).
-- Posted / drafted topics: claude-widgets, chatgpt-skydive, vite-cve-2026-140097, anthropic-agent-hours, trainer-zero-code-app, claude-code-voice, passenger-csharp-ide.
+- Posted / drafted topics: claude-widgets, chatgpt-skydive, vite-cve-2026-140097, anthropic-agent-hours, trainer-zero-code-app, claude-code-voice, passenger-csharp-ide, gemini-live-duplex, anthropic-rust-sdk.
 - 2026-12-16 run (scheduled task fired late, 11:55 UTC, so 12:00 Berlin had passed): owner approved in chat; both scheduled in vidIQ (Instagram) for 16:00 and 19:00 Europe/Berlin, status "scheduled", 0 credits.
   - claude-code-voice (7 slides, dark): source @ClaudeDevs on X 2026-12-15, vidIQ postId 1e4db490-3249-461c-a9db-2ffe24ad30a0, planned 16:00 Europe/Berlin.
   - passenger-csharp-ide (6 slides, light free-on-GitHub style): source github.com/Zaneris/passenger (MIT, README claims), GitHub Trending daily ~1.6K stars, no $ comparison used; vidIQ postId 093f96d4-df39-464c-ab29-d175aa89083e, planned 19:00 Europe/Berlin.
+- 2026-12-17 run (fired 11:01 UTC, so 12:00 Berlin had passed; planned 16:00 + 19:00 instead). Drafts only, NOT published, waiting for owner "jā". 0 credits.
+  - gemini-live-duplex (6 slides, dark): source @GoogleAI / @GoogleDeepMind on X 2026-12-16 (Gemini Live Duplex 1 + Gemini Live 1; 70+ languages, 2,000+ voices; S2S index 90.9 from Google's Artificial Analysis chart). vidIQ postId 5df9c012-440c-4bb8-a36d-3f728b4d881b (rev d6fdf257), planned 16:00 Europe/Berlin.
+  - anthropic-rust-sdk (7 slides, dark): source @ClaudeDevs on X 2026-12-16 + github.com/anthropics/anthropic-sdk-rust README (public beta, Apache 2.0, `cargo add anthropic`, crate 0.1.0+ by Anthropic, 0.0.9 community). vidIQ postId b9284368-2e18-4851-bfef-b7ba922f1f1e (rev f7342dcd), planned 19:00 Europe/Berlin.
+  - GitHub Trending checked: no clear "free vs paid" candidate today (skipped Decepticon hacking agent). Built-in browser lost x.com site approval mid-run (needs re-approval next time).
   - Skill vidIQ:vidiq-packaging-studio was not available in the session; hooks written by the runbook rule. github.com/*/raw is blocked from the container: get README images via sparse git clone.
 
 ## 2026-12-15 — New logo mark: ember on the "i" (branch `homepage-phosphor-icons`)
