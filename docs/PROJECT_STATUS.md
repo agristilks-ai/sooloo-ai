@@ -306,3 +306,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 ### 2026-12-23 18:55 — Goetic Archive: history + practice + Jung
 - Owner direction: the channel covers magic as practice and as history together, plus a Carl Jung reading (shadow, archetypes, active imagination). Model: the Mind and Magick system (YouTube → free magnet/email → Patreon → products → courses → merch), built in stages.
 - Episode shape: history of the angel/demon pair → how the tradition practises it (framed as tradition, no guaranteed results, no harm-others or curse instructions) → Jungian reading.
+
+### 2026-12-23 18:56 — Correction: positioning is Jungian, not "magick"
+- Owner: he does not position himself as a magick practitioner; he works with Carl Jung's principles. Supersedes "practice" in the 18:55 entry.
+- Episode shape now: history of the pair → Jungian reading (shadow, archetype) → Jungian practice (shadow work, active imagination, dream and journal prompts, seal as a symbol to meditate on). Ritual instructions are presented only as history, not taught.
