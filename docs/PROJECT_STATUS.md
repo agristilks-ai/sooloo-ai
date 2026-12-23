@@ -1,6 +1,8 @@
 # TILKSWEB — shared project status
 
 ## 2026-12-23 (later): tilksweb.com rebuilt as AI video ad studio page (branch site/ai-ad-studio, not deployed)
+
+- 2026-12-23: Superside-style light restyle reverted on owner request ("nee atstaj visu manu dizainu"); dark design kept, mobile overflow of Work placeholder fixed (390/390 verified). Still on branch site/ai-ad-studio, PR #16 unmerged, so tilksweb.com is unchanged until merge.
 - New `public/index.html`: hero with example brief and film-strip, problem, Work (honest "first films in production" placeholder, no fake work), Packages (owner must confirm prices/terms), 4-step process, client-ad rules, founder, FAQ, mailto enquiry with prefilled brief, legal + privacy kept from the previous page. Other pages untouched.
 - Skills applied: tilksweb-design-system, frontend-design, web-design-guidelines (skip link, scroll-margin, reduced motion, pause for the looping strip, theme-color, font preload).
 - Verified: screenshots at 1440 and 390 px, no horizontal overflow.
