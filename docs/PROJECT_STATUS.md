@@ -2,6 +2,8 @@
 
 ## 2026-12-23 (later): tilksweb.com rebuilt as AI video ad studio page (branch site/ai-ad-studio, not deployed)
 
+- 2026-12-23 18:29 (owner agreed): build one online business around The Goetic Archive, in this order: 1) channel, 2 episodes a week plus TikTok Shorts; 2) Patreon and digital seal cards; 3) 72 angel meditations (owner's cloned voice, Gregorian bed); 4) printed 'The 72 Seals' oracle deck via print on demand; 5) website and app (daily card, meditations). Silvabus waits for company registration. Content framed as history and legend, no promises that rituals or cards work. Blender studio kit for the channel prepared as a prompt for the channel chat.
+
 - 2026-12-23 evening: niche research for faceless channels done, data in docs/research/niche-research-2026-12-23.md (33 channels, recent-upload medians, RPM by niche). Waiting for owner to pick niches; nothing created or published.
 
 - 2026-12-23 16:25 (owner decision, "mēs ar to nenodarbosimies, paliekam pie faceless kanāliem"): the AI video ad studio direction is dropped; focus stays on the faceless YouTube channels. PR #15 (Master Plan V2.5 ad studio) must not be merged. tilksweb.com is still live with the ad-studio page from PR #16 (75d4c72); owner said 16:26 to leave it as is for now ("Lai ir. Ja vajadzēs, tad uzmanīsim"). Ad tests kept outside the repo (TilksWeb/ads: pocket watch, wine 15 s, product turntable). New skills from this work stay useful for channel graphics: cinematic-camera-movement, blender-camera-rigging, cinema-prompt-library.
