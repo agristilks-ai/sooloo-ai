@@ -297,3 +297,8 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - 2026-12-16 (later): expanded to 25 guides (9 / 5 / 5 / 6) covering the same topic path as claude101.com, all original text. Facts checked: Anthropic Academy (free, certificates), memory import (claude.ai/import-memory), Claude Explore (beta, Ultra profiles, not public in EU/UK). Skipped on purpose: guides on bypassing AI detectors.
 - SEO added: canonical URLs, Article + Breadcrumb structured data, og:image (public/learn/og.jpg), Read next links, public/sitemap.xml (29 URLs), public/robots.txt. Owner still to do: submit sitemap in Google Search Console (needs his Google login).
 - Next: link carousels/videos to the guides.
+
+### 2026-12-23 18:50 — Goetic Archive: make 20–30 episodes, then judge
+- Owner decision: produce 20–30 episodes of the 72 Angels vs Demons series first, then evaluate the numbers.
+- Income talk (estimate only, not a promise): ads ~$2–5 per 1,000 views assumed for the niche; products (Patreon, seal bundles) earn more at small scale. No sales data for Mind and Magick is public.
+- Next: during the run, check CTR and first-30-second retention in YouTube Studio every 5 episodes and fix titles/thumbnails/hooks early.
