@@ -1,5 +1,11 @@
 # TILKSWEB — shared project status
 
+## 2026-12-23 (later): tilksweb.com rebuilt as AI video ad studio page (branch site/ai-ad-studio, not deployed)
+- New `public/index.html`: hero with example brief and film-strip, problem, Work (honest "first films in production" placeholder, no fake work), Packages (owner must confirm prices/terms), 4-step process, client-ad rules, founder, FAQ, mailto enquiry with prefilled brief, legal + privacy kept from the previous page. Other pages untouched.
+- Skills applied: tilksweb-design-system, frontend-design, web-design-guidelines (skip link, scroll-margin, reduced motion, pause for the looping strip, theme-color, font preload).
+- Verified: screenshots at 1440 and 390 px, no horizontal overflow.
+- Open: owner approval of copy and prices; FAQ "can use in paid ads" depends on seeddance.io terms; showreel to replace placeholder; merge to main only after approval.
+
 ## 2026-12-14: tilksweb becomes a German AI automation brand (owner direction)
 - Owner direction (overrides earlier restaurant positioning and the "English channels only" line for this brand): TILKSWEB is a German-language, faceless YouTube channel (screen recording + AI voice) about AI automations with n8n, for beginners in Germany. Money: ready n8n templates first; custom builds only in writing by e-mail, no calls; Skool community starts free, paid level later; blog with affiliate links.
 - `public/index.html` replaced with a German cinematic page: animated workflow hero, scroll-driven 4-step section, video series, templates, blog (with affiliate disclosure), free community, founder section (photo, name Agris Tilks, LinkedIn), build-for-you via e-mail, Impressum and Datenschutz (in-page, `#impressum`, `#datenschutz`). Fonts self-hosted in `public/fonts/` (Fontsource, OFL); no Google Fonts, no cookies, no tracking. `noindex` removed.
