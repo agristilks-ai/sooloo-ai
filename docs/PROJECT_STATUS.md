@@ -1,5 +1,11 @@
 # TILKSWEB — shared project status
 
+## 2026-12-23: TilksWeb becomes an AI video advertising studio (owner direction)
+- Owner direction overrides V2.4 "not a client agency": TilksWeb is now an AI video advertising studio. Master Plan updated to V2.5 (business model, packages hypothesis, client-acquisition channels, production stack, client-ad rules, new channel registry, YouTube monetization rules). AGENTS.md "Non-negotiable direction" updated to match.
+- Verified from sources this session: YPP entry changes from 2027-02-01 (support.google.com/youtube/answer/12843009); inauthentic-content policy (answer/1311392); AI disclosure (answer/14328491); market prices for AI/UGC ads (fluxnote.io, apxlab.ai); Seedance access routes and prices (BytePlus, Dreamina, Higgsfield, third-party resellers).
+- Not done yet: tilksweb.com still shows the 2026-12-14 page; not rebuilt. No client work, profiles or showreel exist yet.
+- Next: (1) owner decides the role of Rusty Flint; (2) owner checks seeddance.io credit expiry and resolution; (3) 5 portfolio ads + 30–45 s showreel; (4) rebuild tilksweb.com as the studio site (skills: tilksweb-design-system, impeccable/frontend-design, web-design-guidelines); (5) review AI Film School lessons and align the client-acquisition steps.
+
 ## 2026-12-14: tilksweb becomes a German AI automation brand (owner direction)
 - Owner direction (overrides earlier restaurant positioning and the "English channels only" line for this brand): TILKSWEB is a German-language, faceless YouTube channel (screen recording + AI voice) about AI automations with n8n, for beginners in Germany. Money: ready n8n templates first; custom builds only in writing by e-mail, no calls; Skool community starts free, paid level later; blog with affiliate links.
 - `public/index.html` replaced with a German cinematic page: animated workflow hero, scroll-driven 4-step section, video series, templates, blog (with affiliate disclosure), free community, founder section (photo, name Agris Tilks, LinkedIn), build-for-you via e-mail, Impressum and Datenschutz (in-page, `#impressum`, `#datenschutz`). Fonts self-hosted in `public/fonts/` (Fontsource, OFL); no Google Fonts, no cookies, no tracking. `noindex` removed.

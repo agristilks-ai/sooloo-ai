@@ -1,5 +1,44 @@
-# TILKSWEB — Master Plan V2.4
-Updated: 2026-11-30. Approved strategic direction; not a claim of implemented functionality.
+# TILKSWEB — Master Plan V2.5
+Updated: 2026-12-23. Approved strategic direction; not a claim of implemented functionality.
+
+## V2.5 — TilksWeb becomes an AI video advertising studio (owner direction, 2026-12-23)
+This section supersedes every earlier line that conflicts with it, including "not a client agency" / "no client agency pivot" (V2.4 and AGENTS.md) and the 2026-11-30 channel registry. Earlier sections remain as history and still apply where they do not conflict (cinematic visual standard, source/rights checks, cost rules, approval gates).
+
+### Business model
+- TilksWeb is an **AI video advertising studio**: cinematic AI ad videos for small product brands (first niche hypothesis: physical-product e-commerce brands selling on Instagram and online shops, e.g. natural cosmetics, drinks, outdoor and travel goods, crafts). Nordic, film-like look; not cheap template "AI ads".
+- Positioning by market price (public sources, Dec 2026, not our forecast): template AI-ad tools ~USD 1–30 per video; human UGC ~USD 150–500 per video; produced commercials ~USD 5,000–50,000. TilksWeb sits between UGC and produced commercials on quality, priced for small businesses.
+- Starting package hypothesis (to be tested, not validated): Starter 1 ad, 15 s, 2 formats, EUR 250–350; Standard 3 ads or 1 + 2 variants, 30 s, EUR 600–900; Monthly 4–6 ads, EUR 1,200–2,000 per month. First 2–3 clients may get a lower price in exchange for portfolio use and a testimonial. 50% upfront; two revision rounds.
+- Client acquisition without chasing or sales calls: inbound content (TilksWeb YouTube, Instagram @tilksweb), marketplace profiles where clients come to us (Upwork, Fiverr, Contra), white-label work for marketing agencies, optional single e-mail with a finished free sample to a brand already running ads (Meta Ad Library). Align these steps with the owner's paid course "AI Film School" (Josh Hoole) when its lessons are reviewed; the course method takes priority over improvised tactics.
+- Revenue: client projects and monthly retainers first; YouTube ads, disclosed affiliates and own products later. No invented or unproven income figures in public content.
+
+### Assets and their new roles
+- **tilksweb.com:** rebuild as the studio's English one-page site: showreel, 3 packages with prices, 4-step process, written enquiry form (no calls by default), founder photo and real name. Cinematic look (goldmotion.net quality reference, TilksWeb colours and fonts). Not built yet.
+- **TilksWeb YouTube:** founder channel, owner's voice + screen recordings, no face at first; quality bar Тёмыч (@abuzovaya_tut) combined with Artem Voronkov's clean explainer cards. Content: how we make ads and videos with AI, real process, real numbers only when provable. Serves as the studio's showcase.
+- **Instagram @tilksweb:** daily Reel with a finished ad or before/after.
+- **Rusty Flint / @heyrustyflint:** role under TilksWeb pending owner decision.
+
+### Production stack for client ads
+- Generation: Seedance 2.0/2.5 (and other models) via the third-party web app seeddance.io, where the owner holds prepaid credits (web app only, no API in our plan; check credit expiry and resolution limits per purchase). Official alternatives if needed: BytePlus (pay-as-you-go) or Dreamina. Higgsfield remains available but only month-to-month; no annual plans (owner cannot prepay a year).
+- Assembly: FFmpeg / HyperFrames / Remotion (Desktop Kit and Remocn are MIT and may be used in client work); DaVinci Resolve timeline for owner edits. Tesseract (Mirage) may be used only for our own production, never bundled or resold (its terms forbid redistribution).
+- Rules for every client ad: logos, product labels and text come from real files, never generated; the client's real product photo is the start frame or reference; 1080p minimum, 9:16 + 16:9/4:5 deliverables; licensed music and real recorded sound effects; realistic AI people labelled where platforms require; no real person's likeness without consent; no unapproved product claims; storyboard stills approved by the client before any video generation.
+
+### Canonical channel registry (owner-reported state, 2026-12-23; replaces the 2026-11-30 table)
+| Channel | Role / niche | Status |
+|---|---|---|
+| TilksWeb | Founder channel and studio showcase: making ads and YouTube videos with AI | Active, first video in preparation |
+| Chart Room No. 9 | Old maps; data-quest episodes from episode 3; owner narrates | Active, episodes published |
+| The Goetic Archive | 72 Angels vs 72 Demons (history and legend) | Active, episodes published |
+| Curious Matter, Last Instinct, Food Ledger | Science, survival, food economics | Paused |
+| Motor Thesis | Automotive | Archived (paused 2026-12-01) |
+| Rusty Flint | Existing legacy channel | Role pending owner decision |
+| Think Unfolded | Existing channel | Reserve |
+Other channel ideas discussed in December 2026 are not approved for production. Each new channel needs 8,000 qualified watch hours (from 2027-02-01) for ads, so focus on at most three active channels.
+
+### YouTube monetization rules for all channels (official YouTube policies + researched cases, Dec 2026)
+- From 2027-02-01 new YPP entry: 1,000 subscribers + 8,000 qualified long-form watch hours in 365 days, or 20M qualified Shorts views in 90 days. Fan funding / Shopping tier unchanged: 500 subscribers + 3,000 hours or 3M Shorts views.
+- "Inauthentic content" (renamed 2025-07-15): content must be original and not mass-produced, generic, repetitive or manipulative; reviewers judge the whole channel (theme, most viewed, newest, metadata, thumbnails, About).
+- Every video covers a genuinely different subject; rotate 5–6 title shapes; varied thumbnails that promise only what the video delivers; our own opinion in every script; no template scripts; 1–3 long videos per week per channel; disclose realistic AI with YouTube's "AI use" setting; avoid known risky formats (same story with new names, fact lists over stock images, quote loops, compilations with nothing added, reading others' posts, staged rescues, fake disasters or trailers, AI characters giving medical, money or legal advice).
+
 
 ## Business model
 Independent AI Venture Studio. Own ventures, not client agency work. Four English-language faceless YouTube channels are initial cash-flow experiments, not the final business: Animated Science, Animated Survival, Food Economics, Automotive Intelligence. YouTube only at launch; long-form first, Shorts supplementary. Facebook is deferred research, not an approved launch channel. No filming, personal voice recording or routine manual editing for the four faceless channels. A separate fifth, founder-led channel explicitly uses the founder's real face and voice. Human approval and editorial responsibility remain mandatory. Long-term assets: Media OS, proprietary Video Engine, potential subscription SaaS, digital products and Academy after demonstrated results.
