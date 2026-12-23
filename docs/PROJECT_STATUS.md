@@ -302,3 +302,7 @@ Indicative EUR 206/month historical planning envelope, not an approved bill. No 
 - Owner decision: produce 20–30 episodes of the 72 Angels vs Demons series first, then evaluate the numbers.
 - Income talk (estimate only, not a promise): ads ~$2–5 per 1,000 views assumed for the niche; products (Patreon, seal bundles) earn more at small scale. No sales data for Mind and Magick is public.
 - Next: during the run, check CTR and first-30-second retention in YouTube Studio every 5 episodes and fix titles/thumbnails/hooks early.
+
+### 2026-12-23 18:55 — Goetic Archive: history + practice + Jung
+- Owner direction: the channel covers magic as practice and as history together, plus a Carl Jung reading (shadow, archetypes, active imagination). Model: the Mind and Magick system (YouTube → free magnet/email → Patreon → products → courses → merch), built in stages.
+- Episode shape: history of the angel/demon pair → how the tradition practises it (framed as tradition, no guaranteed results, no harm-others or curse instructions) → Jungian reading.
