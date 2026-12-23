@@ -5,6 +5,7 @@
 - Skills applied: tilksweb-design-system, frontend-design, web-design-guidelines (skip link, scroll-margin, reduced motion, pause for the looping strip, theme-color, font preload).
 - Verified: screenshots at 1440 and 390 px, no horizontal overflow.
 - Owner direction (same day): the whole site serves the ad business only. Removed from public/: learn/ (27 Claude guides), agent/ (German n8n guide), call/ (Cal.com booking), party/, check.html, guides/ (PDF/JSON), film/ (old restaurant clips), editorial.html, privacy.html. Added public/_redirects (301 to / or /#start, /#privacy). Sitemap now lists only /. Privacy text trimmed to match (no guides, no booking). Files remain in Git history. functions/api (guide.js, subscribe.js) left untouched.
+- Owner direction (same day): restyled the page after superside.com (light paper background, near-black ink, heavy uppercase Figtree hero, wall of bold colour tiles showing delivery formats, dark/orange square cards, pill buttons). This replaces the dark ember look for tilksweb.com; the tilksweb-design-system skill (web look A) needs updating to match. No Superside text, images or logos copied. Tiles show formats we deliver, not fake client work.
 - Open: owner approval of copy and prices; FAQ "can use in paid ads" depends on seeddance.io terms; showreel to replace placeholder; merge to main only after approval.
 
 ## 2026-12-14: tilksweb becomes a German AI automation brand (owner direction)
