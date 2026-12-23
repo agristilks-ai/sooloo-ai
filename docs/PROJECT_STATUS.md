@@ -2,6 +2,8 @@
 
 ## 2026-12-23 (later): tilksweb.com rebuilt as AI video ad studio page (branch site/ai-ad-studio, not deployed)
 
+- 2026-12-23 18:46 (owner): public YouTube stays on the 72 angels vs demons series only; product ideas learned from Mind and Magick (audio programs, meditations, bundles, free lead magnet, Gumroad library app instead of an own app, print-on-demand merch) go into Patreon so the channel is not mixed.
+
 - 2026-12-23 18:29 (owner agreed): build one online business around The Goetic Archive, in this order: 1) channel, 2 episodes a week plus TikTok Shorts; 2) Patreon and digital seal cards; 3) 72 angel meditations (owner's cloned voice, Gregorian bed); 4) printed 'The 72 Seals' oracle deck via print on demand; 5) website and app (daily card, meditations). Silvabus waits for company registration. Content framed as history and legend, no promises that rituals or cards work. Blender studio kit for the channel prepared as a prompt for the channel chat.
 
 - 2026-12-23 evening: niche research for faceless channels done, data in docs/research/niche-research-2026-12-23.md (33 channels, recent-upload medians, RPM by niche). Waiting for owner to pick niches; nothing created or published.
