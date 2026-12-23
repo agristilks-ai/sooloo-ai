@@ -74,6 +74,7 @@ nav ul a:hover{color:var(--ink)}
 .f4{background:linear-gradient(160deg,#2a3c4a,#0b1218 60%),#0b1218}
 .f5{background:radial-gradient(90% 60% at 30% 80%,#ff8a2b33,transparent 60%),linear-gradient(180deg,#dfe7ea 0,#8a9ba3 40%,#25313a 41%,#0c1216)}
 .f6{background:radial-gradient(40% 55% at 50% 45%,#f4eee6 0,#c9b9a3 30%,#3a2b1d 60%,#0a0705)}
+.f video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .f::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.55))}
 @keyframes roll{to{transform:translateX(-50%)}}
 
@@ -87,6 +88,7 @@ nav ul a:hover{color:var(--ink)}
 /* showreel */
 .reelbox{margin-top:44px;aspect-ratio:21/9;min-height:280px;border:1px solid #2f3237;border-radius:16px;background:radial-gradient(70% 80% at 50% 40%,#1a1410,#060708 70%);display:grid;place-items:center;text-align:center;padding:24px}
 @media(max-width:700px){.reelbox{aspect-ratio:auto}}
+.film{margin-top:44px}.film video{display:block;width:100%;aspect-ratio:16/9;border:1px solid #2f3237;border-radius:16px;background:#060708;object-fit:cover}.film figcaption{margin-top:14px;color:var(--soft);font-size:15px}.film strong{color:var(--ink);font-weight:600}
 .reelbox p{color:var(--soft);max-width:26em}
 .reelbox h3{font-family:Marcellus,serif;font-weight:400;font-size:clamp(24px,3vw,34px);margin-bottom:10px}
 
@@ -167,8 +169,8 @@ footer a:hover{color:var(--ink)}
 <div class="brief" aria-live="off"><small>Example brief</small><p><b id="type">15-second ad for a natural soap brand. Nordic forest at dawn.</b></p></div>
 </div>
 <div class="strip"><button class="pause" type="button" aria-pressed="false">Pause</button><div class="reel" aria-hidden="true">
-<div class="f f1"><span>Dawn light</span></div><div class="f f2"><span>Forest lake</span></div><div class="f f3"><span>Product close-up</span></div><div class="f f4"><span>Night drive</span></div><div class="f f5"><span>Mountain air</span></div><div class="f f6"><span>Studio table</span></div>
-<div class="f f1"><span>Dawn light</span></div><div class="f f2"><span>Forest lake</span></div><div class="f f3"><span>Product close-up</span></div><div class="f f4"><span>Night drive</span></div><div class="f f5"><span>Mountain air</span></div><div class="f f6"><span>Studio table</span></div>
+<div class="f f1"><span>Dawn light</span></div><div class="f f2"><span>Forest lake</span></div><div class="f f3"><video src="/media/watch-560.mp4" muted autoplay loop playsinline preload="metadata"></video><span>Pocket watch</span></div><div class="f f4"><span>Night drive</span></div><div class="f f5"><span>Mountain air</span></div><div class="f f6"><span>Studio table</span></div>
+<div class="f f1"><span>Dawn light</span></div><div class="f f2"><span>Forest lake</span></div><div class="f f3"><video src="/media/watch-560.mp4" muted autoplay loop playsinline preload="metadata"></video><span>Pocket watch</span></div><div class="f f4"><span>Night drive</span></div><div class="f f5"><span>Mountain air</span></div><div class="f f6"><span>Studio table</span></div>
 </div></div>
 </header>
 
@@ -183,7 +185,7 @@ footer a:hover{color:var(--ink)}
 
 <section class="sec alt" id="work"><div class="wrap">
 <h2>Work</h2>
-<div class="reelbox"><div><h3>The first films are in production.</h3><p>TilksWeb is a new studio. Our showreel goes here as soon as the first ads are finished. Until then, write to us and we will send you what we are working on.</p></div></div>
+<figure class="film"><video src="/media/watch-1280.mp4" poster="/media/watch-poster.jpg" muted autoplay loop playsinline preload="metadata" aria-label="Pocket watch on a walnut table under a warm spotlight, the camera slowly moving in"></video><figcaption><strong>Studio test: pocket watch.</strong> Made from a 3D model, lit and filmed at TilksWeb. More films are in production.</figcaption></figure>
 </div></section>
 
 <section class="sec" id="packages"><div class="wrap">
@@ -284,6 +286,7 @@ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var briefs=["15-second ad for a natural soap brand. Nordic forest at dawn.","Vertical ad for a craft coffee roaster. Steam, morning light, slow pour.","Launch film for a hiking backpack. Ridge at sunset, wind, one walker."];
 var el=document.getElementById('type'),i=0;
 if(!reduce){setInterval(function(){i=(i+1)%briefs.length;var t=briefs[i],n=0;el.textContent='';var k=setInterval(function(){el.textContent=t.slice(0,++n);if(n>=t.length)clearInterval(k)},32)},6000)}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause()});
 var st=document.querySelector('.strip'),pb=st.querySelector('.pause');pb.addEventListener('click',function(){var on=st.classList.toggle('paused');pb.setAttribute('aria-pressed',on);pb.textContent=on?'Play':'Pause'});
 var c=document.getElementById('embers');if(!c||reduce)return;var x=c.getContext('2d'),W,H,p=[];
 function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener('resize',rs);

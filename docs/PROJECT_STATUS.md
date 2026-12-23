@@ -2,6 +2,8 @@
 
 ## 2026-12-23 (later): tilksweb.com rebuilt as AI video ad studio page (branch site/ai-ad-studio, not deployed)
 
+- 2026-12-23: First studio film (pocket watch, Poly Haven CC0 model + walnut texture + studio HDRI, Blender 5.3 EEVEE, 5 s 1080p, 2.1 s/frame measured) rendered on owner's laptop; contact sheet QC passed after a reframe (bow was cropped in first render). Added to Work section and film strip on branch site/first-film; awaiting owner go-ahead to publish. Source and .blend kept outside repo in owner's TilksWeb/ads/ad01_watch.
+
 - 2026-12-23: Superside-style light restyle reverted on owner request ("nee atstaj visu manu dizainu"); dark design kept, mobile overflow of Work placeholder fixed (390/390 verified). Owner approved ("aiziet taisi"); PR #16 squash-merged as 75d4c72 and verified live on https://tilksweb.com/ (new headline, packages, FAQ present).
 - New `public/index.html`: hero with example brief and film-strip, problem, Work (honest "first films in production" placeholder, no fake work), Packages (owner must confirm prices/terms), 4-step process, client-ad rules, founder, FAQ, mailto enquiry with prefilled brief, legal + privacy kept from the previous page. Other pages untouched.
 - Skills applied: tilksweb-design-system, frontend-design, web-design-guidelines (skip link, scroll-margin, reduced motion, pause for the looping strip, theme-color, font preload).
