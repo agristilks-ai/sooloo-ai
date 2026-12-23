@@ -2,6 +2,8 @@
 
 ## 2026-12-23 (later): tilksweb.com rebuilt as AI video ad studio page (branch site/ai-ad-studio, not deployed)
 
+- 2026-12-23 16:25 (owner decision, "mēs ar to nenodarbosimies, paliekam pie faceless kanāliem"): the AI video ad studio direction is dropped; focus stays on the faceless YouTube channels. PR #15 (Master Plan V2.5 ad studio) must not be merged. tilksweb.com is still live with the ad-studio page from PR #16 (75d4c72); waiting for the owner to say whether to restore the previous site. Ad tests kept outside the repo (TilksWeb/ads: pocket watch, wine 15 s, product turntable). New skills from this work stay useful for channel graphics: cinematic-camera-movement, blender-camera-rigging, cinema-prompt-library.
+
 - 2026-12-23: Superside-style light restyle reverted on owner request ("nee atstaj visu manu dizainu"); dark design kept, mobile overflow of Work placeholder fixed (390/390 verified). Owner approved ("aiziet taisi"); PR #16 squash-merged as 75d4c72 and verified live on https://tilksweb.com/ (new headline, packages, FAQ present).
 - New `public/index.html`: hero with example brief and film-strip, problem, Work (honest "first films in production" placeholder, no fake work), Packages (owner must confirm prices/terms), 4-step process, client-ad rules, founder, FAQ, mailto enquiry with prefilled brief, legal + privacy kept from the previous page. Other pages untouched.
 - Skills applied: tilksweb-design-system, frontend-design, web-design-guidelines (skip link, scroll-margin, reduced motion, pause for the looping strip, theme-color, font preload).
