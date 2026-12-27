@@ -1,5 +1,13 @@
 # TILKSWEB — shared project status
 
+## 2026-12-27: TilksWeb back to the founder channel, "income after 45" (branch site/after-45, not deployed)
+
+- Owner direction: build a business through YouTube on the theme "earning money after 45", on camera, using the existing TilksWeb brand. Matches the Master Plan founder channel ("Building an AI Business After 40"). Owner asked to redo the site ("Pārtaisīt").
+- `public/index.html`: ad-studio offer, prices and packages removed; same dark design kept. New: founder hero, starting numbers dated 27 Dec 2026, why, planned videos, free plan by email (mailto, plan not written yet), honesty rules, FAQ. Privacy text adjusted.
+- Verified: vidIQ shows @tilksweb with 82 subscribers and 0 public videos; screenshots at 1440 and 390 px, no horizontal overflow, no script errors.
+- Known: tests/party.test.mjs fails before and after this change (its page was removed on 2026-12-23).
+- Open: owner approval before merging to main; newsletter signup still paused (needs double opt-in and unsubscribe); update the numbers by hand.
+
 ## 2026-12-23 (later): tilksweb.com rebuilt as AI video ad studio page (branch site/ai-ad-studio, not deployed)
 
 - 2026-12-23 18:46 (owner): public YouTube stays on the 72 angels vs demons series only; product ideas learned from Mind and Magick (audio programs, meditations, bundles, free lead magnet, Gumroad library app instead of an own app, print-on-demand merch) go into Patreon so the channel is not mixed.
