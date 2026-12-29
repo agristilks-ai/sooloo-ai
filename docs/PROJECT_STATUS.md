@@ -1,5 +1,12 @@
 # TILKSWEB — shared project status
 
+## 2026-12-29: business model for TilksWeb, Goetic Archive paused
+
+- Owner decisions: The Goetic Archive is paused; TilksWeb follows a video -> free guide -> emails -> own product model. No resale-rights courses, no income promises.
+- Done: free guide draft "5 things AI can do for you after 45" (8 pages, not published); first video script draft; skill `tilksweb-business` proposed to the owner.
+- Not done: guide revision, script revision with checked prices, welcome emails, email tool, sales page. The product is built only if the guide gets downloads.
+- Next: revise the first video script.
+
 ## 2026-12-27: TilksWeb back to the founder channel, "income after 45" (owner approved publishing 23:08)
 
 - Owner direction: build a business through YouTube on the theme "earning money after 45", on camera, using the existing TilksWeb brand. Matches the Master Plan founder channel ("Building an AI Business After 40"). Owner asked to redo the site ("Pārtaisīt").

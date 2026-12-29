@@ -74,3 +74,8 @@ Inspected only (SKILL.md/README read); nothing run or installed; duplicate uploa
 ## 2026-12-23: Zane Hoyer "Top 1% Cinematic 3D Animations" (YouTube 2cIeQKsMo6Q) and his public "Cinematic prompts" document
 - Method: Blender renders everything (no AI video); an approved reference frame comes first, then the Blender build, one full-res test frame checked against the reference, then the full render. Long prompts fix subject, materials, light, the action inside the shot, lens, grade and a check still.
 - Classification: (1) owner skill `cinema-prompt-library` (45 prompts split one per file, routing table, workflow adapted: free reference frames first, paid image models only with quoted cost and owner approval). Prompts stay private, outside this public repo. His paid `/cinema-skill` zip (behind an email form) was not used; Higgsfield affiliate link not used.
+
+## 2026-12-29: two books for the TilksWeb business model (owner-shared PDFs; originals stay outside this repo)
+- **DotCom Secrets** (Russell Brunson, 2015, 214 pp.): read pp. 21-175 (value ladder, traffic types, attractive character, welcome emails, seven funnel phases, front-end scripts, webinar script). Not read: pp. 176-214 (long webinar, launch, high-ticket, ClickFunnels).
+- **The YouTube Formula** (Derral Eves): the file is a third-party Bookey summary, not the book, with several sections cut off. Chapter summaries read; quotes, Q&A and quiz pages skipped as repeats.
+- Classification: (1) owner skill `tilksweb-business`, proposed 2026-12-29, in our own words. Not adopted: invented prices, false scarcity, income promises, resale rights.
