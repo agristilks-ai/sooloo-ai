@@ -1,5 +1,13 @@
 # TILKSWEB — shared project status
 
+## 2026-12-29: tilksweb.com rebuilt for AI automations (owner approved publishing 20:55)
+
+- Owner direction: build an automation business for small businesses; content alongside it as Shorts only, no long-form for now. The "income after 45" page is replaced. The Master Plan is not updated yet.
+- `public/index.html`: new page, owner's photo kept (`public/img/agris.webp`, same portrait, smaller file). Hero, interactive example with three jobs and a yes/no approval (made-up data, labelled as such), which jobs fit, 3 steps, about, FAQ, mailto enquiry. No prices, no invented clients; the FAQ says there are none yet. Legal kept, privacy text adjusted.
+- Verified before publishing: 390 and 1280 px, no horizontal overflow, no script errors, example buttons work. Skills: tilksweb-design-system, agris-voice, frontend-design, web-design-guidelines.
+- AI team skills saved by the owner: team-researcher, team-writer, team-checker, team-manager. Not run yet.
+- Open: no real automation exists behind the example yet; choose the first one from demand data; PR #19 (books, docs only) awaits the owner.
+
 ## 2026-12-27: TilksWeb back to the founder channel, "income after 45" (owner approved publishing 23:08)
 
 - Owner direction: build a business through YouTube on the theme "earning money after 45", on camera, using the existing TilksWeb brand. Matches the Master Plan founder channel ("Building an AI Business After 40"). Owner asked to redo the site ("Pārtaisīt").

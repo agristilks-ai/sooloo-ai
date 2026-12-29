@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TilksWeb: building an income after 45</title>
-<meta name="description" content="Agris is 45 and building an income on YouTube with AI, next to his job. What he tries, what it costs and what it earns.">
+<title>TilksWeb: AI automations for small businesses</title>
+<meta name="description" content="Give me the job you keep repeating. I build AI automations for small businesses. The AI does the job and you approve the result.">
+<link rel="canonical" href="https://tilksweb.com/">
 <meta name="theme-color" content="#060708">
 <link rel="preload" href="/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Building an income after 45">
-<meta property="og:description" content="What I try, what it costs and what it earns. Even when it earns nothing.">
+<meta property="og:title" content="Give me the job you keep repeating">
+<meta property="og:description" content="AI automations for small businesses. The AI does the job, you say yes or no.">
+<meta property="og:image" content="https://tilksweb.com/img/portrait.png">
 <style>
 @font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(/fonts/figtree-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2')}
@@ -17,188 +19,184 @@
 @font-face{font-family:Marcellus;font-weight:400;font-display:swap;src:url(/fonts/marcellus-latin-400-normal.woff2) format('woff2')}
 :root{--bg:#060708;--bg2:#0d0f11;--ink:#f4eee6;--mut:#a49c92;--soft:#cfc7bc;--fire:#ff8a2b;--glow:#ffb36b;--line:#24262a;--pad:clamp(16px,4vw,40px)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
-[id]{scroll-margin-top:80px}
-.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:#0a0a0a;padding:10px 16px;border-radius:8px}.skip:focus{left:8px}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:rgba(255,138,43,.25)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance}
 h2{font-size:clamp(34px,5vw,52px)}
-h3{font-weight:600;font-size:19px;margin:0 0 8px;line-height:1.3}
-p{margin:0}
+h3{font-weight:600;font-size:20px;line-height:1.3}
+[id]{scroll-margin-top:80px}
 a{color:inherit}
+button{font:inherit;color:inherit;touch-action:manipulation}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:#0a0a0a;padding:10px 16px;border-radius:8px}.skip:focus{left:8px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
 .sec{padding:clamp(80px,11vw,140px) 0}
 .alt{background:var(--bg2)}
-.lead{color:var(--soft);font-size:clamp(17px,1.5vw,20px);max-width:36em}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:28px;font:600 16px Figtree,sans-serif;text-decoration:none;border:1px solid transparent;transition:background .2s,border-color .2s}
-.btn.p{background:var(--ink);color:#0a0a0a}
-.btn.p:hover{background:#fff}
-.btn.s{border-color:#3a3d42;color:var(--ink)}
-.btn.s:hover{border-color:var(--mut)}
+.lead{color:var(--soft);font-size:clamp(18px,1.6vw,21px);max-width:33em;text-wrap:pretty}
+h2+.lead{margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:28px;font:600 16px Figtree,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .2s,border-color .2s}
+.btn.p{background:var(--ink);color:#0a0a0a}.btn.p:hover{background:#fff}
+.btn.s{background:none;border-color:#3a3d42;color:var(--ink)}.btn.s:hover{border-color:var(--mut)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--fire);outline-offset:3px}
 
-/* nav */
-nav{position:fixed;inset:0 0 auto;z-index:20;background:linear-gradient(var(--bg),rgba(6,7,8,.0));}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+nav{position:fixed;inset:0 0 auto;z-index:20;background:linear-gradient(var(--bg) 62%,rgba(6,7,8,0))}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
 .mark{font:600 22px Figtree,sans-serif;text-decoration:none;letter-spacing:-.01em}
 .mark i{display:inline-block;width:7px;height:11px;margin-left:2px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#ffd08a,var(--fire) 60%,#c2410c);box-shadow:0 0 12px rgba(255,138,43,.7)}
-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
-nav ul a{color:var(--mut);text-decoration:none;font-size:15px}
-nav ul a:hover{color:var(--ink)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{color:var(--soft);text-decoration:none;font-size:15px}nav ul a:hover{color:#fff}
 @media(max-width:820px){nav ul{display:none}}
 
-/* hero */
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 0 0;overflow:hidden}
-#embers{position:absolute;inset:0;width:100%;height:100%;opacity:.7}
+/* hero: the portrait is lit out of the dark, no frame */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
+#embers{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.face{position:absolute;z-index:1;right:max(-40px,calc(50vw - 690px));top:50%;transform:translateY(-50%);width:min(58vw,800px);aspect-ratio:1;-webkit-mask-image:radial-gradient(circle,#000 40%,transparent 68%);mask-image:radial-gradient(circle,#000 40%,transparent 68%)}
+.face img{width:100%;height:100%;display:block}
 .hero .wrap{position:relative;z-index:2;width:100%}
-.hero h1{font-size:clamp(44px,6.4vw,84px);max-width:11em}
-.hero .lead{margin-top:24px}
+.hero h1{font-size:clamp(44px,6.4vw,84px);max-width:7.4em}
+.hero .lead{margin-top:26px;max-width:24em}
 .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+@media(max-width:820px){.hero{display:block;padding:56px 0 60px;min-height:0}
+.face{position:relative;right:auto;top:auto;transform:none;width:min(112vw,520px);margin:0 auto;left:50%;translate:-50% 0}
+.hero .wrap{margin-top:-64px}.hero h1{font-size:clamp(42px,12.4vw,60px)}.hero .lead{margin-top:18px}}
 
-/* hero with portrait */
-.hero .wrap.split{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
-.split .ring{width:100%;max-width:380px;justify-self:end}
-@media(max-width:820px){.hero{padding-top:104px}.hero .wrap.split{grid-template-columns:1fr}.split .ring{width:150px;justify-self:start;order:-1}}
+/* the working example: the one bold element */
+.jobs{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 26px}
+.jobs button{min-height:48px;padding:0 20px;border-radius:28px;border:1px solid #3a3d42;background:none;cursor:pointer;color:var(--soft);font-weight:500;transition:border-color .2s,color .2s}
+.jobs button:hover{border-color:var(--mut);color:#fff}
+.jobs button[aria-pressed=true]{border-color:var(--fire);color:#fff}
+.demo{display:grid;grid-template-columns:1fr .92fr 1.12fr;gap:0;align-items:stretch}
+.paper{background:var(--ink);color:#191714;border-radius:6px;padding:26px 26px 28px;min-width:0}
+.paper h3{font-size:16px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #d8d0c4}
+.paper p{white-space:pre-line;font-size:16.5px;line-height:1.55}
+.work{position:relative;list-style:none;padding:22px 30px 22px 58px;display:flex;flex-direction:column;justify-content:space-evenly;gap:18px}
+.work::before{content:"";position:absolute;left:33px;top:0;bottom:0;border-left:2px dashed #4a3018}
+.work li{position:relative;color:var(--soft);font-size:16px;line-height:1.45;transition:opacity .35s}
+.work li::before{content:"";position:absolute;left:-31px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--fire);box-shadow:0 0 0 5px var(--bg2),0 0 18px 4px rgba(255,138,43,.35)}
+.run .work li{opacity:.22}.run .work li::before{background:#4a3018;box-shadow:0 0 0 5px var(--bg2)}
+.run .work li.on{opacity:1}.run .work li.on::before{background:var(--fire);box-shadow:0 0 0 5px var(--bg2),0 0 18px 4px rgba(255,138,43,.35)}
+.out{display:flex;flex-direction:column;transition:opacity .45s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.run .out.wait{opacity:.12;transform:translateY(10px)}
+.ask{margin-top:auto;padding-top:22px}
+.ask b{display:block;font-weight:600;margin-bottom:12px}
+.ask div{display:flex;flex-wrap:wrap;gap:10px}
+.ask .yes{background:#191714;color:#fff}.ask .yes:hover{background:#000}
+.ask .no{background:none;border-color:#9b9184;color:#191714}.ask .no:hover{border-color:#191714}
+.paper button:focus-visible{outline-color:#b34a00}
+.said{min-height:1.6em;margin-top:22px;font-size:18px;color:var(--glow)}
+.note{color:var(--mut);font-size:15px;margin-top:6px}
+@media(max-width:960px){.demo{grid-template-columns:1fr}.work{padding:26px 10px 26px 48px}.work::before{left:23px}.paper{padding:22px 20px 24px}}
 
-/* the ledger: the one bold element */
-.ledger{position:relative;z-index:2;margin-top:clamp(56px,8vw,100px);border-top:1px solid var(--line);background:linear-gradient(#121417,#08090a)}
-.ledger .wrap{padding-top:34px;padding-bottom:40px}
-.ledger h2{font-size:clamp(24px,2.6vw,32px)}
-.ledger .when{color:var(--mut);font-size:15px;margin-top:6px}
-.ledger dl{display:grid;grid-template-columns:repeat(4,1fr);margin:26px 0 0}
-.ledger dl div{border-left:1px solid #2f3237;padding:2px 20px}
-.ledger dt{color:var(--soft);font-size:16px}
-.ledger dd{margin:4px 0 0;font:400 clamp(40px,5vw,64px)/1.05 Marcellus,Georgia,serif;font-variant-numeric:tabular-nums}
-.ledger dd.now{color:var(--fire)}
-@media(max-width:820px){.ledger dl{grid-template-columns:1fr 1fr;gap:26px 0}}
-
-/* problem */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
-.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.list li{padding:20px 0;border-bottom:1px solid var(--line);color:var(--soft)}
-.list li b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
 @media(max-width:820px){.two{grid-template-columns:1fr}}
-
-/* planned videos */
-.vids{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line)}
-.vids li{display:grid;grid-template-columns:1.2fr 1fr;gap:8px 50px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.vids h3{font:400 clamp(22px,2.4vw,30px)/1.2 Marcellus,Georgia,serif;margin:0;text-wrap:balance}
-.vids p{color:var(--soft)}
-@media(max-width:820px){.vids li{grid-template-columns:1fr}}
-
-/* rules */
-.rules{display:grid;grid-template-columns:repeat(2,1fr);gap:0 60px;margin-top:40px}
-.rules p{padding:18px 0;border-bottom:1px solid var(--line);color:var(--soft)}
-.rules b{color:var(--ink);font-weight:600}
-@media(max-width:760px){.rules{grid-template-columns:1fr}}
-
-/* founder */
-.me{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,70px);align-items:center}
-.ring{width:clamp(160px,20vw,240px);aspect-ratio:1;border-radius:50%;padding:4px;background:conic-gradient(from 200deg,var(--fire),#3a2412,var(--glow),var(--fire))}
-.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:#111}
-.me p{color:var(--soft);margin-top:14px;max-width:34em}
-@media(max-width:700px){.me{grid-template-columns:1fr}}
-
-/* faq */
+.list{list-style:none;border-top:1px solid var(--line)}
+.list li{padding:20px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.list b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+.steps{list-style:none;counter-reset:s;margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,4vw,60px)}
+.steps li{counter-increment:s;color:var(--soft)}
+.steps li::before{content:counter(s);display:block;font:400 64px/1 Marcellus,Georgia,serif;color:var(--fire);margin-bottom:18px}
+.steps h3{color:var(--ink);margin-bottom:8px}
+@media(max-width:820px){.steps{grid-template-columns:1fr;gap:34px}.steps li{display:grid;grid-template-columns:58px 1fr}.steps li::before{grid-row:1/3;font-size:52px}}
+.me p{color:var(--soft);font-size:clamp(18px,1.6vw,21px);max-width:32em}.me p+p{margin-top:16px}
 details{border-bottom:1px solid var(--line);padding:20px 0}
 summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:var(--fire);font-size:22px;line-height:1}
 details[open] summary::after{content:"–"}
 details p{color:var(--soft);margin-top:10px;max-width:44em}
-.faq{max-width:820px;margin-top:36px}
-
-/* final */
-.final{text-align:center}
-.final .lead{margin:20px auto 0}
-.final .cta{justify-content:center}
-footer{border-top:1px solid #16181b;padding:34px 0;color:var(--mut);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{color:var(--mut);text-decoration:none;margin-right:20px}
-footer a:hover{color:var(--ink)}
-
+.final h2{font-size:clamp(40px,6vw,72px);max-width:10em}
+footer{border-top:1px solid #16181b;padding:30px 0;color:var(--mut);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px 20px;flex-wrap:wrap}
+footer span:last-child{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer a{color:var(--mut);text-decoration:none;padding:6px 0}footer a:hover{color:var(--ink)}
 .legal{display:none;padding:110px 0 80px;border-top:1px solid #16181b;background:var(--bg2)}
-.legal:target{display:block}
-.legal .wrap{max-width:820px}
-.legal h2{font-size:clamp(32px,4vw,44px);margin-bottom:24px}
-.legal h3{font-family:Figtree;font-weight:600;font-size:18px;margin:28px 0 6px}
-.legal p{color:#cfc7bc;margin:0 0 10px;font-size:16px}
-.legal .x{float:right;font-size:14px;color:var(--mut);text-decoration:none}
-
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.legal:target{display:block}.legal .wrap{max-width:820px}
+.legal h2{font-size:clamp(32px,4vw,44px);margin-bottom:24px}.legal h3{font-size:18px;margin:28px 0 6px}
+.legal p{color:var(--soft);margin:0 0 10px;font-size:16px}
+.legal .x{float:right;font-size:15px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body id="top">
-<a class="skip" href="#why">Skip to content</a>
+<a class="skip" href="#example">Skip to content</a>
 <nav aria-label="Main"><div class="wrap">
 <a class="mark" href="#top" aria-label="tilksweb home" translate="no">tilksweb<i aria-hidden="true"></i></a>
-<ul><li><a href="#why">Why</a></li><li><a href="#videos">Videos</a></li><li><a href="#plan">The plan</a></li><li><a href="#faq">Questions</a></li></ul>
-<a class="btn s" href="https://www.youtube.com/@tilksweb?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+<ul><li><a href="#example">Example</a></li><li><a href="#jobs">What fits</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">Questions</a></li></ul>
+<a class="btn s" href="mailto:info@tilksweb.com?subject=A%20job%20to%20automate&amp;body=Hi%20Agris%2C%0A%0AThe%20job%20I%20keep%20repeating%3A%0A%0AHow%20often%20I%20do%20it%3A%0A%0AWhat%20I%20use%20for%20it%20now%3A%0A">Email me</a>
 </div></nav>
-
 <main>
 <header class="hero">
 <canvas id="embers" aria-hidden="true"></canvas>
-<div class="wrap split">
-<div><h1>I'm 45 and building an income of my own.</h1>
-<p class="lead">I do it on YouTube, with AI, next to my job. I show what I try, what it costs and what it earns. Even when it earns nothing.</p>
-<div class="cta"><a class="btn p" href="https://www.youtube.com/@tilksweb?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><a class="btn s" href="#plan">Get the plan by email</a></div></div>
-<div class="ring"><img src="/img/portrait.png" alt="Agris Tilks" width="380" height="380" fetchpriority="high"></div>
-</div>
-<section class="ledger" aria-labelledby="led"><div class="wrap">
-<h2 id="led">Where I'm starting from</h2>
-<p class="when">27 December 2026. I'll update these numbers as they change.</p>
-<dl>
-<div><dt>Earned from the channel</dt><dd class="now">€0</dd></div>
-<div><dt>Videos</dt><dd>0</dd></div>
-<div><dt>Subscribers</dt><dd>82</dd></div>
-<div><dt>Hours a week</dt><dd>25</dd></div>
-</dl>
-</div></section>
+<div class="face"><img src="/img/agris.webp" alt="Agris Tilks" width="800" height="800" fetchpriority="high"></div>
+<div class="wrap"><h1>Give me the job you keep repeating.</h1>
+<p class="lead">I build AI automations for small businesses. The AI does the job, and you say yes or no before anything goes out.</p>
+<div class="cta"><a class="btn p" href="mailto:info@tilksweb.com?subject=A%20job%20to%20automate&amp;body=Hi%20Agris%2C%0A%0AThe%20job%20I%20keep%20repeating%3A%0A%0AHow%20often%20I%20do%20it%3A%0A%0AWhat%20I%20use%20for%20it%20now%3A%0A">Email me the job</a><a class="btn s" href="#example">Try an example</a></div></div>
 </header>
 
-<section class="sec" id="why"><div class="wrap two">
-<div><h2>Why I'm doing this</h2><p class="lead" style="margin-top:20px">I want to work from home, be with my family and build something that's mine.</p></div>
+<section class="sec alt" id="example"><div class="wrap">
+<h2>Try it. You’re the boss here.</h2>
+<p class="lead">Pick a job, watch it get done, then decide.</p>
+<div class="jobs" role="group" aria-label="Choose a job"><button type="button" aria-pressed="true">Answer a customer</button><button type="button" aria-pressed="false">Check an invoice</button><button type="button" aria-pressed="false">Write the weekly report</button></div>
+<div class="demo" id="demo">
+<div class="paper"><h3 id="inT">A customer writes in</h3><p id="inB">Hi, our boiler is leaking.
+Could somebody come on Thursday?
+We’re at 14 Mill Road.
+
+Karen</p></div>
+<ol class="work" id="work"><li>Reads the message</li><li>Finds the problem, the day and the address</li><li>Checks the calendar: Thursday 10:00 is free</li><li>Writes the reply</li></ol>
+<div class="paper out" id="out"><h3 id="oT">Reply to Karen</h3><p id="oB">Hi Karen,
+we can be at 14 Mill Road on Thursday at 10:00. Please turn the water off until then.
+Does that time work for you?</p>
+<div class="ask"><b id="q">Send this reply?</b><div><button type="button" class="btn yes" id="yes">Yes, send it</button><button type="button" class="btn no" id="no">Not yet</button></div></div></div>
+</div>
+<p class="said" id="said" role="status" aria-live="polite"></p>
+<p class="note">This is an example with made-up names and numbers. Nothing is really sent.</p>
+</div></section>
+
+<section class="sec" id="jobs"><div class="wrap two">
+<div><h2>Which jobs fit</h2><p class="lead">Start with one small job. The boring one that comes back every week is usually the right one.</p></div>
 <ul class="list">
-<li><b>I have a job</b>I work 14 days on and 14 days off. This gets built in the hours that are left.</li>
-<li><b>I can't code</b>AI does that part. I spend 5 to 6 hours a day reading about it and trying new things.</li>
-<li><b>My English isn't perfect</b>I'm not really good at speaking on camera either. But I have to try.</li>
+<li><b>It comes back</b>Every day, every week or every month.</li>
+<li><b>It’s done on a computer</b>Emails, spreadsheets, invoices, calendars, forms.</li>
+<li><b>You could explain it to a new person</b>If you can write down the steps, AI can follow them.</li>
+<li><b>Somebody can check it</b>If nobody would notice a mistake, I wouldn’t give it to AI.</li>
 </ul>
 </div></section>
 
-<section class="sec alt" id="videos"><div class="wrap">
-<h2>First videos</h2>
-<p class="lead" style="margin-top:18px">None of these are out yet. This is what I'm making first.</p>
-<ul class="vids">
-<li><h3>I'm 45 and starting an AI business from scratch</h3><p>Where I am today, what I have and what I'm going to try.</p></li>
-<li><h3>I asked AI what a 45-year-old should sell</h3><p>What it said, and which idea I picked.</p></li>
-<li><h3>My first 30 days on YouTube at 45</h3><p>Views, costs and money, with my real numbers.</p></li>
-</ul>
+<section class="sec alt" id="how"><div class="wrap">
+<h2>How it works</h2>
+<ol class="steps">
+<li><h3>You write to me</h3><p>What the job is, how often you do it and what you use for it now.</p></li>
+<li><h3>I tell you if it can be done</h3><p>If it can, you get the price in writing before I build anything. If it can’t, I say so.</p></li>
+<li><h3>I build it, you test it</h3><p>We start with one job. It asks for your yes before anything goes out.</p></li>
+</ol>
 </div></section>
 
-<section class="sec" id="plan"><span id="start"></span><div class="wrap two">
-<div><h2>The plan, by email</h2>
-<p class="lead" style="margin-top:20px">I'm writing down each step I take, so you can start after 45 too. It's free. It isn't finished yet, so write to me and I'll send it when it is.</p>
-<div class="cta"><a class="btn p" href="mailto:info@tilksweb.com?subject=The%20plan&body=Hi%20Agris%2C%20please%20send%20me%20the%20plan%20when%20it%27s%20ready.">Email me for the plan</a></div></div>
-<ul class="list" id="rules">
-<li><b>Real numbers only</b>If I say I earned something, you'll see where it came from.</li>
-<li><b>Paid links are marked</b>If a link earns me money, it says so right next to it.</li>
-<li><b>I say when I use AI</b>It helps me with the scripts, the editing and this website.</li>
-</ul>
+<section class="sec" id="me"><div class="wrap two">
+<h2>I’m Agris.<br>I’m 45 and I build with&nbsp;AI.</h2>
+<div class="me"><p>I can’t code. AI does that part. I spend 5 to 6 hours a day reading about it and trying new things.</p>
+<p>I do this next to my job, so we talk by email. You write when it suits you, and so do I.</p>
+<div class="cta"><a class="btn s" href="https://www.youtube.com/@tilksweb" target="_blank" rel="noopener">Watch on YouTube</a></div></div>
 </div></section>
 
-<section class="sec alt" id="faq"><div class="wrap">
+<section class="sec alt" id="faq"><div class="wrap two">
 <h2>Questions</h2>
-<div class="faq">
-<details><summary>Have you made money on YouTube?</summary><p>Not from this channel. When that changes, the number at the top of this page changes too.</p></details>
-<details><summary>Do you sell a course?</summary><p>No.</p></details>
-<details><summary>Do I have to be 45 to watch?</summary><p>No. But I'm 45, so that's how I see it.</p></details>
-<details><summary>How can I reach you?</summary><p>Write to <a href="mailto:info@tilksweb.com">info@tilksweb.com</a>.</p></details>
+<div>
+<details><summary>Have you done this for clients?</summary><p>Not yet. This is new, so you’d be one of the first.</p></details>
+<details><summary>What does it cost?</summary><p>It depends on the job. You get the price in writing before I start, and you can say no.</p></details>
+<details><summary>What if the AI gets it wrong?</summary><p>It will sometimes. That’s why it shows you the result first and waits for your yes.</p></details>
+<details><summary>Do we have to talk on the phone?</summary><p>No. We do everything by email.</p></details>
 </div>
 </div></section>
-</main>
 
+<section class="sec final" id="start"><div class="wrap">
+<h2>Which job would you give away first?</h2>
+<div class="cta"><a class="btn p" href="mailto:info@tilksweb.com?subject=A%20job%20to%20automate&amp;body=Hi%20Agris%2C%0A%0AThe%20job%20I%20keep%20repeating%3A%0A%0AHow%20often%20I%20do%20it%3A%0A%0AWhat%20I%20use%20for%20it%20now%3A%0A">Email me the job</a></div>
+<p class="note" style="margin-top:18px">Or write to <a href="mailto:info@tilksweb.com">info@tilksweb.com</a></p>
+</div></section>
+</main>
 <section class="legal" id="legal"><div class="wrap">
-<a class="x" href="#top">Close ✕</a>
+<a class="x" href="#top">Close</a>
 <h2>Legal notice</h2>
 <h3>Responsible for this website</h3>
 <p>Agris Tilks Engelis<br>Kupravas iela 41-14<br>LV-1073 Riga, Latvia</p>
@@ -212,7 +210,7 @@ footer a:hover{color:var(--ink)}
 <p>This website contains links to external sites whose content we do not control. The respective provider is responsible for that content. If we become aware of any legal violation, we will remove such links immediately.</p>
 </div></section>
 <section class="legal" id="privacy"><div class="wrap">
-<a class="x" href="#top">Close ✕</a>
+<a class="x" href="#top">Close</a>
 <h2>Privacy policy</h2>
 <h3>1. Controller</h3>
 <p>Agris Tilks Engelis, Kupravas iela 41-14, LV-1073 Riga, Latvia. Email: info@tilksweb.com</p>
@@ -221,23 +219,50 @@ footer a:hover{color:var(--ink)}
 <h3>3. No cookies, no tracking</h3>
 <p>We use no cookies and no analytics or advertising tools. Fonts are loaded from our own server.</p>
 <h3>4. Contact by email</h3>
-<p>If you write to us, we process your details to answer you and, if you asked for the plan, to send it to you once it is ready (Art. 6(1)(b) and (f) GDPR). We delete them once they are no longer needed for that purpose and no legal retention obligations apply.</p>
+<p>If you write to us, we process your details to answer you and, if you ask for it, to prepare an offer (Art. 6(1)(b) and (f) GDPR). We delete them once they are no longer needed for that purpose and no legal retention obligations apply.</p>
 <h3>5. External links</h3>
-<p>This site links to YouTube, Instagram and LinkedIn. Only when you click a link do you reach that site, where its privacy policy applies.</p>
+<p>This site links to YouTube, Instagram and LinkedIn. The example on the home page runs in your browser and sends nothing to us. Only when you click a link do you reach that site, where its privacy policy applies.</p>
 <h3>6. Your rights</h3>
 <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). Write to us at info@tilksweb.com. You can also complain to a data protection authority, for example the Latvian Data State Inspectorate (Datu valsts inspekcija) or the authority in your country.</p>
 <p style="color:var(--mut);font-size:14px">Last updated: December 2026</p>
 </div></section>
 
-<footer><div class="wrap"><span>© 2026 TilksWeb, Agris Tilks Engelis, Riga</span><span><a href="https://www.instagram.com/tilksweb/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener">LinkedIn</a><a href="#legal">Legal notice</a><a href="#privacy">Privacy</a></span></div></footer>
-
+<footer><div class="wrap"><span>© 2026 TilksWeb, Agris Tilks Engelis, Riga</span><span><a href="https://www.youtube.com/@tilksweb" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/tilksweb/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/agris-tilks-047a58126/" target="_blank" rel="noopener">LinkedIn</a><a href="#legal">Legal notice</a><a href="#privacy">Privacy</a></span></div></footer>
 <script>
 (function(){
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var c=document.getElementById('embers');if(!c||reduce)return;var x=c.getContext('2d'),W,H,p=[];
+var J=[
+{inT:'A customer writes in',inB:'Hi, our boiler is leaking.\nCould somebody come on Thursday?\nWe’re at 14 Mill Road.\n\nKaren',
+ s:['Reads the message','Finds the problem, the day and the address','Checks the calendar: Thursday 10:00 is free','Writes the reply'],
+ oT:'Reply to Karen',oB:'Hi Karen,\nwe can be at 14 Mill Road on Thursday at 10:00. Please turn the water off until then.\nDoes that time work for you?',
+ q:'Send this reply?',y:'Reply sent, and Thursday 10:00 is booked.',n:'Nothing was sent. The reply waits until you’ve changed it.'},
+{inT:'An invoice arrives',inB:'Invoice 2041\nNorthside Packaging\n\n44 boxes at €24.00\nTotal €1,056.00',
+ s:['Reads the invoice','Opens your order: you ordered 40 boxes','Finds 4 boxes too many, €96.00','Writes to the supplier'],
+ oT:'Email to Northside Packaging',oB:'Hello,\ninvoice 2041 lists 44 boxes. We ordered 40, so it’s €96.00 too high.\nPlease send a corrected invoice.',
+ q:'Send this email?',y:'Email sent. The invoice is on hold until the new one arrives.',n:'Nothing was sent. The invoice waits for you.'},
+{inT:'It’s Monday morning',inB:'Three spreadsheets:\n\nsales-shop.xlsx\nsales-online.xlsx\nlast-week.xlsx',
+ s:['Opens all three files','Adds up both sales files: €8,420','Compares with the week before: €7,910','Writes the report'],
+ oT:'Weekly report',oB:'Sales were €8,420.\nThat’s €510 more than the week before, up 6.4%.',
+ q:'Send this to the team?',y:'Report sent to the team.',n:'Nothing was sent. The report waits for you.'}];
+var $=function(i){return document.getElementById(i)},d=$('demo'),o=$('out'),said=$('said'),T=[],cur=0;
+var bt=[].slice.call(document.querySelectorAll('.jobs button'));
+function show(k,anim){T.forEach(clearTimeout);T=[];cur=k;var j=J[k];
+ bt.forEach(function(b,i){b.setAttribute('aria-pressed',i===k)});
+ $('inT').textContent=j.inT;$('inB').textContent=j.inB;$('oT').textContent=j.oT;$('oB').textContent=j.oB;$('q').textContent=j.q;said.textContent='';
+ var li=[].slice.call($('work').children);li.forEach(function(e,i){e.textContent=j.s[i];e.classList.remove('on')});
+ if(!anim||reduce){d.classList.remove('run');o.classList.remove('wait');o.inert=false;return}
+ d.classList.add('run');o.classList.add('wait');o.inert=true;
+ li.forEach(function(e,i){T.push(setTimeout(function(){e.classList.add('on')},350+i*750))});
+ T.push(setTimeout(function(){o.classList.remove('wait');o.inert=false},350+li.length*750));}
+bt.forEach(function(b,i){b.addEventListener('click',function(){show(i,true)})});
+$('yes').addEventListener('click',function(){said.textContent=J[cur].y});
+$('no').addEventListener('click',function(){said.textContent=J[cur].n});
+if('IntersectionObserver' in window&&!reduce){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();show(cur,true)}},{threshold:.25});io.observe(d)}
+var c=$('embers');if(reduce)return;var x=c.getContext('2d'),W,H,p=[],vis=true;
 function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener('resize',rs);
-for(var j=0;j<60;j++)p.push({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.4,v:Math.random()*.0009+.0003,d:Math.random()*.0006-.0003,a:Math.random()*.6+.2});
-(function f(){x.clearRect(0,0,W,H);p.forEach(function(q){q.y-=q.v;q.x+=q.d;if(q.y<-.02){q.y=1.02;q.x=Math.random()}x.beginPath();x.arc(q.x*W,q.y*H,q.r,0,7);x.fillStyle='rgba(255,'+(138+(q.r*30|0))+',43,'+q.a+')';x.fill()});requestAnimationFrame(f)})();
+new IntersectionObserver(function(e){var was=vis;vis=e[0].isIntersecting;if(vis&&!was)f()}).observe(c);
+for(var j=0;j<36;j++)p.push({x:Math.random(),y:Math.random(),r:Math.random()*1.6+.4,v:Math.random()*.0008+.0003,d:Math.random()*.0006-.0003,a:Math.random()*.6+.2});
+function f(){if(!vis)return;x.clearRect(0,0,W,H);p.forEach(function(q){q.y-=q.v;q.x+=q.d;if(q.y<-.02){q.y=1.02;q.x=Math.random()}x.beginPath();x.arc(q.x*W,q.y*H,q.r,0,7);x.fillStyle='rgba(255,'+(138+(q.r*30|0))+',43,'+q.a+')';x.fill()});requestAnimationFrame(f)}f();
 })();
 </script>
 </body>
