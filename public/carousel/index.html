@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" style="color-scheme:dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Carousel maker by TilksWeb</title>
+<meta name="description" content="Pick a look, add your words, logo and photos, and save a finished carousel. Your own AI can write the text. It all runs in your browser.">
+<link rel="canonical" href="https://tilksweb.com/carousel/"><meta name="theme-color" content="#060708"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Make a carousel people swipe"><meta property="og:description" content="Pick a look, add your words and save the slides."><meta property="og:image" content="https://tilksweb.com/img/carousel.webp">
+<style>
+@font-face{font-family:Figtree;font-weight:400;src:url(/fonts/figtree-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Figtree;font-weight:500;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Figtree;font-weight:600;src:url(/fonts/figtree-latin-600-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Marcellus;font-weight:400;src:url(/fonts/marcellus-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Ant;font-weight:400;src:url(/carousel/fonts/anton.woff2) format('woff2')}
+@font-face{font-family:Arc;font-weight:400;src:url(/carousel/fonts/archivo-black.woff2) format('woff2')}
+@font-face{font-family:Bri;font-weight:400;src:url(/carousel/fonts/bricolage-400.woff2) format('woff2')}
+@font-face{font-family:Bri;font-weight:700;src:url(/carousel/fonts/bricolage-700.woff2) format('woff2')}
+@font-face{font-family:Gel;font-weight:400;src:url(/carousel/fonts/crimson-400.woff2) format('woff2')}
+@font-face{font-family:Gel;font-weight:700;src:url(/carousel/fonts/crimson-700.woff2) format('woff2')}
+@font-face{font-family:You;font-weight:400;src:url(/carousel/fonts/young-serif.woff2) format('woff2')}
+@font-face{font-family:Eri;font-weight:400;src:url(/carousel/fonts/erica-one.woff2) format('woff2')}
+
+:root{--page:#060708;--ink:#f4eee6;--sheet:#0d0f11;--line:#3a3d42;--soft:#a49c92;--fire:#ff8a2b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100vw}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}:focus-visible{outline:2px solid var(--fire);outline-offset:3px}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1180px;margin:auto}
+.mark{font:600 22px Figtree,sans-serif;text-decoration:none;color:inherit;letter-spacing:-.01em;padding:8px 0}.mark i{display:inline-block;width:7px;height:11px;margin-left:2px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#ffd08a,var(--fire) 60%,#c2410c);box-shadow:0 0 12px rgba(255,138,43,.7)}#back{background:none;border:0;padding:10px 0;font-weight:600;color:var(--soft)}[hidden]{display:none!important}
+.btn{background:var(--ink);color:#0a0a0a;border:1px solid transparent;border-radius:28px;padding:0 26px;font-weight:600;min-height:50px}.btn:hover{background:#fff}.btn:active{transform:translateY(2px)}.btn.q{background:none;border-color:#3a3d42;color:var(--ink)}.btn.q:hover{border-color:var(--soft)}
+.hero{max-width:1180px;margin:auto;padding:26px 20px 10px;text-align:left}.hero h1{font-size:clamp(44px,6.4vw,84px);max-width:9ch}.hero p{color:#cfc7bc;font-size:19px;max-width:36ch;margin:16px 0 22px}
+.fold{display:flex;perspective:1500px;padding:34px 20px 50px;max-width:1180px;margin:auto}
+.fold canvas{display:block;width:25%;flex:none;transform-origin:left center}
+.fold canvas:nth-child(odd){transform:skewY(5deg)}.fold canvas:nth-child(even){transform:skewY(-5deg);filter:brightness(.9)}
+.fold{filter:drop-shadow(0 30px 50px rgba(255,138,43,.16))}
+@media(prefers-reduced-motion:no-preference){.fold.in canvas{animation:open .9s cubic-bezier(.2,.9,.25,1) both}.fold.in canvas:nth-child(2){--m:-25%}.fold.in canvas:nth-child(3){--m:-25%}.fold.in canvas:nth-child(4){--m:-25%}@keyframes open{from{margin-left:var(--m,0)}}}
+@media(max-width:640px){.fold{padding:26px 0 40px}.fold canvas{width:44%}.fold canvas:first-child{margin-left:-4%}}
+.wall{background:var(--sheet);padding:44px 0 70px}.wall>div{max-width:1180px;margin:auto;padding:0 20px}.wall h2{font-size:clamp(34px,5vw,52px);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:26px 16px}@media(min-width:800px){.grid{grid-template-columns:repeat(4,1fr);gap:34px 26px}}
+.look{background:none;border:0;padding:0;text-align:left}.look canvas{width:100%;display:block;border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.5);transition:transform .18s}.look:hover canvas{transform:translateY(-5px)}
+.look span{display:block;font-weight:700;margin-top:10px}.note{color:var(--soft);font-size:15px}
+.how{max-width:1180px;margin:auto;padding:50px 20px 70px;display:grid;gap:26px}@media(min-width:800px){.how{grid-template-columns:repeat(3,1fr)}}.how h2{font-size:25px;margin-bottom:8px}.how p{margin:0;color:#cfc7bc;max-width:34ch}
+#ed{display:none}body.ed #home{display:none}body.ed #ed{display:block;padding-bottom:120px}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px calc(50% - min(39vw,170px)) 18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+.strip canvas{width:min(78vw,340px);flex:none;scroll-snap-align:center;border-radius:6px;box-shadow:0 8px 20px rgba(0,0,0,.6);height:auto;aspect-ratio:4/5}
+.dots{display:flex;justify-content:center;gap:4px;margin-bottom:14px}.dots button{border:0;background:none;padding:10px 5px}.dots button:before{content:"";display:block;width:10px;height:10px;border-radius:9px;background:#3a3d42}.dots .on:before{background:var(--fire);width:26px}
+.panel{background:var(--sheet);max-width:640px;margin:auto;padding:24px 20px 30px;border-radius:20px}.panel h2{font-size:26px;margin-bottom:6px}.panel section{display:none}.panel section.on{display:block}
+label{display:block;font-weight:600;margin:18px 0 6px}input[type=text],textarea{width:100%;border:1px solid var(--line);background:#060708;border-radius:12px;padding:13px 14px;font-size:17px}textarea{resize:vertical;min-height:84px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.row .btn{flex:1 1 140px}.file{display:flex;align-items:center;justify-content:center;border:1px dashed var(--soft);border-radius:12px;min-height:56px;padding:10px;font-weight:700;position:relative;text-align:center}.file:focus-within{outline:2px solid var(--fire);outline-offset:3px}.file input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.cols{display:flex;gap:16px}.cols label{flex:1}.cols input{width:100%;height:52px;border:1px solid var(--line);border-radius:12px;padding:4px;background:#060708}
+.mini{display:flex;gap:12px;overflow-x:auto;padding:10px 2px}.mini button{flex:none;width:96px;background:none;border:0;padding:0;text-align:left;font-size:14px;line-height:1.2}.mini canvas{width:100%;display:block;border-radius:5px;margin-bottom:6px}.mini .on canvas{outline:3px solid var(--fire);outline-offset:2px}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:#121417;border-top:1px solid #24262a;display:flex;justify-content:center;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:4px;z-index:5}.tabs button{flex:1;max-width:150px;border:0;background:none;color:#cfc7bc;font-weight:600;min-height:50px;border-radius:25px}.tabs .on{color:#fff;box-shadow:inset 0 0 0 1px var(--fire)}.tabs .save{background:var(--ink);color:#0a0a0a}.tabs .save.on{color:#0a0a0a}
+.out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.out img{width:100%;border-radius:6px;display:block}.msg{min-height:24px;margin:12px 0 0;font-weight:700}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}summary{font-weight:700;cursor:pointer}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--ink);color:#0a0a0a;padding:10px 16px;border-radius:8px;z-index:9}
+footer{border-top:1px solid #16181b;color:var(--soft);font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;padding:28px 20px;max-width:1180px;margin:auto}footer span{display:flex;flex-wrap:wrap;gap:4px 20px}footer a{color:inherit}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<a class="skip" href="#grid">Skip to the looks</a>
+<header><a class="mark" href="/" aria-label="tilksweb home" translate="no">tilksweb<i aria-hidden="true"></i></a><button id="back" type="button" hidden>All looks</button><button class="btn" id="start" type="button">Make one</button></header>
+<main id="home"><div class="hero"><h1>Make a carousel people swipe.</h1><p>Pick a look. Add your words, your logo and your photos. Save the slides and post them.</p><button class="btn" id="start2">Make your first one</button></div>
+<div style="overflow:hidden"><div class="fold" id="fold" aria-label="Example carousel, folded out"></div></div>
+<div class="wall"><div><h2>Pick a look</h2><div class="grid" id="grid"></div><p class="note">The shops in these examples are made up.</p></div></div>
+<div class="how"><div><h2>Your own AI writes it</h2><p>We give you the right question to ask Claude or ChatGPT. Paste the answer back and every slide is filled in. You can also type it yourself.</p></div><div><h2>It looks like you</h2><p>Your colors, logo and photos go on every slide. Change any word at any time.</p></div><div><h2>Your photos stay with you</h2><p>The slides are made in your browser. Nothing is uploaded to us.</p></div></div>
+<footer><span>© 2027 TilksWeb, Agris Tilks Engelis, Riga</span><span><a href="/">Home</a><a href="/#legal">Legal notice</a><a href="/#privacy">Privacy</a></span></footer></main>
+<main id="ed"><div class="strip" id="strip"></div><div class="dots" id="dots"></div><div class="panel">
+<section data-p="look"><h2>Look</h2><div class="mini" id="mini"></div><div class="cols"><label>Main color<input type="color" id="c1"></label><label>Second color<input type="color" id="c2"></label></div><div class="row"><button class="btn q" id="creset">Use the original colors</button></div></section>
+<section data-p="words" class="on"><h2 id="wh">Slide 1</h2><label for="t">Big words</label><textarea id="t" rows="2"></textarea><label for="b">Small words</label><textarea id="b" rows="3"></textarea><label>Photo on this slide</label><div class="file"><span id="pl">Add a photo</span><input type="file" accept="image/*" id="ph" aria-label="Add a photo"></div><div class="row"><button class="btn q" id="add">Add a slide</button><button class="btn q" id="del">Remove this slide</button></div>
+<details id="ai" open><summary>Let your AI write all the slides</summary><label for="topic">What is the post about?</label><input type="text" id="topic" name="topic" autocomplete="off" placeholder="Why our coffee tastes different in winter…"><div class="row"><button class="btn" id="copy">Copy the question for your AI</button></div><p class="msg" id="cm" role="status"></p><textarea id="pr" readonly hidden aria-label="Question for your AI"></textarea><label for="ans">Paste the answer here</label><textarea id="ans" placeholder="SLIDE 1&#10;TITLE: …&#10;TEXT: …"></textarea><div class="row"><button class="btn" id="fill">Fill the slides</button></div><p class="msg" id="fm" role="status"></p></details></section>
+<section data-p="brand"><h2>Brand</h2><label for="bn">Name</label><input type="text" id="bn" name="brand" autocomplete="organization"><label for="bh">Handle</label><input type="text" id="bh" name="handle" autocomplete="off" spellcheck="false" placeholder="@yourname…" autocapitalize="off"><label>Logo</label><div class="file"><span id="ll">Add your logo</span><input type="file" accept="image/*" id="lg" aria-label="Add your logo"></div></section>
+<section data-p="save"><h2>Save</h2><p id="sh">Making your slides…</p><div class="row"><button class="btn" id="share">Save all slides</button></div><p class="msg" id="sm" role="status"></p><div class="out" id="out"></div></section>
+</div><nav class="tabs" id="tabs"><button data-t="words" class="on">Words</button><button data-t="look">Look</button><button data-t="brand">Brand</button><button data-t="save" class="save">Save</button></nav></main>
+<script src="/carousel/looks.js"></script>
+<script>
+const $=q=>document.getElementById(q);let st=null,cur=0,files=[];
+const S0=.34,store={get(){try{return JSON.parse(localStorage.getItem('tw-carousel'))}catch(e){return null}},set(){try{localStorage.setItem('tw-carousel',JSON.stringify({look:st.look.id,c1:st.c1,c2:st.c2,name:st.b.name,handle:st.b.handle,s:st.s.map(x=>({t:x.t,b:x.b}))}))}catch(e){}}};
+const exS=id=>EX[id].s.map(([t,b])=>({t,b,img:null})),exB=id=>({name:EX[id].n,handle:EX[id].h,logo:null});
+function mk(look,s,i,n,b,sc,c1,c2){const v=document.createElement('canvas');paint(v,look,s,i,n,b,c1||look.c[0],c2||look.c[1],sc);return v}
+function home(){const order=['paper','tabloid','trail','matchbox','hazard','museum','stamp','chart'];const fl=LOOKS.find(l=>l.id=='paper');exS('paper').forEach((s,i,a)=>$('fold').append(mk(fl,s,i,a.length,exB('paper'),.5)));$('fold').classList.add('in');
+ order.forEach(id=>{const l=LOOKS.find(x=>x.id==id),b=document.createElement('button');b.className='look';const s=exS(id);b.append(mk(l,s[0],0,4,exB(id),S0));const t=document.createElement('span');t.textContent=l.name;b.append(t);b.onclick=()=>open(l);$('grid').append(b)})}
+function open(l){const o=store.get();if(l){if(st){st.look=l;st.c1=l.c[0];st.c2=l.c[1]}else st={look:l,c1:l.c[0],c2:l.c[1],b:o?{name:o.name,handle:o.handle,logo:null}:exB(l.id),s:o&&o.mine?[]:exS(l.id)}}
+ else if(!st){const k=LOOKS.find(x=>x.id==(o?o.look:'paper'))||LOOKS[7];st={look:k,c1:o?o.c1:k.c[0],c2:o?o.c2:k.c[1],b:o?{name:o.name,handle:o.handle,logo:null}:exB(k.id),s:o?o.s.map(x=>({...x,img:null})):exS(k.id)}}
+ document.body.classList.add('ed');$('start').hidden=true;$('back').hidden=false;cur=Math.min(cur,st.s.length-1);scrollTo(0,0);all();tab('words');sync()}
+function all(){const e=$('strip');e.textContent='';st.s.forEach((s,i)=>e.append(mk(st.look,s,i,st.s.length,st.b,.6,st.c1,st.c2)));dots();go(cur,1);store.set()}
+function one(){paint($('strip').children[cur],st.look,st.s[cur],cur,st.s.length,st.b,st.c1,st.c2,.6);store.set()}
+function dots(){const d=$('dots');d.textContent='';st.s.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Slide '+(i+1));b.className=i==cur?'on':'';b.onclick=()=>go(i);d.append(b)})}
+let hold=0;function go(i,now){cur=i;const e=$('strip'),c=e.children[i];if(!c)return;hold=Date.now()+(now?150:450);e.scrollTo({left:c.offsetLeft-(e.clientWidth-c.clientWidth)/2,behavior:now||matchMedia("(prefers-reduced-motion: reduce)").matches?'auto':'smooth'});sync()}
+function sync(){[...$('dots').children].forEach((b,i)=>b.className=i==cur?'on':'');const s=st.s[cur];$('wh').textContent='Slide '+(cur+1);if(document.activeElement!=$('t'))$('t').value=s.t;if(document.activeElement!=$('b'))$('b').value=s.b;$('pl').textContent=s.img?'Change the photo':'Add a photo';$('bn').value=st.b.name||'';$('bh').value=st.b.handle||'';$('c1').value=st.c1;$('c2').value=st.c2;$('ll').textContent=st.b.logo?'Change your logo':'Add your logo'}
+$('strip').addEventListener('scroll',()=>{if(Date.now()<hold)return;const e=$('strip'),m=e.scrollLeft+e.clientWidth/2;let k=0,bd=1e9;[...e.children].forEach((c,i)=>{const d=Math.abs(c.offsetLeft+c.clientWidth/2-m);if(d<bd){bd=d;k=i}});if(k!=cur){if(document.activeElement)document.activeElement.blur();cur=k;sync()}},{passive:true});
+function tab(t){document.querySelectorAll('.panel section').forEach(s=>s.classList.toggle('on',s.dataset.p==t));document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));if(t=='look')mini();if(t=='save')save()}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)tab(b.dataset.t)};
+function mini(){const m=$('mini');m.textContent='';LOOKS.forEach(l=>{const b=document.createElement('button');b.className=l==st.look?'on':'';b.append(mk(l,st.s[0],0,st.s.length,st.b,.2));b.append(l.name);b.onclick=()=>{st.look=l;st.c1=l.c[0];st.c2=l.c[1];all();[...m.children].forEach(x=>x.classList.toggle('on',x==b))};m.append(b)})}
+let tm;const soon=f=>{clearTimeout(tm);tm=setTimeout(f,110)};
+$('t').oninput=e=>{st.s[cur].t=e.target.value;soon(one)};$('b').oninput=e=>{st.s[cur].b=e.target.value;soon(one)};
+$('bn').oninput=e=>{st.b.name=e.target.value;soon(all)};$('bh').oninput=e=>{st.b.handle=e.target.value;soon(all)};
+$('c1').oninput=e=>{st.c1=e.target.value;soon(all)};$('c2').oninput=e=>{st.c2=e.target.value;soon(all)};$('creset').onclick=()=>{[st.c1,st.c2]=st.look.c;all()};
+function pic(f,max,cb){if(!f)return;const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.max(1,im.width*k);c.height=Math.max(1,im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);cb(c)};im.onerror=()=>alert('This picture could not be opened. Try a JPG or PNG.');im.src=u}
+$('ph').onchange=e=>{const i=cur;pic(e.target.files[0],1600,c=>{st.s[i].img=c;cur=i;one();sync()});e.target.value=''};$('lg').onchange=e=>{pic(e.target.files[0],600,c=>{st.b.logo=c;all()});e.target.value=''};
+$('add').onclick=()=>{if(st.s.length>=10)return;st.s.splice(cur+1,0,{t:'New slide',b:'',img:null});cur++;all()};$('del').onclick=()=>{if(st.s.length<2||!confirm('Remove this slide?'))return;st.s.splice(cur,1);cur=Math.max(0,cur-1);all()};
+const ask=()=>`Write an Instagram carousel for ${st.b.name||'my brand'} about: ${$('topic').value.trim()||'(write your topic here)'}
+
+Rules:
+- 6 slides.
+- Slide 1 stops the scroll: something surprising and true, or a real question. Max 9 words.
+- Every slide answers one question and makes the reader want the next slide.
+- The last slide gives one useful thing to do. No "follow us".
+- Titles: max 9 words. Text: max 22 words. Plain everyday language. No emojis, no hashtags.
+- Use only facts you are sure of. If you need a detail from me, ask me first.
+
+Answer in exactly this format and add nothing else:
+SLIDE 1
+TITLE: ...
+TEXT: ...
+SLIDE 2
+TITLE: ...
+TEXT: ...`;
+$('copy').onclick=async()=>{const p=$('pr');if(!$('topic').value.trim()){$('cm').textContent='First write what the post is about.';$('topic').focus();return}p.value=ask();let ok=false;try{await navigator.clipboard.writeText(p.value);ok=true}catch(e){p.hidden=false;p.focus();p.setSelectionRange(0,9999);try{ok=document.execCommand('copy')}catch(x){}}if(ok){p.hidden=true;$('cm').textContent='Copied. Paste it into Claude or ChatGPT.'}else $('cm').textContent='Select the text below and copy it.'};
+function parse(x){x=x.replace(/[*#`]/g,'').replace(/\r/g,'');const o=[];x.split(/^\s*SLIDE\s*\d+\s*[:.\-]?\s*$/im).slice(1).forEach(p=>{const t=p.match(/TITLE\s*:\s*([\s\S]*?)(?=\n\s*TEXT\s*:|$)/i),b=p.match(/TEXT\s*:\s*([\s\S]*)/i);if(t&&t[1].trim())o.push({t:t[1].trim().replace(/\n+/g,' '),b:b?b[1].trim().replace(/\n+/g,' '):'',img:null})});return o.slice(0,10)}
+$('fill').onclick=()=>{const o=parse($('ans').value);if(!o.length){$('fm').textContent='No slides found. The answer should have SLIDE, TITLE and TEXT lines.';return}o.forEach((s,i)=>{if(st.s[i])s.img=st.s[i].img});st.s=o;cur=0;all();sync();$('fm').textContent=o.length+' slides filled.';scrollTo({top:0,behavior:'smooth'})};
+async function save(){const o=$('out');o.textContent='';files=[];$('sm').textContent='';$('sh').textContent='Making your slides…';for(let i=0;i<st.s.length;i++){const v=mk(st.look,st.s[i],i,st.s.length,st.b,1,st.c1,st.c2),bl=await new Promise(r=>v.toBlob(r,'image/jpeg',.94));v.width=v.height=1;const im=new Image();im.alt='Slide '+(i+1);im.src=URL.createObjectURL(bl);o.append(im);files.push(new File([bl],`carousel-${i+1}.jpg`,{type:'image/jpeg'}))}$('sh').textContent='Ready. You can also press and hold a slide to save it.'}
+$('share').onclick=async()=>{if(!files.length)return;if(navigator.canShare&&navigator.canShare({files})&&/iPhone|iPad|Android|Mobile/.test(navigator.userAgent)){try{await navigator.share({files});return}catch(e){if(e.name=='AbortError')return}}for(const f of files){const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;document.body.append(a);a.click();a.remove();await new Promise(r=>setTimeout(r,250))}$('sm').textContent='Saved to your downloads. Nothing there? Press and hold a slide instead.'};
+$('start').onclick=$('start2').onclick=()=>open();$('back').onclick=()=>{document.body.classList.remove('ed');$('back').hidden=true;$('start').hidden=false;scrollTo(0,0)};
+Promise.all(['400 20px Ant','400 20px Arc','400 20px Bri','700 20px Bri','400 20px Gel','700 20px Gel','400 20px You','400 20px Eri'].map(f=>document.fonts.load(f,'Aāž'))).catch(()=>{}).then(home);
+</script></body></html>

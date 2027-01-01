@@ -1,5 +1,14 @@
 # TILKSWEB — shared project status
 
+## 2027-01-01: Carousel maker on tilksweb.com (branch site/carousel-maker, not merged)
+
+- Owner direction: build a product in the spirit of motionmediastudios.io (AI social posts, customer brings their own AI) and put it on TilksWeb. First version covers carousels only.
+- New `public/carousel/`: 8 own looks drawn on canvas, brand name, logo, colors, photos, a copyable question for the visitor's own AI with a parser for the answer, 1080x1350 JPG export. Runs fully in the browser: no backend, no AI cost for us. Fonts self-hosted (all OFL).
+- Home page: nav link and one section; privacy text and sitemap updated. Automation offer unchanged.
+- Verified in Chrome at 390 and 1280 px: no overflow, no script errors, paste, fill, save and reload work. Not verified on a real iPhone.
+- Skills: tilksweb-design-system, frontend-design, web-design-guidelines.
+- Open: owner yes to merge, test on his iPhone, price and payment, more looks, demand not proven yet.
+
 ## 2026-12-29: tilksweb.com rebuilt for AI automations (owner approved publishing 20:55)
 
 - Owner direction: build an automation business for small businesses; content alongside it as Shorts only, no long-form for now. The "income after 45" page is replaced. The Master Plan is not updated yet.
